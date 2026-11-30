@@ -1,0 +1,26 @@
+{
+  "title": "Kenapa bata disusun selang-seling",
+  "handle": "@akunkamu",
+  "lang": "id",
+  "voice": { "engine": "piper", "lengthScale": 0.82 },
+  "gap": 0.1,
+  "captionWords": 3,
+  "beats": [
+    { "id": "tumpuk", "tag": "problem", "hud": "Bata [ditumpuk] lurus",
+      "text": "Kalau kamu menumpuk bata lurus ke atas, kamu langsung punya tembok." },
+    { "id": "belah",
+      "text": "Tapi semua sambungannya *segaris*, jadi sekali didorong, tembok langsung terbelah dua." },
+    { "id": "selang", "tag": "solution", "hud": "Susun [selang-seling]",
+      "text": "Jadi kamu susun *selang-seling*, tiap lapis digeser setengah bata." },
+    { "id": "sebar", "hud": "Gaya [menyebar]",
+      "text": "Sekarang dorongan tidak berhenti di satu garis, tapi *menyebar* ke bata di sekitarnya." },
+    { "id": "geser", "tag": "twist", "hud": "Bata kering [licin]", "zoom": 3,
+      "text": "Tapi bata kering masih bisa *bergeser* kalau tersenggol." },
+    { "id": "adukan", "tag": "solution", "hud": "Adukan [semen]", "zoom": 3,
+      "text": "Jadi kamu oleskan *adukan semen* di setiap celah, mengunci tiap bata ke tetangganya." },
+    { "id": "kolom", "hud": "Kolom [praktis]",
+      "text": "Terakhir, kamu cor *kolom beton* bertulang di kedua ujung, dan satu balok di atasnya." },
+    { "id": "hasil", "tag": "result", "hud": "Tembok [kokoh]", "hold": 0.6,
+      "text": "Hasilnya, tumpukan tanah liat bakar berubah jadi tembok yang kuat berdiri *puluhan tahun*." }
+  ]
+}

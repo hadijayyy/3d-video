@@ -1,0 +1,64 @@
+/* Overlay styling — tuned to the reference "3D cutaway explainer" look.
+   Change the variables, not the rules, when building a brand kit. */
+:root {
+  --yellow: #F5B82E;
+  --yellow-ink: #2a1c00;
+  --red: #E5484D;
+  --green: #3FB27F;
+  --blue: #3E8BFF;
+  --ink: #16181d;
+  --font: 'Inter', 'Montserrat', 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#frame { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: var(--font); }
+#gl, #ov, #labels { position: absolute; inset: 0; }
+#ov { pointer-events: none; overflow: visible; }
+
+/* watermark / handle */
+#handle { position: absolute; top: 118px; left: 0; right: 0; text-align: center; font-size: 30px; font-weight: 500;
+  color: rgba(255,255,255,.55); letter-spacing: .5px; text-shadow: 0 1px 3px rgba(0,0,0,.25); }
+
+/* top-left chapter HUD */
+#hud { position: absolute; left: 56px; top: 176px; transform-origin: left center; }
+#tag { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; letter-spacing: 2px;
+  color: rgba(255,255,255,.85); text-shadow: 0 1px 3px rgba(0,0,0,.45); margin-bottom: 10px; }
+#tag i { width: 12px; height: 12px; border-radius: 50%; background: var(--red); display: inline-block; }
+#tag.solution i { background: var(--yellow); }
+#tag.twist i { background: #FF8A3D; }
+#tag.result i { background: var(--green); }
+#title { font-size: 46px; font-weight: 700; color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.45); white-space: nowrap; }
+
+/* "selection box" keyword: yellow fill + corner handles, like a design-tool selection */
+.kbox { position: relative; display: inline-block; background: var(--yellow); color: var(--yellow-ink);
+  padding: 2px 14px 4px; margin: 0 4px; border-radius: 6px; border: 3px solid #fff; text-shadow: none; }
+.kbox b { position: absolute; width: 11px; height: 11px; background: #fff; border: 2px solid #9aa3ad; border-radius: 2px; }
+.kbox b:nth-child(1) { left: -8px; top: -8px; } .kbox b:nth-child(2) { right: -8px; top: -8px; }
+.kbox b:nth-child(3) { left: -8px; bottom: -8px; } .kbox b:nth-child(4) { right: -8px; bottom: -8px; }
+
+/* zoom badge */
+#zoom { position: absolute; right: 56px; top: 270px; display: flex; align-items: center; gap: 10px; padding: 10px 20px 10px 14px;
+  border-radius: 40px; background: rgba(12,16,24,.82); border: 3px solid rgba(255,255,255,.85); color: #fff;
+  font-size: 30px; font-weight: 700; opacity: 0; }
+#zoom svg { width: 32px; height: 32px; }
+
+/* word-by-word captions */
+#cap { position: absolute; left: 60px; right: 60px; top: 1210px; text-align: center; font-size: 72px; font-weight: 800;
+  line-height: 1.15; color: #fff; letter-spacing: -.5px;
+  text-shadow: 0 0 2px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 6px 18px rgba(0,0,0,.45); }
+#cap .w { display: inline-block; margin: 0 8px; }
+#cap .on { color: var(--yellow); }
+#cap .kbox { font-size: 72px; padding: 0 18px 6px; }
+
+/* world-anchored labels */
+.lbl { position: absolute; transform-origin: center bottom; white-space: nowrap; font-size: 26px; font-weight: 800;
+  letter-spacing: 1.2px; text-transform: uppercase; padding: 9px 18px; border-radius: 10px; border: 3px solid rgba(255,255,255,.9);
+  box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+.lbl.red { background: var(--red); color: #fff; }
+.lbl.yellow { background: var(--yellow); color: var(--yellow-ink); }
+.lbl.white { background: #fff; color: var(--ink); border-color: #d8dde3; }
+.lbl.green { background: var(--green); color: #fff; }
+.lbl.blue { background: var(--blue); color: #fff; }
+.lbl.dark { background: rgba(12,16,24,.85); color: #fff; }
+.lbl.plain { background: none; border: none; box-shadow: none; color: var(--yellow); font-size: 34px;
+  text-shadow: 0 0 2px #000, 0 2px 0 rgba(0,0,0,.6), 0 4px 10px rgba(0,0,0,.4); }

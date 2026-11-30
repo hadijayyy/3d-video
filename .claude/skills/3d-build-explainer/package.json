@@ -1,0 +1,9 @@
+{
+  "name": "3d-build-explainer",
+  "private": true,
+  "type": "module",
+  "description": "Engine for low-poly 3D 'how it's built' explainer Reels/TikToks",
+  "dependencies": {
+    "three": "^0.180.0"
+  }
+}
