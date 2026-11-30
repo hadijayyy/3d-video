@@ -57,6 +57,16 @@ projects/<slug>/scene.js     # salin dari examples/bata-selang-seling/scene.js l
 - `palette`, `drift`, `hideHud`, `hideCaptions` opsional.
 
 ### 3. Voice + timing
+**User kirim rekaman suara sendiri (satu take panjang)?** Naskah = isi rekamannya.
+Transkrip dulu (`whisper` model `small`/`turbo`, `language=id`), betulkan typo transkrip,
+pecah jadi beat **di titik jeda alami**, tulis ke `story.json` dengan
+`"voice": {"engine": "files", "trimDb": -40, "filter": "highpass=f=80,afftdn=nf=-28,acompressor=threshold=-20dB:ratio=3:attack=5:release=90"}`, lalu:
+```bash
+python3 scripts/split_voice.py projects/<slug> rekaman.m4a   # -> voice/<beat-id>.wav, cut di tengah jeda
+```
+Jeda panjang otomatis dipadatkan jadi `gap` (rekaman 115 s → 99 s) dan dead air sebelum hook dibuang.
+Durasi > 75 s tetap OK kalau itu suara user — jangan potong isinya tanpa izin.
+
 ```bash
 python3 scripts/voice.py projects/<slug>        # build/voice.wav + build/timings.json
 python3 scripts/align.py projects/<slug>        # build/words.json (Whisper; --no-whisper utk draft)
@@ -89,6 +99,10 @@ Selalu kirim `out/final.mp4` + `build/contact.jpg` ke user.
 Buat caption + komentar pin + saran cover sesuai template di `references/script-formula.md`.
 
 ## Gotchas
+- **Portrait 9:16 itu sempit** (lebar terlihat ≈ 0.41 × jarak kamera). Untuk wide shot dua lokasi,
+  susun lokasinya *searah kedalaman* (kamera di belakang lokasi A melihat ke lokasi B), bukan kiri-kanan.
+- Infografis (timbangan, tumpukan uang, angka) taruh di "lapangan" depan kamera, jarak kamera ≥ 2.5× lebarnya.
+- Sinkronkan aksi ke kata yang diucapkan: `st.wordT('beatId', 'kata')` → detik saat kata itu mulai.
 - Halaman di-serve lewat HTTP lokal oleh `render.mjs` (ES modules tidak jalan di `file://`).
 - `edge-tts` butuh WebSocket ke Microsoft; di container cloud yang memblok WebSocket pakai piper.
 - Whisper model `base` cukup untuk timing (teks caption tetap dari naskah, bukan hasil transkrip).

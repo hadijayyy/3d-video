@@ -26,6 +26,10 @@ Never accumulate state across frames (no `x += v`). Frames render out of order i
 | `st.backdrop({z,trees,clouds,seed})` | hills + trees + clouds behind the set |
 | `st.water(w,h,d)` | translucent water block |
 | `st.setSky(top,bottom)` | sky gradient; `story.palette` overrides colors |
+| `st.textPlane(text,w,h,{bg,fg,draw,pos,parent})` | text/painted panel: TV screens, price tags, signs; `.setText(txt,{...})` per frame (redraws only on change); `draw(g,w,h,q)` for charts |
+| `st.person(x,z,{shirt,pants,skin,hair,s})` | low-poly person; `.arm(left,right)` raises arms, `.head` for wobble |
+| `st.prism(rt,rb,h,seg,color)` | 3 = triangular prism, 4 with rt≈0 = pyramid roof |
+| `st.wordT(beatId, 'word', nth)` | time the word starts — pop labels / swap price tags exactly on the spoken word |
 | `st.show(obj,bool)`, `st.fade(obj,a)` | visibility / opacity (`unique:true` materials for fade) |
 
 Scale: 1 unit ≈ 1 brick length ≈ 20 cm in the demo; keep the hero object ~6–8 units wide
@@ -63,6 +67,10 @@ toward the middle (V shape), red label `FLAT BEAM SNAP`-style, falling debris = 
 **Force spread**: one red arrow in, then 3–5 yellow arrows out from the hit point, staggered 0.05 beat.
 **Weight**: translucent cube + white label `1 m³ AIR = 1.000 kg` + red arrows down + slab bends (scale/rotate segments).
 **Layer reveal / cutaway**: build the cross-section on purpose (front face open), never rely on clipping planes.
+**Money / economics**: rupiah = red bills/bundles (`#d9576a`), dollar = green coin with `$` textPlane;
+balance scale (beam rotation = difference in weight) for exchange rates; two stacks side by side for
+"before vs after"; the extra amount glows (emissive pulse) then travels along a dashed path
+(factory → shop → home) to show who ends up paying; price tag `.setText` flips white→red.
 **Count/scale payoff**: duplicate the finished object along a line (×3 arches, ×10 terraces) in the last beat.
 
 ## Performance

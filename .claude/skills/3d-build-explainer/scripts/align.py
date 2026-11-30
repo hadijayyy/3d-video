@@ -75,11 +75,19 @@ def main():
         d = clip_dur(clip)
         proportional(sw, d)  # baseline
         if model is not None:
-            r = model.transcribe(str(clip), language=lang, word_timestamps=True, fp16=False,
-                                 initial_prompt=re.sub(r"[*\[\]]", "", b["text"]))
-            hw = [w for s in r["segments"] for w in s.get("words", [])]
-            A, Bn = [norm(w["w"]) for w in sw], [norm(w["word"]) for w in hw]
-            sm = difflib.SequenceMatcher(a=A, b=Bn, autojunk=False)
+            A = [norm(w["w"]) for w in sw]
+            best = None
+            # plain pass first; the script-as-prompt pass sometimes makes Whisper skip the clip, so keep the better one
+            for prompt in (None, re.sub(r"[*\[\]]", "", b["text"])):
+                r = model.transcribe(str(clip), language=lang, word_timestamps=True, fp16=False, initial_prompt=prompt)
+                cand = [w for s in r["segments"] for w in s.get("words", [])]
+                sm0 = difflib.SequenceMatcher(a=A, b=[norm(w["word"]) for w in cand], autojunk=False)
+                score = sum(blk.size for blk in sm0.get_matching_blocks())
+                if best is None or score > best[0]:
+                    best = (score, cand, sm0)
+                if score >= 0.8 * len(A):
+                    break
+            _, hw, sm = best
             matched = [False] * len(sw)
             for blk in sm.get_matching_blocks():
                 for k in range(blk.size):

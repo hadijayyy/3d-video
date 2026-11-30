@@ -187,6 +187,59 @@ export class Stage {
   water(w, h, d, o = {}) {
     return this.box(w, h, d, o.color || '#4fa6e0', { ...o, opacity: o.opacity ?? 0.72, flat: false, roughness: 0.25, cast: false, r: 0.02 });
   }
+  /** prism / pyramid via low-seg cylinder (seg 3 = triangular prism, 4 = pyramid roof with rt=0) */
+  prism(rt, rb, h, seg, color, o = {}) { return this.cyl(rt, rb, h, color, { ...o, seg }); }
+  /** flat text panel (TV screens, price tags, signs). Returns mesh with .setText(text, opts).
+   *  opts: bg, fg, font (px), weight, draw(ctx, w, h) custom painter (charts, icons) */
+  textPlane(text, w, h, o = {}) {
+    const ppu = o.ppu ?? 220, c = document.createElement('canvas');
+    c.width = Math.round(w * ppu); c.height = Math.round(h * ppu);
+    const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex, transparent: true, toneMapped: false }));
+    let last = null;
+    m.setText = (txt, oo = {}) => {
+      const k = JSON.stringify([txt, oo]); if (k === last) return m; last = k;
+      const q = { ...o, ...oo }, g = c.getContext('2d');
+      g.clearRect(0, 0, c.width, c.height);
+      if (q.bg) { g.fillStyle = q.bg; const r = (q.radius ?? 0.12) * Math.min(c.width, c.height);
+        g.beginPath(); g.roundRect(0, 0, c.width, c.height, r); g.fill(); }
+      if (q.draw) q.draw(g, c.width, c.height, q); // q carries any numbers you pass (e.g. {p: 0.4}) — they are part of the redraw key
+      if (txt) {
+        g.fillStyle = q.fg || '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+        const lines = String(txt).split('\n'), fs = q.font ?? Math.min(c.height / (lines.length * 1.25), c.width / (Math.max(...lines.map((l) => l.length)) * 0.62));
+        g.font = `${q.weight ?? 800} ${fs}px Inter, Montserrat, Arial, sans-serif`;
+        lines.forEach((l, i) => g.fillText(l, c.width / 2, c.height / 2 + (i - (lines.length - 1) / 2) * fs * 1.15));
+      }
+      tex.needsUpdate = true; return m;
+    };
+    m.setText(text);
+    if (o.pos) m.position.set(...o.pos);
+    if (o.rotY) m.rotation.y = o.rotY;
+    return this.add(m, o.parent);
+  }
+  /** low-poly person. Returns group; .arm(l, r) sets arm angles (radians) */
+  person(x, z, o = {}) {
+    const g = this.group(o.parent, [x, o.y ?? 0, z]), s = o.s ?? 1;
+    const legs = o.pants || '#3b4a63', shirt = o.shirt || '#e0a33a', skin = o.skin || '#c98f62';
+    this.box(0.16 * s, 0.55 * s, 0.18 * s, legs, { parent: g, pos: [-0.1 * s, 0.28 * s, 0] });
+    this.box(0.16 * s, 0.55 * s, 0.18 * s, legs, { parent: g, pos: [0.1 * s, 0.28 * s, 0] });
+    this.box(0.46 * s, 0.6 * s, 0.26 * s, shirt, { parent: g, pos: [0, 0.85 * s, 0] });
+    const head = this.ico(0.2 * s, skin, { parent: g, detail: 1, pos: [0, 1.36 * s, 0] });
+    this.box(0.36 * s, 0.1 * s, 0.36 * s, o.hair || '#2b2421', { parent: g, pos: [0, 1.52 * s, -0.02 * s], r: 0.03 });
+    const arms = [-1, 1].map((sg) => {
+      const a = this.group(g, [sg * 0.3 * s, 1.1 * s, 0]);
+      this.box(0.12 * s, 0.52 * s, 0.14 * s, shirt, { parent: a, pos: [0, -0.24 * s, 0] });
+      return a;
+    });
+    g.head = head; g.arm = (l, r) => { arms[0].rotation.z = -l; arms[1].rotation.z = r; };
+    return g;
+  }
+  /** start time of the first word in a beat that starts with `needle` (nth match) — sync visuals to a spoken word */
+  wordT(beatId, needle, nth = 0) {
+    const b = this.beatById[beatId], n = needle.toLowerCase();
+    const hits = this.words.filter((w) => w.beat === b.i && w.w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '').startsWith(n));
+    return hits[nth] ? hits[nth].s : b.start;
+  }
   show(obj, on) { obj.visible = !!on; return obj; }
   fade(obj, a) { // set opacity on all materials (materials must be unique per object)
     obj.traverse((m) => { if (m.material) { m.material.transparent = a < 1; m.material.opacity = a; } });
@@ -206,6 +259,8 @@ export class Stage {
     // subtle hand-held drift keeps static shots alive
     const dr = this.story.drift ?? 0.04;
     if (dr) { this.camera.position.x += Math.sin(t * 0.7) * dr; this.camera.position.y += Math.sin(t * 0.53 + 1) * dr * 0.6; this.camera.lookAt(L); }
+    // keep the shadow frustum centred on what the camera looks at (big worlds stay shadowed)
+    if (this.story.sunFollow !== false) { this.sun.target.position.copy(L); this.sun.position.copy(L).add(new THREE.Vector3(9, 18, 12)); }
   }
 
   // ---------- overlay (immediate mode: call every frame inside update) ----------

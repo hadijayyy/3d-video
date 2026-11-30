@@ -29,10 +29,12 @@ def sh(cmd, **kw):
     return r.stdout
 
 
-def to_wav(src, dst, trim=True):
-    """normalize any audio to mono 24k wav, trimming leading/trailing silence"""
-    af = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.02,areverse," \
-         "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse" if trim else "anull"
+def to_wav(src, dst, trim=True, pre=None, thr=-45):
+    """normalize any audio to mono 24k wav (optional cleanup filter first), trimming leading/trailing silence.
+    start_duration ignores short noise blips (mouth clicks, phone handling) before the first word."""
+    tr = f"silenceremove=start_periods=1:start_duration=0.12:start_threshold={thr}dB:start_silence=0.04,areverse," \
+         f"silenceremove=start_periods=1:start_duration=0.12:start_threshold={thr}dB:start_silence=0.08,areverse"
+    af = ",".join(x for x in (pre, tr if trim else None) if x) or "anull"
     sh(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-af", af, "-ac", "1", "-ar", str(SR), str(dst)])
 
 
@@ -71,12 +73,15 @@ def synth(engine, text, out, cfg, beat, proj):
             sys.exit(f"files: record voice/{beat['id']}.wav (read: \"{text}\")")
     else:
         sys.exit("unknown engine " + engine)
-    to_wav(raw, out)
-    # optional global tempo tweak without pitch change
+    # optional cleanup filter (e.g. phone recordings: "highpass=f=80,afftdn=nf=-28") runs before trimming
+    to_wav(raw, out, pre=cfg.get("filter"), thr=cfg.get("trimDb", -45))
+    af = []
     tempo = float(cfg.get("tempo", 1.0))
     if abs(tempo - 1) > 1e-3:
+        af.append(f"atempo={tempo}")
+    if af:
         t2 = out.with_suffix(".t.wav")
-        sh(["ffmpeg", "-v", "error", "-y", "-i", str(out), "-af", f"atempo={tempo}", str(t2)])
+        sh(["ffmpeg", "-v", "error", "-y", "-i", str(out), "-af", ",".join(af), str(t2)])
         t2.replace(out)
 
 
