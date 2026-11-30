@@ -9,6 +9,11 @@ Format: penonton "membangun" sesuatu bersama narator. Solusi naif → gagal seca
 dramatis → solusi lebih pintar → gagal lagi → … → hasil akhir megah + angka wow.
 Bedah lengkap 3 video referensi ada di `references/analysis.md`.
 
+Contoh siap salin di `examples/`:
+- `bata-selang-seling/` — kerangka A (failure chain), suara TTS Piper, 1 objek utama.
+- `dolar-naik/` — explainer ekonomi dari **rekaman suara user satu take** (split_voice.py),
+  dunia besar yang dijelajahi kamera, uang/timbangan/label harga, sinkron per kata (`wordT`).
+
 Pipeline (semua lokal, deterministik):
 `story.json` (naskah per beat) → `voice.py` (TTS per beat → timings) → `align.py`
 (Whisper → timing tiap kata) → `scene.js` (Three.js, pure function of t) →

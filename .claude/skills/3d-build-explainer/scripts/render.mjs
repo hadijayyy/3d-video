@@ -6,7 +6,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
@@ -14,7 +14,16 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const skillDir = path.resolve(here, '..');
 const req = createRequire(path.join(skillDir, 'package.json'));
 const { chromium } = (() => { try { return req('playwright'); } catch { return createRequire(import.meta.url)('playwright'); } })();
-const threeDir = path.resolve(path.dirname(req.resolve('three')), '..');
+// three.js: skill-local node_modules -> project/cwd -> writable cache (installed skills can be read-only)
+const threeDir = (() => {
+  const cache = path.join(process.env.HOME || '/tmp', '.cache', '3d-build-explainer');
+  const tries = [req, createRequire(path.join(process.cwd(), 'x.js')), createRequire(path.join(cache, 'x.js'))];
+  for (const r of tries) { try { return path.resolve(path.dirname(r.resolve('three')), '..'); } catch {} }
+  fs.mkdirSync(cache, { recursive: true });
+  console.log('installing three.js into ' + cache);
+  spawnSync('npm', ['install', '--silent', '--prefix', cache, 'three@0.180.0'], { stdio: 'inherit' });
+  return path.join(cache, 'node_modules', 'three');
+})();
 
 const args = process.argv.slice(2);
 const proj = path.resolve(args.find((a) => !a.startsWith('--') && !/^\d/.test(a)) || '.');
