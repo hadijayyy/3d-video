@@ -36,4 +36,3 @@ atau frame laser kuantum memecah gembok (detik ±29–31). Teks besar di app:
 - Angka (harga, persentase, likuidasi, tanggal) diambil apa adanya dari naskah. Cek lagi ke
   sumber data (mis. CoinGlass / CoinMarketCap) sebelum posting, karena pasar crypto berubah per jam.
 - Musik: tambahkan musik tegang/trending langsung di app (volume ±10–15%).
-- Handle di watermark masih `@akunkamu`. Ganti `handle` di `story.json` lalu render ulang.

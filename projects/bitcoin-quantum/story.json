@@ -1,73 +1,162 @@
 {
   "title": "Bitcoin anjlok 16%! Dan ada sesuatu yang bikin investor ketakutan.",
-  "handle": "@akunkamu",
+  "handle": "",
   "lang": "id",
-  "voice": { "engine": "piper", "model": "/tmp/claude-0/s/735275649755/scratchpad/piper/id_ID-news_tts-medium.onnx", "lengthScale": 0.68, "tempo": 1.12 },
-  "gap": 0.1,
+  "voice": {
+    "engine": "piper",
+    "model": "/tmp/claude-0/s/735275649755/scratchpad/piper/id_ID-news_tts-medium.onnx",
+    "lengthScale": 0.82
+  },
+  "gap": 0.3,
   "captionWords": 3,
   "drift": 0.05,
-  "tagText": { "problem": "PANIK", "twist": "TERNYATA", "solution": "FAKTANYA", "result": "KESIMPULAN" },
-  "palette": { "skyTop": "#141a33", "skyBottom": "#b8574c", "fog": "#6b4050", "ground": "#5f7d58", "soil": "#7a5a42", "rock": "#3b414c" },
+  "tagText": {
+    "problem": "PANIK",
+    "twist": "TERNYATA",
+    "solution": "FAKTANYA",
+    "result": "KESIMPULAN"
+  },
+  "palette": {
+    "skyTop": "#141a33",
+    "skyBottom": "#b8574c",
+    "fog": "#6b4050",
+    "ground": "#5f7d58",
+    "soil": "#7a5a42",
+    "rock": "#3b414c"
+  },
   "beats": [
-    { "id": "anjlok", "tag": "problem", "hud": "Bitcoin anjlok [16%]",
+    {
+      "id": "anjlok",
+      "tag": "problem",
+      "hud": "Bitcoin anjlok [16%]",
       "text": "Bitcoin anjlok *16%* dalam 24 jam.",
-      "say": "Bitkoin anjlok 16% dalam 24 jam." },
-    { "id": "likuid", "hud": "[$1,8 M] dilikuidasi",
+      "say": "Bitkoin anjlok 16% dalam 24 jam."
+    },
+    {
+      "id": "likuid",
+      "hud": "[$1,8 M] dilikuidasi",
       "text": "Tapi yang lebih gila, sekitar *1,8 miliar dolar* posisi trader yang bertaruh Bitcoin bakal naik justru *dilikuidasi*.",
-      "say": "Tapi yang lebih gila, sekitar 1,8 miliar dolar posisi treder yang bertaruh bitkoin bakal naik justru dilikuidasi." },
-    { "id": "aneh", "hud": "Penyebabnya [aneh]",
-      "text": "Dan penyebab kepanikan kali ini cukup *aneh*." },
-    { "id": "hacker", "hud": "Bukan [hacker]",
+      "say": "Tapi yang lebih gila, sekitar 1,8 miliar dolar posisi treder yang bertaruh bitkoin bakal naik justru dilikuidasi."
+    },
+    {
+      "id": "aneh",
+      "hud": "Penyebabnya [aneh]",
+      "text": "Dan penyebab kepanikan kali ini cukup *aneh*."
+    },
+    {
+      "id": "hacker",
+      "hud": "Bukan [hacker]",
       "text": "Bukan karena Bitcoin dibobol *hacker*.",
-      "say": "Bukan karena bitkoin dibobol heker." },
-    { "id": "larang", "hud": "Bukan [larangan]",
+      "say": "Bukan karena bitkoin dibobol heker."
+    },
+    {
+      "id": "larang",
+      "hud": "Bukan [larangan]",
       "text": "Bukan juga karena pemerintah *melarang* crypto.",
-      "say": "Bukan juga karena pemerintah melarang kripto." },
-    { "id": "quantum", "tag": "twist", "hud": "[Quantum] computing",
+      "say": "Bukan juga karena pemerintah melarang kripto."
+    },
+    {
+      "id": "quantum",
+      "tag": "twist",
+      "hud": "[Quantum] computing",
       "text": "Tapi karena ada teknologi bernama *QUANTUM COMPUTING* yang berpotensi mengancam sistem keamanan Bitcoin.",
-      "say": "Tapi karena ada teknologi bernama kuantum kompyuting, yang berpotensi mengancam sistem keamanan bitkoin." },
-    { "id": "cerita", "tag": "solution", "hud": "Begini [ceritanya]",
-      "text": "Begini ceritanya." },
-    { "id": "nsa", "hud": "Peringatan [NSA]",
+      "say": "Tapi karena ada teknologi bernama kuantum kompyuting, yang berpotensi mengancam sistem keamanan bitkoin."
+    },
+    {
+      "id": "cerita",
+      "tag": "solution",
+      "hud": "Begini [ceritanya]",
+      "text": "Begini ceritanya."
+    },
+    {
+      "id": "nsa",
+      "hud": "Peringatan [NSA]",
       "text": "Badan Keamanan Nasional Amerika atau *NSA* memperingatkan bahwa perkembangan *AI* mulai membantu mengungkap *kelemahan* dalam sistem kriptografi yang selama ini melindungi data digital.",
-      "say": "Badan Keamanan Nasional Amerika, atau en es a, memperingatkan bahwa perkembangan e ai mulai membantu mengungkap kelemahan dalam sistem kriptografi yang selama ini melindungi data digital." },
-    { "id": "pecah", "hud": "Kunci bisa [dipecahkan]",
+      "say": "Badan Keamanan Nasional Amerika, atau en es a, memperingatkan bahwa perkembangan e ai mulai membantu mengungkap kelemahan dalam sistem kriptografi yang selama ini melindungi data digital."
+    },
+    {
+      "id": "pecah",
+      "hud": "Kunci bisa [dipecahkan]",
       "text": "Sementara itu, komputer kuantum di masa depan berpotensi *memecahkan* sistem matematika yang digunakan untuk mengamankan berbagai aset digital, termasuk Bitcoin.",
-      "say": "Sementara itu, komputer kuantum di masa depan berpotensi memecahkan sistem matematika yang digunakan untuk mengamankan berbagai aset digital, termasuk bitkoin." },
-    { "id": "khawatir", "tag": "problem", "hud": "Investor [khawatir]",
-      "text": "Nah, ini yang bikin investor *khawatir*." },
-    { "id": "percaya", "hud": "Fondasi: [kriptografi]",
+      "say": "Sementara itu, komputer kuantum di masa depan berpotensi memecahkan sistem matematika yang digunakan untuk mengamankan berbagai aset digital, termasuk bitkoin."
+    },
+    {
+      "id": "khawatir",
+      "tag": "problem",
+      "hud": "Investor [khawatir]",
+      "text": "Nah, ini yang bikin investor *khawatir*."
+    },
+    {
+      "id": "percaya",
+      "hud": "Fondasi: [kriptografi]",
       "text": "Selama ini, salah satu alasan Bitcoin dipercaya adalah sistem *kriptografinya*.",
-      "say": "Selama ini, salah satu alasan bitkoin dipercaya adalah sistem kriptografinya." },
-    { "id": "nasib", "hud": "Kalau [ditembus]?",
+      "say": "Selama ini, salah satu alasan bitkoin dipercaya adalah sistem kriptografinya."
+    },
+    {
+      "id": "nasib",
+      "hud": "Kalau [ditembus]?",
       "text": "Tapi kalau suatu hari sistem keamanan tersebut bisa *ditembus*, bagaimana nasib Bitcoin yang disimpan orang selama *bertahun-tahun*?",
-      "say": "Tapi kalau suatu hari sistem keamanan tersebut bisa ditembus, bagaimana nasib bitkoin yang disimpan orang selama bertahun-tahun?" },
-    { "id": "berdarah", "hud": "Pasar [berdarah-darah]",
-      "text": "Dan ketakutan itu datang saat pasar sedang *berdarah-darah*." },
-    { "id": "harga", "tag": "solution", "hud": "BTC [$44.700]",
+      "say": "Tapi kalau suatu hari sistem keamanan tersebut bisa ditembus, bagaimana nasib bitkoin yang disimpan orang selama bertahun-tahun?"
+    },
+    {
+      "id": "berdarah",
+      "hud": "Pasar [berdarah-darah]",
+      "text": "Dan ketakutan itu datang saat pasar sedang *berdarah-darah*."
+    },
+    {
+      "id": "harga",
+      "tag": "solution",
+      "hud": "BTC [$44.700]",
       "text": "Per 5 Desember 2026, Bitcoin berada di sekitar *44.700 dolar AS*.",
-      "say": "Per 5 Desember 2026, bitkoin berada di sekitar 44.700 dolar a es." },
-    { "id": "turun", "hud": "[-24%] seminggu",
-      "text": "Turun sekitar *16%* dalam 24 jam. Bahkan lebih dari *24%* dalam seminggu." },
-    { "id": "futures", "hud": "[$2,1 M] dilikuidasi",
+      "say": "Per 5 Desember 2026, bitkoin berada di sekitar 44.700 dolar a es."
+    },
+    {
+      "id": "turun",
+      "hud": "[-24%] seminggu",
+      "text": "Turun sekitar *16%* dalam 24 jam. Bahkan lebih dari *24%* dalam seminggu."
+    },
+    {
+      "id": "futures",
+      "hud": "[$2,1 M] dilikuidasi",
       "text": "Yang perlu diperhatikan, lebih dari *2,1 miliar dolar* posisi futures sudah dilikuidasi dalam 24 jam.",
-      "say": "Yang perlu diperhatikan, lebih dari 2,1 miliar dolar posisi fyucers sudah dilikuidasi dalam 24 jam." },
-    { "id": "long", "hud": "[85%] bertaruh naik",
+      "say": "Yang perlu diperhatikan, lebih dari 2,1 miliar dolar posisi fyucers sudah dilikuidasi dalam 24 jam."
+    },
+    {
+      "id": "long",
+      "hud": "[85%] bertaruh naik",
       "text": "Sekitar *85%-nya* berasal dari trader yang bertaruh harga akan naik.",
-      "say": "Sekitar 85 persennya berasal dari treder yang bertaruh harga akan naik." },
-    { "id": "domino", "hud": "Efek [domino]",
+      "say": "Sekitar 85 persennya berasal dari treder yang bertaruh harga akan naik."
+    },
+    {
+      "id": "domino",
+      "hud": "Efek [domino]",
       "text": "Artinya, kepanikan pasar diperparah oleh *efek domino* dari posisi trading yang dipaksa ditutup.",
-      "say": "Artinya, kepanikan pasar diperparah oleh efek domino dari posisi treding yang dipaksa ditutup." },
-    { "id": "salah", "tag": "result", "hud": "Jangan [salah paham]",
-      "text": "Tapi jangan *salah paham*." },
-    { "id": "belum", "hud": "Belum [diretas]",
+      "say": "Artinya, kepanikan pasar diperparah oleh efek domino dari posisi treding yang dipaksa ditutup."
+    },
+    {
+      "id": "salah",
+      "tag": "result",
+      "hud": "Jangan [salah paham]",
+      "text": "Tapi jangan *salah paham*."
+    },
+    {
+      "id": "belum",
+      "hud": "Belum [diretas]",
       "text": "Bitcoin *belum* berhasil diretas, dan ancaman quantum ini bukan berarti Bitcoin akan mati besok.",
-      "say": "Bitkoin belum berhasil diretas, dan ancaman kuantum ini bukan berarti bitkoin akan mati besok." },
-    { "id": "adaptasi", "hud": "Bisa [beradaptasi]?",
+      "say": "Bitkoin belum berhasil diretas, dan ancaman kuantum ini bukan berarti bitkoin akan mati besok."
+    },
+    {
+      "id": "adaptasi",
+      "hud": "Bisa [beradaptasi]?",
       "text": "Pertanyaannya sekarang: Apakah Bitcoin masih bisa *beradaptasi* dengan teknologi masa depan?",
-      "say": "Pertanyaannya sekarang. Apakah bitkoin masih bisa beradaptasi dengan teknologi masa depan?" },
-    { "id": "krisis", "hud": "Krisis [kepercayaan]?", "hold": 1.0,
+      "say": "Pertanyaannya sekarang. Apakah bitkoin masih bisa beradaptasi dengan teknologi masa depan?"
+    },
+    {
+      "id": "krisis",
+      "hud": "Krisis [kepercayaan]?",
+      "hold": 1.0,
       "text": "Atau justru kita sedang menyaksikan awal dari *krisis kepercayaan* terbesar dalam sejarah Bitcoin?",
-      "say": "Atau justru kita sedang menyaksikan awal dari krisis kepercayaan terbesar dalam sejarah bitkoin?" }
+      "say": "Atau justru kita sedang menyaksikan awal dari krisis kepercayaan terbesar dalam sejarah bitkoin?"
+    }
   ]
 }
