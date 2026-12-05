@@ -11,6 +11,9 @@ story.json "voice" block (all optional):
   {"engine": "edge", "voice": "id-ID-ArdiNeural", "rate": "+12%"}            # needs `pip install edge-tts`
   {"engine": "elevenlabs", "voiceId": "...", "modelId": "eleven_multilingual_v2"}  # env ELEVENLABS_API_KEY
   {"engine": "files"}   # you recorded voice/<beat-id>.wav (or .mp3/.m4a) yourself — best for a personal brand
+
+Per beat, "say" (optional) replaces "text" for TTS only — spell out English terms the voice
+mispronounces ("Bitcoin" -> "bitkoin", "NSA" -> "en es a"); captions still show "text".
 """
 import argparse, json, os, re, subprocess, sys, tempfile, wave
 from pathlib import Path
@@ -106,8 +109,9 @@ def main():
     for i, b in enumerate(story["beats"]):
         out = bdir / f"{i:02d}_{b['id']}.wav"
         if only is None or b["id"] in only or not out.exists():
-            print(f"[{engine}] {b['id']}: {clean(b['text'])}")
-            synth(engine, clean(b["text"]), out, cfg, b, proj)
+            spoken = clean(b.get("say") or b["text"])  # "say" = pronunciation override (captions keep "text")
+            print(f"[{engine}] {b['id']}: {spoken}")
+            synth(engine, spoken, out, cfg, b, proj)
         clips.append(out)
 
     # concat: lead-in, clip, gap, clip, ... tail
