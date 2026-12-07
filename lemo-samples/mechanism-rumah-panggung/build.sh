@@ -1,0 +1,19 @@
+#!/bin/sh
+# One command rebuilds this film: sh build.sh   (LIB = the Lemo-Opuscar library checkout with its .venv and node_modules)
+# Voice (shared by the four samples, made once) → picture events → frames → mix → master + mux → poster + subtitles.
+# Without a GPU (this was built on SwiftShader) set LEMO_ANGLE=swiftshader; PLAYWRIGHT_CHROME may point at a headless Chromium.
+set -e
+LIB=${LIB:-/home/user/lemomo-ai/lemo-opuscar}
+HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); PY="$LIB/.venv/bin/python"; NAME=rumah-panggung-mechanism
+export LIB
+[ -f "$ROOT/_voice/wav/l4.wav" ] || (cd "$ROOT/_voice" && "$PY" tts_id.py lines.json wav --voice id-ID-ArdiNeural --rate +4%)
+cp "$ROOT/_shared/timeline.js" "$HERE/timeline.js"
+cd "$LIB"
+node core/render/events.mjs "$HERE" --size 1080x1920
+node core/render/video.mjs "$HERE" --fps 24 --workers 1 --size 1080x1920 --q 'ssaa=2' --out "$HERE/out/video.mp4"
+cd "$HERE"
+"$PY" mix.py
+"$PY" ../_shared/master.py out/video.mp4 out/mix.wav "$NAME.mp4"
+ffmpeg -y -loglevel error -ss 9.6 -i "$NAME.mp4" -frames:v 1 -q:v 2 poster.jpg
+cp "$ROOT/_shared/subtitles_id.srt" subtitles_id.srt
+echo "done: $HERE/$NAME.mp4"
