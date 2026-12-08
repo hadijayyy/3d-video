@@ -1,12 +1,15 @@
-<FILM TITLE> — Low-poly Isometric Island (9:16, 24 fps) · sources and licences of third-party material
+Jalan Tol Feromon — Low-poly Isometric Island (9:16, 24 fps) · sources and licences of third-party material
 
 Narration    Generated with the edge-tts client (https://github.com/rany2/edge-tts) using Microsoft Edge's online text-to-speech
-             service, voice id-ID-ArdiNeural (rate +4 %). The voice audio is not licensed here: its reuse is governed by
+             service, voice id-ID-GadisNeural (rate +12 %). The voice audio is not licensed here: its reuse is governed by
              Microsoft's terms for that service. Checked back to text with faster-whisper (MIT) and the Whisper "small" model (MIT).
 Music & SFX  Synthesized in code (../_shared/audio.py, mix.py, and the library's core/audio/sfx.py and pluck.py). No samples, no
              recorded music.
 Fonts        Quicksand 600 and Josefin Sans 600 — Google Fonts, SIL Open Font License 1.1 (fonts/).
-3D           Island, house, stilts, trees and water built procedurally in code (main.js). No external models or textures.
+3D           Island, nest mound, rock, sugar, ants, cookie and pheromone ribbons built procedurally in code (main.js). No external models or textures.
 Code         Built with the Lemo-Opuscar film library (MIT; https://github.com/lemomo-ai/lemo-opuscar): render tools
              (core/render), core/lib.js; sea.js and post.js copied from styles/lowpoly-island/demo (MIT). three.js (MIT).
 Mastering    ../_shared/master.py (ffmpeg 6.1: two-pass-equivalent loudness to −14 LUFS, true peak ≤ −1.5 dBTP, AAC 192 kb/s).
+Facts        Ants lay trail pheromone on the way back from food; the colony converges on the shorter of two routes because it is
+             reinforced faster while the longer trail evaporates ("double bridge", Goss, Aron, Deneubourg & Pasteels 1989, Argentine
+             ants). Lifting 10–50× body weight is the commonly cited range; it varies by species.

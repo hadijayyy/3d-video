@@ -11,7 +11,7 @@ import pluck as P   # noqa: E402
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(_HERE)
-DUR = 11.0
+DUR = 60.0   # "Jalan Tol Feromon"
 N = int(DUR * SR)
 db = lambda x: 10 ** (x / 20)
 rng = np.random.default_rng(1802)
