@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:02,310
+Semut tidak punya peta.
+
+2
+00:00:02,310 --> 00:00:05,780
+Tapi selalu menemukan jalan terpendek.
+
+3
+00:00:05,780 --> 00:00:09,560
+Pagi hari, semut pengintai keluar dari sarang.
+
+4
+00:00:09,560 --> 00:00:13,280
+Ia berjalan berkelok-kelok, mencari makanan.
+
+5
+00:00:13,280 --> 00:00:17,020
+Akhirnya, ia menemukan remah gula!
+
+6
+00:00:17,020 --> 00:00:20,560
+Saat pulang, ia meninggalkan jejak bau.
+
+7
+00:00:20,560 --> 00:00:24,310
+Namanya feromon, jalan rahasia para semut.
+
+8
+00:00:24,310 --> 00:00:28,120
+Antena semut lain bisa mencium jejak itu.
+
+9
+00:00:28,120 --> 00:00:31,800
+Mereka mengikuti jejak, lalu menebalkannya.
+
+10
+00:00:31,800 --> 00:00:35,980
+Ada dua jalur: satu panjang, satu pendek.
+
+11
+00:00:35,980 --> 00:00:39,590
+Di jalur pendek, semut lebih cepat bolak-balik.
+
+12
+00:00:39,590 --> 00:00:43,780
+Jejaknya makin tebal, jalur panjang memudar.
+
+13
+00:00:43,780 --> 00:00:46,850
+Kini semua semut lewat jalur terpendek.
+
+14
+00:00:46,850 --> 00:00:51,350
+Semut kuat mengangkat 10–50 kali berat tubuhnya.
+
+15
+00:00:51,350 --> 00:00:54,960
+Remah besar? Digotong bersama.
+
+16
+00:00:54,960 --> 00:00:59,040
+Tanpa peta, tetap menemukan jalan terpendek.
+
