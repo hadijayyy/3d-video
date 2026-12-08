@@ -1,0 +1,105 @@
+{
+  "title": "Untuk apa jadi sarjana kalau nggak ada makan?",
+  "handle": "",
+  "lang": "id",
+  "voice": {
+    "engine": "piper",
+    "model": "/tmp/claude-0/s/957508551859/scratchpad/piper/id_ID-news_tts-medium.onnx",
+    "lengthScale": 0.82
+  },
+  "gap": 0.22,
+  "captionWords": 3,
+  "drift": 0.05,
+  "tagText": {
+    "problem": "KATANYA",
+    "twist": "LEBIH PARAH",
+    "solution": "REAKSI",
+    "result": "MENURUTMU?"
+  },
+  "palette": {
+    "skyTop": "#1b1430",
+    "skyBottom": "#7a3b4a",
+    "fog": "#4a3044",
+    "ground": "#6b5a4a",
+    "soil": "#5a4232",
+    "rock": "#33303a"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "tag": "problem",
+      "hud": "Kuliah [4 tahun]",
+      "text": "Kamu kuliah *empat tahun*, akhirnya wisuda. Lalu Presiden bilang ini."
+    },
+    {
+      "id": "kutip1",
+      "hud": "Untuk apa [sarjana]?",
+      "text": "\"Untuk apa saudara-saudara jadi *sarjana*, untuk apa saudara kuliah di sini, kalau nggak ada makan?\"",
+      "say": "Untuk apa saudara saudara jadi sarjana? Untuk apa saudara kuliah di sini, kalau nggak ada makan?"
+    },
+    {
+      "id": "konteks",
+      "hud": "Wisuda [UKRI] Bandung",
+      "text": "Itu kata Presiden Prabowo di wisuda *UKRI* Bandung, enam Desember 2026.",
+      "say": "Itu kata Presiden Prabowo di wisuda u ka er i Bandung, enam Desember dua ribu dua puluh enam."
+    },
+    {
+      "id": "kutip2",
+      "hud": "Makan [nomor satu]",
+      "text": "\"Yang paling penting bagi suatu negara adalah *makan*, pangan.\""
+    },
+    {
+      "id": "twist",
+      "tag": "twist",
+      "hud": "Belum [selesai]",
+      "text": "Tapi di panggung yang sama, ada candaan yang bikin publik makin *panas*."
+    },
+    {
+      "id": "kutip3",
+      "hud": "Candaan [dokter gigi]",
+      "text": "\"Saya juga baru ke dokter gigi, saya lihat dokter giginya muda, *cewek* lagi.\""
+    },
+    {
+      "id": "kutip4",
+      "text": "\"Jadi suruh buka mulutnya, lama pun udah gak apa-apa deh, *pegangnya halus*.\"",
+      "say": "Jadi suruh buka mulutnya, lama pun udah nggak apa apa deh. Pegangnya halus."
+    },
+    {
+      "id": "tawa",
+      "hud": "Hadirin [tertawa]",
+      "text": "Dan hadirin pun *tertawa*.",
+      "hold": 0.4
+    },
+    {
+      "id": "audrey",
+      "tag": "solution",
+      "hud": "Dokter gigi [marah]",
+      "text": "Dokter gigi perempuan, Audrey Fanny, mengaku *marah banget*. Menurutnya itu candaan *seksis*, termasuk pelecehan seksual verbal.",
+      "say": "Dokter gigi perempuan, Odri Fani, mengaku marah banget. Menurutnya itu candaan seksis, termasuk pelecehan seksual verbal."
+    },
+    {
+      "id": "contoh",
+      "hud": "Jabatan = [contoh]",
+      "text": "Karena jabatan setinggi itu, katanya, jadi *contoh* buat orang di bawahnya."
+    },
+    {
+      "id": "warganet",
+      "hud": "Warganet [membalas]",
+      "text": "Warganet ikut membalas: makan itu kebutuhan biologis, bukan *cita-cita* peradaban.",
+      "say": "Warganet ikut membalas. Makan itu kebutuhan biologis, bukan cita cita peradaban."
+    },
+    {
+      "id": "penutup",
+      "tag": "result",
+      "hud": "Pangan [vs] ilmu?",
+      "text": "Pangan memang penting. Tapi perlukah *gelar* dan *perempuan* jadi bahan candaan untuk bilang itu?",
+      "hold": 0.4
+    },
+    {
+      "id": "cta",
+      "hud": "Tulis [pendapatmu]",
+      "text": "Kamu setuju atau *tersinggung*? Tulis di komentar.",
+      "hold": 1.0
+    }
+  ]
+}
