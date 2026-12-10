@@ -1,0 +1,134 @@
+{
+  "title": "Bagaimana kalau Prime Cristiano Ronaldo ikut war diskon 99%?",
+  "handle": "",
+  "lang": "id",
+  "voice": {
+    "engine": "piper",
+    "model": "/tmp/claude-0/-home-user-3d-video/65ac16bf-a752-502f-b85a-06455b5939ce/scratchpad/piper/id_ID-news_tts-medium.onnx",
+    "lengthScale": 0.7
+  },
+  "gap": 0.12,
+  "captionWords": 3,
+  "drift": 0.04,
+  "tagText": {
+    "problem": "PRA-LAGA",
+    "solution": "LIVE",
+    "twist": "TAPI...",
+    "result": "FULL TIME"
+  },
+  "palette": {
+    "skyTop": "#070b1f",
+    "skyBottom": "#24305e",
+    "fog": "#1a2246",
+    "ground": "#2f8a3e",
+    "soil": "#5a4232",
+    "rock": "#2a2d36"
+  },
+  "beats": [
+    {
+      "id": "hook1",
+      "tag": "problem",
+      "hud": "Prime [CR7]",
+      "text": "Prime Cristiano Ronaldo pernah bikin bek-bek terbaik dunia *ketakutan*.",
+      "say": "Praim Kristiano Ronaldo, pernah bikin bek bek terbaik dunia ketakutan."
+    },
+    {
+      "id": "hook2",
+      "hud": "Lawan [terberat]",
+      "text": "Tapi bagaimana kalau hari ini dia harus menghadapi lawan paling *berbahaya* di Indonesia?",
+      "sfx": "pop"
+    },
+    {
+      "id": "jam",
+      "hud": "Kick-off [00.00]",
+      "text": "Pertandingannya dimulai tepat pukul *00.00*.",
+      "say": "Pertandingannya dimulai tepat pukul dua belas malam."
+    },
+    {
+      "id": "stats",
+      "hud": "Stat [99]",
+      "text": "Di satu sisi ada Cristiano Ronaldo, kecepatan *99*, stamina *99*, finishing *99*.",
+      "say": "Di satu sisi, ada Kristiano Ronaldo. Kecepatan sembilan puluh sembilan, stamina sembilan puluh sembilan, finising sembilan puluh sembilan."
+    },
+    {
+      "id": "emak",
+      "hud": "Sudah di [keranjang]",
+      "text": "Di sisi lain... seorang ibu-ibu yang sudah masuk *keranjang* sejak jam 11 malam.",
+      "say": "Di sisi lain... seorang ibu ibu, yang sudah masuk keranjang sejak jam sebelas malam."
+    },
+    {
+      "id": "peep",
+      "tag": "solution",
+      "hud": "Kick-[off]!",
+      "text": "*PEEEEP!* Pertandingan dimulai!",
+      "say": "Priiiit! Pertandingan dimulai!",
+      "sfx": null
+    },
+    {
+      "id": "sprint",
+      "hud": "Sprint ke [checkout]",
+      "text": "Ronaldo langsung *sprint* menuju tombol checkout!",
+      "say": "Ronaldo langsung sprin menuju tombol cekout!"
+    },
+    {
+      "id": "stepover",
+      "hud": "Step [over]",
+      "text": "Dia melewati *loading*... melakukan step over terhadap *server error*...",
+      "say": "Dia melewati loding... melakukan step ofer terhadap server eror..."
+    },
+    {
+      "id": "beli",
+      "hud": "Tekan [BELI]",
+      "text": "DAN DIA BERHASIL MENEKAN *BELI!*",
+      "say": "Dan dia berhasil menekan beli!"
+    },
+    {
+      "id": "balas",
+      "tag": "twist",
+      "hud": "Serangan [balik]",
+      "text": "Tapi tunggu dulu... IBU-IBU MELAKUKAN *SERANGAN BALASAN!*",
+      "say": "Tapi tunggu dulu... ibu ibu melakukan serangan balasan!"
+    },
+    {
+      "id": "bayar",
+      "tag": "solution",
+      "hud": "Halaman [pembayaran]",
+      "text": "Ronaldo sudah sampai di halaman *pembayaran!* Dia tinggal satu langkah lagi menuju kemenangan!"
+    },
+    {
+      "id": "habis",
+      "tag": "twist",
+      "hud": "Voucher [habis]",
+      "text": "TAPI... *VOUCHER SUDAH HABIS!*",
+      "say": "Tapi... voucer sudah habis!",
+      "hold": 0.5
+    },
+    {
+      "id": "emakco",
+      "hud": "[0,3] detik",
+      "text": "Sementara itu, ibu-ibu berhasil checkout satu *blender*, dua *skincare*, dan satu *rice cooker* dalam waktu *0,3 detik!*",
+      "say": "Sementara itu, ibu ibu berhasil cekout satu blender, dua skinker, dan satu rais kuker, dalam waktu nol koma tiga detik!",
+      "hold": 1.7
+    },
+    {
+      "id": "akhir",
+      "tag": "result",
+      "hud": "CR7 [0-1] Emak",
+      "text": "Dan pertandingan berakhir! Prime Cristiano Ronaldo kalah tipis *0-1* dari emak-emak Indonesia.",
+      "say": "Dan pertandingan berakhir! Praim Kristiano Ronaldo, kalah tipis nol satu, dari emak emak Indonesia."
+    },
+    {
+      "id": "ternyata",
+      "hud": "Lewati [5 bek]",
+      "text": "Ternyata, melewati *lima bek* bukanlah tantangan terbesarnya...",
+      "sfx": "pop"
+    },
+    {
+      "id": "jari",
+      "hud": "Lawan [terberat]",
+      "text": "Tantangan terbesarnya adalah melewati *satu jari* emak-emak yang sedang war diskon!",
+      "say": "Tantangan terbesarnya, adalah melewati satu jari emak emak, yang sedang wor diskon!",
+      "hold": 1.8
+    }
+  ]
+}
