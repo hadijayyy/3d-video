@@ -10,15 +10,36 @@ story.json "voice" block (all optional):
   {"engine": "piper", "model": "/path/id_ID-news_tts-medium.onnx", "lengthScale": 0.85}
   {"engine": "edge", "voice": "id-ID-ArdiNeural", "rate": "+12%"}            # needs `pip install edge-tts`
   {"engine": "elevenlabs", "voiceId": "...", "modelId": "eleven_multilingual_v2"}  # env ELEVENLABS_API_KEY
+  {"engine": "pocket", "prompt": "voices/x.wav", "tempo": 0.82, "tries": 3}   # DEFAULT: male Indonesian narrator
+      # Pocket TTS Indonesian (CC-BY-4.0) cloned from <skill>/voices/narrator-cowok-id.wav (Common Voice, CC0).
+      # `pip install pocket-tts`; best of `tries` takes by Whisper match. No speed knob -> tempo (atempo) slows it.
   {"engine": "files"}   # you recorded voice/<beat-id>.wav (or .mp3/.m4a) yourself — best for a personal brand
 
 Per beat, "say" (optional) replaces "text" for TTS only — spell out English terms the voice
 mispronounces ("Bitcoin" -> "bitkoin", "NSA" -> "en es a"); captions still show "text".
 """
-import argparse, json, os, re, subprocess, sys, tempfile, wave
+import argparse, difflib, json, os, re, subprocess, sys, tempfile, wave
 from pathlib import Path
 
 SR = 24000
+SKILL = Path(__file__).resolve().parent.parent
+POCKET_CFG = "hf://anak10thn/pocket-tts-indonesian/indonesian_6l.yaml@17257664e384561c957b02ac92edd1a24807f0e5"
+POCKET_DEFAULTS = {"tempo": 0.82, "trimDb": -40, "filter": "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11"}
+_asr = []
+
+
+def asr_score(wav, ref):
+    """0..1 match between what Whisper hears and the script (None if whisper isn't installed)."""
+    try:
+        if not _asr:
+            import warnings, whisper
+            warnings.filterwarnings("ignore")
+            _asr.append(whisper.load_model(os.environ.get("VOICE_ASR_MODEL", "small")))
+    except ImportError:
+        return None
+    norm = lambda x: re.sub(r"[^a-z0-9 ]", " ", x.lower().replace("-", " ")).split()
+    heard = _asr[0].transcribe(str(wav), language="id")["text"]
+    return difflib.SequenceMatcher(None, norm(heard), norm(ref)).ratio()
 
 
 def clean(text):
@@ -69,6 +90,25 @@ def synth(engine, text, out, cfg, beat, proj):
                            "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3}})
         sh(["curl", "-sS", "-f", "-X", "POST", f"https://api.elevenlabs.io/v1/text-to-speech/{cfg['voiceId']}",
             "-H", f"xi-api-key: {key}", "-H", "content-type: application/json", "--data-binary", body, "-o", str(raw)])
+    elif engine == "pocket":
+        prompt = cfg.get("prompt") or str(SKILL / "voices" / "narrator-cowok-id.wav")
+        prompt = prompt if os.path.isabs(prompt) else str((proj / prompt) if (proj / prompt).exists() else SKILL / prompt)
+        # the model drops/garbles "!" and "..." -> plain punctuation; quotes confuse it too
+        t = re.sub(r"\s+", " ", re.sub(r"[\"“”]", "", text).replace("...", ",").replace("!", ".")).strip(" ,")
+        best = None
+        for k in range(int(cfg.get("tries", 3))):
+            raw = tmp / f"raw{k}.wav"
+            sh(["pocket-tts", "generate", "-q", "--config", cfg.get("config", POCKET_CFG), "--voice", prompt,
+                "--text", t, "--eos-threshold", str(cfg.get("eos", -6.0)), "--output-path", str(raw)])
+            sc = asr_score(raw, t)
+            if sc is None:
+                best = (0, raw); break
+            if not best or sc > best[0]:
+                best = (sc, raw)
+            if sc > 0.93:
+                break
+        raw = best[1]
+        print(f"    take match {best[0]:.2f}")
     elif engine == "files":
         cands = [proj / "voice" / f"{beat['id']}{ext}" for ext in (".wav", ".mp3", ".m4a", ".ogg")]
         raw = next((c for c in cands if c.exists()), None)
@@ -98,7 +138,9 @@ def main():
     proj = Path(a.project).resolve()
     story = json.loads((proj / "story.json").read_text())
     cfg = story.get("voice", {})
-    engine = a.engine or cfg.get("engine", "piper")
+    engine = a.engine or cfg.get("engine", "pocket")
+    if engine == "pocket":
+        cfg = {**POCKET_DEFAULTS, **cfg}
     gap = a.gap if a.gap is not None else story.get("gap", 0.12)
     lead, tail = story.get("leadIn", 0.15), story.get("tail", 1.0)
     bdir = proj / "build" / "audio"

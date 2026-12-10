@@ -24,7 +24,9 @@ Pipeline (semua lokal, deterministik):
 cd <skill-dir> && npm install                    # three
 # Playwright + Chromium: npm i -g playwright && npx playwright install chromium (skip kalau sudah ada)
 pip install openai-whisper numpy                 # alignment caption
-# TTS, pilih salah satu:
+# TTS DEFAULT = narator cowok Indonesia (engine "pocket", suara voices/narrator-cowok-id.wav):
+pip install pocket-tts  # Pocket TTS Indonesian (CC-BY-4.0), offline setelah model terunduh dari HF
+# alternatif:
 pip install piper-tts   # offline; voice: huggingface.co/rhasspy/piper-voices (id_ID-news_tts-medium, en_US-ryan-high)
 pip install edge-tts    # gratis, butuh internet; id-ID-ArdiNeural / id-ID-GadisNeural / en-US-AndrewNeural
 # atau ELEVENLABS_API_KEY untuk suara paling natural, atau rekam suara sendiri (engine "files")
@@ -47,8 +49,8 @@ projects/<slug>/scene.js     # salin dari examples/bata-selang-seling/scene.js l
 `story.json`:
 ```json
 { "title": "...", "handle": "@akun", "lang": "id",
-  "voice": { "engine": "piper", "model": "/path/voice.onnx", "lengthScale": 0.82 },
-  "gap": 0.1, "captionWords": 3,
+  "voice": { "engine": "pocket", "tempo": 0.82, "tries": 3 },
+  "gap": 0.28, "captionWords": 3,
   "beats": [
     { "id": "naif", "tag": "problem", "hud": "Bata [ditumpuk] lurus", "text": "Kalau kamu … *kata kunci* …" },
     { "id": "detail", "zoom": 3, "text": "..." },
@@ -76,7 +78,13 @@ Durasi > 75 s tetap OK kalau itu suara user — jangan potong isinya tanpa izin.
 python3 scripts/voice.py projects/<slug>        # build/voice.wav + build/timings.json
 python3 scripts/align.py projects/<slug>        # build/words.json (Whisper; --no-whisper utk draft)
 ```
-Cek durasi: 45–75 s ideal. Terlalu lambat → `lengthScale` 0.8 (piper) / `rate +15%` (edge).
+**Suara default = narator cowok Indonesia** (`"engine": "pocket"`, juga dipakai kalau `voice` kosong):
+Pocket TTS meniru `voices/narrator-cowok-id.wav` (Common Voice, CC0). Tiap beat dibuat `tries` kali
+dan diambil take yang paling cocok menurut Whisper. Model ini tidak punya pengatur kecepatan, jadi
+`tempo` 0.82 yang memperlambat (bicara aslinya cepat). Ganti suara: `"prompt": "voices/<rekaman 6–10 s>.wav"`
+(relatif ke project atau skill). Nama asing tulis fonetik di `say` ("Praim Kristiano"); "Priiit"/onomatope
+sering tidak terbaca, jadi tutup pakai SFX.
+Cek durasi: 45–75 s ideal. Terlalu lambat → `tempo` 0.9 (pocket) / `lengthScale` 0.8 (piper) / `rate +15%` (edge).
 Re-generate satu beat saja: `voice.py … --only beatId`.
 
 ### 4. Scene
@@ -109,7 +117,8 @@ Buat caption + komentar pin + saran cover sesuai template di `references/script-
 - Infografis (timbangan, tumpukan uang, angka) taruh di "lapangan" depan kamera, jarak kamera ≥ 2.5× lebarnya.
 - Sinkronkan aksi ke kata yang diucapkan: `st.wordT('beatId', 'kata')` → detik saat kata itu mulai.
 - Halaman di-serve lewat HTTP lokal oleh `render.mjs` (ES modules tidak jalan di `file://`).
-- `edge-tts` butuh WebSocket ke Microsoft; di container cloud yang memblok WebSocket pakai piper.
+- `edge-tts` butuh WebSocket ke Microsoft; di container cloud yang memblok WebSocket pakai pocket (default).
+- Piper `id_ID-news_tts-medium` itu suara **perempuan**; jangan dipakai kalau user minta suara cowok.
 - Whisper model `base` cukup untuk timing (teks caption tetap dari naskah, bukan hasil transkrip).
 - Musik: pakai yang royalty-free atau tambahkan musik trending langsung di app IG/TikTok
   (lebih bagus buat reach) — render tanpa `--music`.
