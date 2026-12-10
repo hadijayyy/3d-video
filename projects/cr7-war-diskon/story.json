@@ -3,11 +3,11 @@
   "handle": "",
   "lang": "id",
   "voice": {
-    "engine": "piper",
-    "model": "/tmp/claude-0/-home-user-3d-video/65ac16bf-a752-502f-b85a-06455b5939ce/scratchpad/piper/id_ID-news_tts-medium.onnx",
-    "lengthScale": 0.7
+    "engine": "files",
+    "trimDb": -40,
+    "tempo": 0.82
   },
-  "gap": 0.12,
+  "gap": 0.28,
   "captionWords": 3,
   "drift": 0.04,
   "tagText": {
@@ -30,7 +30,7 @@
       "tag": "problem",
       "hud": "Prime [CR7]",
       "text": "Prime Cristiano Ronaldo pernah bikin bek-bek terbaik dunia *ketakutan*.",
-      "say": "Praim Kristiano Ronaldo, pernah bikin bek bek terbaik dunia ketakutan."
+      "say": "Praim Kristiano Ronaldo, pernah bikin bek-bek terbaik dunia, ketakutan."
     },
     {
       "id": "hook2",
@@ -41,8 +41,8 @@
     {
       "id": "jam",
       "hud": "Kick-off [00.00]",
-      "text": "Pertandingannya dimulai tepat pukul *00.00*.",
-      "say": "Pertandingannya dimulai tepat pukul dua belas malam."
+      "text": "Pertandingannya dimulai tepat jam *00.00*.",
+      "say": "Pertandingannya dimulai, tepat jam dua belas malam."
     },
     {
       "id": "stats",
@@ -61,7 +61,7 @@
       "tag": "solution",
       "hud": "Kick-[off]!",
       "text": "*PEEEEP!* Pertandingan dimulai!",
-      "say": "Priiiit! Pertandingan dimulai!",
+      "say": "Priiit. Pertandingan dimulai.",
       "sfx": null
     },
     {
@@ -115,13 +115,14 @@
       "tag": "result",
       "hud": "CR7 [0-1] Emak",
       "text": "Dan pertandingan berakhir! Prime Cristiano Ronaldo kalah tipis *0-1* dari emak-emak Indonesia.",
-      "say": "Dan pertandingan berakhir! Praim Kristiano Ronaldo, kalah tipis nol satu, dari emak emak Indonesia."
+      "say": "Dan, pertandingan, berakhir. Praim Kristiano Ronaldo, kalah tipis, nol, satu. Dari emak-emak, Indonesia."
     },
     {
       "id": "ternyata",
       "hud": "Lewati [5 bek]",
       "text": "Ternyata, melewati *lima bek* bukanlah tantangan terbesarnya...",
-      "sfx": "pop"
+      "sfx": "pop",
+      "say": "Ternyata, melewati lima bek, bukanlah tantangan terbesarnya."
     },
     {
       "id": "jari",
