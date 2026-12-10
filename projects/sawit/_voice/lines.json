@@ -1,0 +1,134 @@
+[
+ {
+  "id": "l1",
+  "text": "Bagaimana kalau 11 pemain Manchester United…",
+  "say": "Bagaimana kalau sebelas pemain Manchester United...",
+  "rate": "+2%"
+ },
+ {
+  "id": "l2",
+  "text": "harus melawan SATU BIJI SAWIT?",
+  "say": "harus melawan... satu biji sawit?",
+  "rate": "-4%",
+  "pitch": "-4Hz"
+ },
+ {
+  "id": "l3",
+  "text": "Awalnya, MU sangat percaya diri.",
+  "say": "Awalnya, Em Yu sangat percaya diri."
+ },
+ {
+  "id": "l4",
+  "text": "Bagaimana tidak? Mereka punya 11 pemain profesional.",
+  "say": "Bagaimana tidak? Mereka punya sebelas pemain profesional."
+ },
+ {
+  "id": "l5",
+  "text": "Lawannya? Bahkan tidak punya kaki."
+ },
+ {
+  "id": "l6",
+  "text": "Peluit dibunyikan. MU langsung mendominasi pertandingan.",
+  "say": "Peluit dibunyikan. Em Yu langsung mendominasi pertandingan.",
+  "rate": "+12%"
+ },
+ {
+  "id": "l7",
+  "text": "27 tembakan dilepaskan…",
+  "say": "Dua puluh tujuh tembakan dilepaskan...",
+  "rate": "+12%"
+ },
+ {
+  "id": "l8",
+  "text": "tapi tidak satu pun berhasil menjadi gol.",
+  "rate": "+6%"
+ },
+ {
+  "id": "l9",
+  "text": "Para pemain mulai frustrasi."
+ },
+ {
+  "id": "l10",
+  "text": "Sementara biji sawit itu… masih belum bergerak.",
+  "say": "Sementara biji sawit itu... masih belum bergerak.",
+  "rate": "-2%"
+ },
+ {
+  "id": "l11",
+  "text": "Namun, pada menit-menit akhir… sesuatu yang tidak masuk akal terjadi.",
+  "say": "Namun, pada menit-menit akhir... sesuatu yang tidak masuk akal terjadi.",
+  "rate": "+2%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "l12",
+  "text": "Biji sawit itu mulai menggelinding!",
+  "rate": "+14%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "l13",
+  "text": "Bek MU panik. Kiper maju.",
+  "say": "Bek Em Yu, panik! Kiper maju!",
+  "rate": "+18%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "l14",
+  "text": "Semua pemain mencoba menghentikannya…",
+  "rate": "+16%",
+  "pitch": "+5Hz"
+ },
+ {
+  "id": "l15",
+  "text": "Tapi biji sawit itu membentur kaki bek, memantul ke arah gawang, dan…",
+  "say": "Tapi biji sawit itu membentur kaki bek, memantul ke arah gawang, dan...",
+  "rate": "+18%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "l16",
+  "text": "GOOOOOOL!",
+  "say": "Goooooooooooooool!",
+  "rate": "-45%",
+  "pitch": "+14Hz",
+  "asr": "Gol"
+ },
+ {
+  "id": "l17",
+  "text": "Pertandingan berakhir."
+ },
+ {
+  "id": "l18",
+  "text": "Manchester United kalah 0–1 dari satu biji sawit.",
+  "say": "Manchester United kalah, nol satu, dari satu biji sawit.",
+  "asr": "Manchester United kalah 0-1 dari satu biji sawit.",
+  "rate": "+4%"
+ },
+ {
+  "id": "l19",
+  "text": "11 pemain profesional…",
+  "say": "Sebelas pemain profesional...",
+  "rate": "-2%"
+ },
+ {
+  "id": "l20",
+  "text": "dikalahkan oleh benda yang bahkan tidak bisa merayakan kemenangan."
+ },
+ {
+  "id": "l21",
+  "text": "Dan sejak hari itu, dunia sepak bola mengenal satu nama…",
+  "say": "Dan sejak hari itu, dunia sepak bola mengenal satu nama...",
+  "rate": "-4%",
+  "pitch": "-3Hz"
+ },
+ {
+  "id": "l22",
+  "text": "THE PALM OIL GOAT.",
+  "say": "The Palm Oil GOAT.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-14%",
+  "pitch": "-8Hz",
+  "asr": "The palm oil goat"
+ }
+]
