@@ -226,8 +226,8 @@ for e in EV('shot'):
     if e['k'] < 2 or e['k'] % 4 == 0 or e['post']: add(amb, ooh(1.6), e['t'] + .45, db(-27 if e['post'] else -31), r2.uniform(-.3, .3))
 add(amb, ooh(2.0), CUT['frustrate'] + .2, db(-22), 0)
 # the eruption
-add(amb, cheer(4.5, 1.0), R - .05, db(-14), -.15); add(amb, cheer(4.5, 1.0), R + .02, db(-14), .15)
-add(amb, roar(4.0, 1.0), R, db(-18), 0)
+add(amb, cheer(4.5, 1.0), R - .05, db(-17), -.15); add(amb, cheer(4.5, 1.0), R + .02, db(-17), .15)
+add(amb, roar(4.0, 1.0), R, db(-21), 0)
 add(amb, applause(CUT['hero'] - CUT['fulltime'] + 1), CUT['fulltime'], db(-22), 0)
 add(amb, cheer(3.5, .8), 71.75, db(-20), 0); add(amb, applause(B['freeze'] - CUT['goat']), CUT['goat'], db(-22), .1)
 # slow motion: everything muffled (apply a low-pass to the crowd during it)
@@ -237,6 +237,7 @@ for c in range(2): amb[a:b, c] = lp(amb[a:b, c], 500) * 1.6
 amb[int(B['freeze'] * SR):] *= .35
 
 on = voices(E, vo)
+g0 = int(first('roar') * SR); vo[g0:g0 + int(3.6 * SR)] *= db(3)   # the commentator's held GOOOL rides on top of the roar
 bus(vo, fx, amb, mus, on, os.path.join(HERE, 'out', 'mix.wav'), mus_db=-5.5)
 if os.environ.get('MIXDEBUG'):   # per-line voice-over-bed report
     rms = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-12)
