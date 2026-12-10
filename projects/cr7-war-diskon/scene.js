@@ -83,9 +83,9 @@ function jumbo(g, w, h, q) {
     txt(g, 'CHECKOUT DIANULIR', w / 2, h * 0.89, h * 0.13);
   } else if (m === 'score') {
     txt(g, 'FULL TIME', w / 2, h * 0.17, h * 0.12, GOLD, 900);
-    txt(g, 'CR7', w * 0.2, h * 0.55, h * 0.2);
-    txt(g, '0 - 1', w * 0.5, h * 0.55, h * 0.3, GOLD);
-    txt(g, 'EMAK', w * 0.8, h * 0.55, h * 0.2);
+    txt(g, 'CR7', w * 0.15, h * 0.55, h * 0.18);
+    txt(g, '0 - 1', w * 0.5, h * 0.55, h * 0.28, GOLD);
+    txt(g, 'EMAK', w * 0.85, h * 0.55, h * 0.18);
   } else {
     txt(g, 'WAR DISKON CUP', w / 2, h * 0.3, h * 0.15, ORANGE, 900);
     txt(g, 'CR7 vs EMAK-EMAK', w / 2, h * 0.65, h * 0.17, '#ffffff', 900);
