@@ -1,0 +1,139 @@
+[
+ {
+  "id": "l1",
+  "text": "Tony Stark udah meninggal.",
+  "rate": "+2%",
+  "pitch": "-3Hz"
+ },
+ {
+  "id": "l2",
+  "text": "Dan Stark Industries… sekarang punya Danantara.",
+  "say": "Dan Stark Industries... sekarang punya Danantara.",
+  "rate": "+4%"
+ },
+ {
+  "id": "l3",
+  "text": "Doom udah di depan pintu.",
+  "say": "Dum udah di depan pintu."
+ },
+ {
+  "id": "l4",
+  "text": "Avengers butuh armor baru, cepet.",
+  "say": "Avenjers butuh armor baru, cepet."
+ },
+ {
+  "id": "l5",
+  "text": "Masalahnya, sekarang pengajuan armor harus lewat… nota dinas.",
+  "say": "Masalahnya, sekarang pengajuan armor harus lewat... nota dinas."
+ },
+ {
+  "id": "l6",
+  "text": "Hari pertama, rapat koordinasi."
+ },
+ {
+  "id": "l7",
+  "text": "Hari kedua, rapat lanjutan buat bahas hasil rapat koordinasi.",
+  "rate": "+14%"
+ },
+ {
+  "id": "l8",
+  "text": "Hari ketiga keluar keputusan: armor wajib lolos TKDN dulu.",
+  "say": "Hari ketiga keluar keputusan: armor wajib lolos Te Ka De En dulu."
+ },
+ {
+  "id": "l9",
+  "text": "Arc reactor impor, jadi nggak boleh. Diganti genset.",
+  "say": "Ark riaktor impor, jadi nggak boleh. Diganti genset."
+ },
+ {
+  "id": "l10",
+  "text": "JARVIS juga dipensiunkan, diganti chatbot yang tiap ditanya cuma jawab:",
+  "say": "Jarvis juga dipensiunkan, diganti chatbot yang tiap ditanya cuma jawab:",
+  "rate": "+12%"
+ },
+ {
+  "id": "l11",
+  "text": "“Mohon maaf, silakan hubungi call center kami.”",
+  "say": "Mohon maaf, silakan hubungi kol senter kami.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-4%",
+  "pitch": "+2Hz",
+  "asr": "Mohon maaf, silakan hubungi call center kami."
+ },
+ {
+  "id": "l12",
+  "text": "Struktur organisasi juga berubah. Komisaris nambah tujuh orang."
+ },
+ {
+  "id": "l13",
+  "text": "Nggak ada yang bisa terbang, tapi semuanya jago rapat di hotel."
+ },
+ {
+  "id": "l14",
+  "text": "Doom makin dekat. Thor nanya:",
+  "say": "Dum makin dekat. Thor nanya:"
+ },
+ {
+  "id": "l15",
+  "text": "“Armornya mana?”",
+  "say": "Armornya mana?",
+  "rate": "-8%",
+  "pitch": "-14Hz",
+  "asr": "Armornya mana?"
+ },
+ {
+  "id": "l16",
+  "text": "“Masih nunggu tanda tangan. Bapaknya lagi dinas luar.”",
+  "say": "Masih nunggu tanda tangan. Bapaknya lagi dinas luar.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+2%",
+  "asr": "Masih nunggu tanda tangan. Bapaknya lagi dinas luar."
+ },
+ {
+  "id": "l17",
+  "text": "Akhirnya Doom dateng sendiri ke kantor pusat.",
+  "say": "Akhirnya Dum, dateng sendiri ke kantor pusat."
+ },
+ {
+  "id": "l18",
+  "text": "Dia buka topeng… dan mukanya mirip banget Tony Stark.",
+  "say": "Dia buka topeng... dan mukanya, mirip banget Tony Stark.",
+  "rate": "-2%",
+  "pitch": "-3Hz"
+ },
+ {
+  "id": "l19",
+  "text": "Semua orang kaget. Satpam lobi cuma bilang:"
+ },
+ {
+  "id": "l20",
+  "text": "“Pak, tamu wajib tukar KTP.”",
+  "say": "Pak, tamu wajib tukar KTP.",
+  "rate": "-6%",
+  "pitch": "-6Hz",
+  "asr": "Pak, tamu wajib tukar KTP."
+ },
+ {
+  "id": "l21",
+  "text": "Doom ngisi buku tamu, dapet nomor antrean 47.",
+  "say": "Dum, ngisi buku tamu, dapet nomor antrean empat puluh tujuh."
+ },
+ {
+  "id": "l22",
+  "text": "Tiga jam kemudian, dia pulang."
+ },
+ {
+  "id": "l23",
+  "text": "Dunia selamat. Bukan karena Avengers. Tapi karena birokrasi.",
+  "say": "Dunia selamat. Bukan karena Avenjers. Tapi karena, birokrasi.",
+  "rate": "-6%",
+  "pitch": "-4Hz"
+ },
+ {
+  "id": "l24",
+  "text": "Dan armor baru itu? Sampai hari ini… masih nunggu tanda tangan.",
+  "say": "Dan armor baru itu? Sampai hari ini... masih nunggu tanda tangan.",
+  "rate": "-4%",
+  "pitch": "-3Hz"
+ }
+]
