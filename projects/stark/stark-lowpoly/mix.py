@@ -176,11 +176,12 @@ mus += muz
 
 # I — the over-the-top 'epic orchestral' finale (77.95–85.15), D major
 E0 = B['epic']; HIT = B['hit']
-seq = [(E0, ['D2', 'A2', 'D3', 'F#3', 'A3'], 1.2), (E0 + 1.25, ['A#1', 'F2', 'A#2', 'D3', 'F3'], 1.2), (E0 + 2.5, ['C2', 'G2', 'C3', 'E3', 'G3'], 1.2), (E0 + 3.75, ['A1', 'E2', 'A2', 'C#3', 'E3'], 1.2)]
+ST = (HIT - E0 - .9) / 4   # four chords, then a riser into the hit
+seq = [(E0 + k * ST, ps, ST - .05) for k, ps in enumerate([['D2', 'A2', 'D3', 'F#3', 'A3'], ['A#1', 'F2', 'A#2', 'D3', 'F3'], ['C2', 'G2', 'C3', 'E3', 'G3'], ['A1', 'E2', 'A2', 'C#3', 'E3']])]
 for t, ps, d in seq:
     add(mus, brass(ps, d, .9, 2000), t, db(-9), 0); add(mus, choir(ps[1:], d + .3, .55), t, db(-14), 0); add(mus, verb(taiko(62, 1.0), 1.4, .4, .3), t, db(-9), 0)
-    for j in range(1, 4): add(mus, taiko(80, .6), t + j * .3125, db(-15), .3 * (-1) ** j)
-add(mus, riser(HIT - (E0 + 4.95), 300, 7000, .8), E0 + 4.95, db(-16), 0)
+    for j in range(1, 4): add(mus, taiko(80, .6), t + j * ST / 4, db(-15), .3 * (-1) ** j)
+add(mus, riser(HIT - (E0 + 4 * ST - .3), 300, 7000, .8), E0 + 4 * ST - .3, db(-16), 0)
 for j in range(8): add(mus, taiko(76, .5), HIT - .8 + j * .1, db(-14 + j * .6), .2 * (-1) ** j)
 add(mus, brass(['D2', 'A2', 'D3', 'F#3', 'A3', 'D4', 'F#4'], 1.9, 1.0, 2600), HIT, db(-6), 0)
 add(mus, choir(['D3', 'A3', 'D4', 'F#4'], 2.2, .7), HIT, db(-11), 0)

@@ -897,7 +897,7 @@ function bubble(t, id, text, t0, x, y, w, mine, report = true) {   // chat bubbl
   g.fillStyle = mine ? '#ffffff' : '#1d2330'; g.textBaseline = 'middle'; g.textAlign = 'left';
   lines.forEach((s, i) => g.fillText(s, bx + 30, y + 42 + i * 52));
   g.restore();
-  if (report && p > .98) shown[id] = { text, box: [bx, y, bx + bw, y + bh] };
+  if (report && t - t0 > .42) shown[id] = { text, box: [bx, y, bx + bw, y + bh] };
   return bh;
 }
 function orgBox(x, y, w, h, label, col, a = 1) {
@@ -909,7 +909,7 @@ function hud(t, sh) {
   for (const k in shown) delete shown[k];
   const id = sh.id;
   if (id === 'unmask') { g.fillStyle = '#000'; g.fillRect(0, 0, W, 120); g.fillRect(0, H - 120, W, 120); }
-  if (id === 'lab') tag(t, 'urgent', 'URGENT', W / 2, 330, 7.35, sh.t1, { size: 80, color: '#ffffff', plate: 'rgba(200,24,34,.92)', stagger: .02 });
+  if (id === 'lab') tag(t, 'urgent', 'URGENT', W / 2, 330, 7.1, sh.t1, { size: 80, color: '#ffffff', plate: 'rgba(200,24,34,.92)', stagger: .02 });
   if (id === 'rapat1') tag(t, 'hari1', 'HARI 1', W / 2, 300, T.day1, sh.t1, { size: 76, plate: 'rgba(20,28,48,.85)' });
   if (id === 'rapat2') tag(t, 'hari2', 'HARI 2', W / 2, 300, T.day2 + .95, sh.t1, { size: 76, plate: 'rgba(20,28,48,.85)' });
   if (id === 'rapat3') { tag(t, 'hari3', 'HARI 3', W / 2, 300, T.day3 + .05, sh.t1, { size: 76, plate: 'rgba(20,28,48,.85)' }); stampTag(t, 'tkdn', 'WAJIB TKDN', W / 2, 640, T.tkdn, sh.t1, { size: 96 }); }
@@ -951,13 +951,13 @@ function hud(t, sh) {
     if (a > .99 && 220 - scroll > 170) shown.org1 = { text: 'DIREKTUR UTAMA', box: [W / 2 - 230, 220 - scroll, W / 2 + 230, 300 - scroll] };
     if (a > .99 && 360 - scroll > 170) shown.org2 = { text: 'DIREKSI', box: [W / 2 - 430, 360 - scroll, W / 2 + 430, 430 - scroll] };
     if (a > .99 && 520 - scroll > 170) shown.org3 = { text: 'KOMISARIS UTAMA', box: [W / 2 - 210, 520 - scroll, W / 2 + 210, 598 - scroll] };
-    if (t >= KOM_T[0] + .3) shown.kom = { text: 'KOMISARIS', box: [W / 2 - 190, Math.max(180, 660 - scroll), W / 2 + 190, Math.min(1280, lastY - scroll)] };
+    if (t >= KOM_T[0] + .15) shown.kom = { text: 'KOMISARIS', box: [W / 2 - 190, Math.max(180, 660 - scroll), W / 2 + 190, Math.min(1280, lastY - scroll)] };
     if (t >= 40.6) { const p = Math.min(1.2, pop(t, 40.6, .35)); g.save(); g.translate(W - 230, 330); g.rotate(.12); g.scale(p, p); g.fillStyle = '#d61f2a'; g.beginPath(); g.arc(0, 0, 110, 0, TAU); g.fill();
-      g.font = '600 110px "Josefin Sans"'; g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('+7', 0, 10); g.restore(); if (t > 41.0) shown.plus7 = { text: '+7', box: [W - 340, 220, W - 120, 440] }; }
+      g.font = '600 110px "Josefin Sans"'; g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('+7', 0, 10); g.restore(); if (t > 40.85) shown.plus7 = { text: '+7', box: [W - 340, 220, W - 120, 440] }; }
   }
   if (id === 'hotel') tag(t, 'terbang', 'BISA TERBANG: 0', W / 2, 330, T.terbang, sh.t1, { size: 70, plate: 'rgba(20,28,48,.85)', stagger: .02 });
-  if (id === 'wait') tag(t, 'later', '3 JAM KEMUDIAN', W / 2, 560, T.later, sh.t1, { size: 74, plate: 'rgba(20,28,48,.85)', stagger: .02 });
-  if (id === 'saved') { tag(t, 'biro', 'BIROKRASI', W / 2, 420, T.birokrasi, sh.t1 + .01, { size: 118, color: '#ffd45a', stagger: .03 }); glint(W / 2 + 290, 340, seg(t, T.birokrasi + .4, T.birokrasi + 1.2), 90); }
+  if (id === 'wait' || id === 'exit') tag(t, 'later', '3 JAM KEMUDIAN', W / 2, 560, T.later, 78.45, { size: 74, plate: 'rgba(20,28,48,.85)', stagger: .02 });
+  if (id === 'saved') { tag(t, 'biro', 'BIROKRASI', W / 2, 420, T.birokrasi, sh.t1 + .01, { size: 118, color: '#ffd45a', stagger: .015 }); glint(W / 2 + 290, 340, seg(t, T.birokrasi + .4, T.birokrasi + 1.2), 90); }
   const L = subAt(t);
   if (L) {
     { const gr = g.createLinearGradient(0, SUB_Y - 190, 0, SUB_Y + 190); gr.addColorStop(0, 'rgba(6,8,18,0)'); gr.addColorStop(.5, `rgba(6,8,18,${.38 * ss(seg(t, L.cue[0], L.cue[0] + .15))})`); gr.addColorStop(1, 'rgba(6,8,18,0)'); g.fillStyle = gr; g.fillRect(0, SUB_Y - 190, W, 380); }

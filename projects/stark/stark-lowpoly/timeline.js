@@ -50,10 +50,10 @@ export const T = {
   alarm: 7.0,                      // red alert in the lab
   nota: 12.05, stamp: 13.05,       // l5 "nota dinas" @ 12.05 → DISPOSISI stamp slams
   day1: 13.75, day2: 16.5, day3: 20.3, ff0: 16.45, ff1: 17.3,   // HARI 1/2/3; wall clock fast-forward
-  tkdn: 22.25,                     // l8 "TKDN" @ 22.77
-  impor: 25.85, genset: 28.0,      // l9 "impor" @ ~25.9, "genset" @ 28.02
+  tkdn: 22.0,                      // l8 "TKDN" @ 22.77
+  impor: 25.5,  genset: 28.0,      // l9 "impor" @ ~25.9, "genset" @ 28.02
   pensiun: 29.75, chatbot: 31.0, ask: 31.25, reply: 32.85,      // l10 "chatbot" @ 31.04; l11 @ 33.10
-  komisaris: 40.15, tujuh: 41.1,   // l12
+  komisaris: 39.95, tujuh: 41.1,   // l12
   terbang: 43.0, hotel: 45.05,     // l13
   ask2: 49.45,                     // l15 Thor
   dinas: 55.08, fizzle: 56.45,     // l16 "dinas luar"; Thor's little lightning dies
@@ -61,7 +61,7 @@ export const T = {
   jolt: 64.3, cut: 65.8, ktp: 69.5, // everyone jumps; hard cut to the guard (sting stops dead)
   pen: 71.3, ticket: 73.6,         // l21 "nomor" @ 73.09, "47" @ 73.73
   later: 75.3, leave: 77.0,        // "tiga jam kemudian"
-  epic: 77.95, birokrasi: 83.0,    // l23 "birokrasi" @ 83.09
+  epic: 77.95, birokrasi: 82.5,    // l23 "birokrasi" @ 83.09
   gudang: 85.15, piano: 88.5, fade0: 89.2,                       // l24 "masih nunggu" @ 88.51
 };
 export const pop = (t, t0, d = 0.32) => { const s = (t - t0) / d; if (s <= 0) return 0; return 1 - Math.exp(-s * 4.2) * Math.cos(s * 7.5); };
