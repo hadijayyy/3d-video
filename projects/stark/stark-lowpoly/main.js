@@ -912,7 +912,7 @@ function hud(t, sh) {
   if (id === 'lab') tag(t, 'urgent', 'URGENT', W / 2, 330, 7.1, sh.t1, { size: 80, color: '#ffffff', plate: 'rgba(200,24,34,.92)', stagger: .02 });
   if (id === 'rapat1') tag(t, 'hari1', 'HARI 1', W / 2, 300, T.day1, sh.t1, { size: 76, plate: 'rgba(20,28,48,.85)' });
   if (id === 'rapat2') tag(t, 'hari2', 'HARI 2', W / 2, 300, T.day2 + .95, sh.t1, { size: 76, plate: 'rgba(20,28,48,.85)' });
-  if (id === 'rapat3') { tag(t, 'hari3', 'HARI 3', W / 2, 300, T.day3 + .05, sh.t1, { size: 76, plate: 'rgba(20,28,48,.85)' }); stampTag(t, 'tkdn', 'WAJIB TKDN', W / 2, 640, T.tkdn, sh.t1, { size: 96 }); }
+  if (id === 'rapat3') { tag(t, 'hari3', 'HARI 3', W / 2, 300, T.day3 + .05, sh.t1, { size: 76, plate: 'rgba(20,28,48,.85)' }); stampTag(t, 'tkdn', 'WAJIB TKDN', W / 2, 640, T.tkdn, sh.t1 + .2, { size: 96 }); }
   if (id === 'reactor') { const b = tag(t, 'impor', 'IMPOR', W / 2, 360, T.impor, sh.t1, { size: 96, plate: 'rgba(200,24,34,.92)', stagger: .02 });
     if (b && t > T.impor + .35) { const e = ss(seg(t, T.impor + .35, T.impor + .55)); g.save(); g.strokeStyle = '#ffffff'; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(b[0] - 10, b[1] - 6); g.lineTo(lerp(b[0] - 10, b[2] + 10, e), lerp(b[1] - 6, b[3] - 6, e)); g.stroke(); g.restore(); } }
   if (id === 'jarvis') {
@@ -957,7 +957,7 @@ function hud(t, sh) {
   }
   if (id === 'hotel') tag(t, 'terbang', 'BISA TERBANG: 0', W / 2, 330, T.terbang, sh.t1, { size: 70, plate: 'rgba(20,28,48,.85)', stagger: .02 });
   if (id === 'wait' || id === 'exit') tag(t, 'later', '3 JAM KEMUDIAN', W / 2, 560, T.later, 78.45, { size: 74, plate: 'rgba(20,28,48,.85)', stagger: .02 });
-  if (id === 'saved') { tag(t, 'biro', 'BIROKRASI', W / 2, 420, T.birokrasi, sh.t1 + .01, { size: 118, color: '#ffd45a', stagger: .015 }); glint(W / 2 + 290, 340, seg(t, T.birokrasi + .4, T.birokrasi + 1.2), 90); }
+  if (id === 'saved') { tag(t, 'biro', 'BIROKRASI', W / 2, 420, T.birokrasi, sh.t1 + .2, { size: 118, color: '#ffd45a', stagger: .015 }); glint(W / 2 + 290, 340, seg(t, T.birokrasi + .4, T.birokrasi + 1.2), 90); }
   const L = subAt(t);
   if (L) {
     { const gr = g.createLinearGradient(0, SUB_Y - 190, 0, SUB_Y + 190); gr.addColorStop(0, 'rgba(6,8,18,0)'); gr.addColorStop(.5, `rgba(6,8,18,${.38 * ss(seg(t, L.cue[0], L.cue[0] + .15))})`); gr.addColorStop(1, 'rgba(6,8,18,0)'); g.fillStyle = gr; g.fillRect(0, SUB_Y - 190, W, 380); }
