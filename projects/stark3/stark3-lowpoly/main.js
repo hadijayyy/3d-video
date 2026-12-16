@@ -337,9 +337,9 @@ const pendant = (x, y, z) => [cyl(.004, .004, 3.4 - y, x, (3.4 + y) / 2 + .2, z,
 const BULB = GLOW('#ffd9a0', 3.2);
 {
   // —— lobby / hot desks (x 192…208, z −6…6) ——
-  const P_ = [...wood(16, 12, 200, -.02, 0, 40), box(16, .2, .2, 200, 3.5, -6, '#2a2d34'), box(16, 3.6, .2, 200, 1.8, -6.1, '#7a7e86'), box(.2, 3.6, 12, 208.1, 1.8, 0, '#6e727a'), box(.2, 3.6, 12, 191.9, 1.8, 0, '#6e727a'), box(16.4, .2, 12.4, 200, 3.65, 0, '#3a3e46')];
-  for (let i = 0; i < 14; i++) P_.push(box(.08, 3.4, .06, 194.4 + i * .1, 1.75, -5.97, '#a8774a'));   // wood slats
-  for (let i = 0; i < 8; i++) P_.push(box(16, .06, .06, 200, 3.45, -5 + i * 1.4, '#1d1f24'));   // exposed ceiling rails
+  const P_ = [...wood(16, 12, 200, -.02, 0, 40), box(16, .2, .2, 200, 3.5, -6, '#c8c0b0'), box(16, 3.6, .2, 200, 1.8, -6.1, '#e8e1d4'), box(.2, 3.6, 12, 208.1, 1.8, 0, '#dcd4c4'), box(.2, 3.6, 12, 191.9, 1.8, 0, '#dcd4c4'), box(16.4, .2, 12.4, 200, 3.65, 0, '#d4cdc0'), box(16, .12, .04, 200, .06, -5.99, '#8a6a48')];
+  for (let i = 0; i < 12; i++) P_.push(box(.08, 3.4, .06, 205.5 + i * .11, 1.75, -5.97, '#a8774a'));   // wood slats
+  for (let i = 0; i < 8; i++) P_.push(box(16, .06, .06, 200, 3.45, -5 + i * 1.4, '#3a3e46'));   // exposed ceiling rails
   // the long hot desk
   P_.push(rbox(6.2, .05, 1.1, 203.4, .75, 1.0, '#c8a070', .1), box(6.2, .02, .02, 203.4, .77, 1.55, '#8a6a48'));
   for (const x of [200.5, 203.4, 206.3]) for (const z of [.55, 1.45]) P_.push(box(.05, .73, .05, x, .37, z, '#1d1f24'));
@@ -363,18 +363,18 @@ const BULB = GLOW('#ffd9a0', 3.2);
   IN.add(merged(P_));
   for (const x of [201.2, 203.4, 205.6]) IN.add(at3(new THREE.Mesh(new THREE.SphereGeometry(.06, 8, 6), BULB), V(x, 2.33, 1.0)));
 }
-const PRICETX = ctex(1300, 860, (c, w, h, k) => {
+const PRICETX = ctex(900, 1220, (c, w, h, k) => {
   c.fillStyle = '#1e2a24'; c.fillRect(0, 0, w, h); c.strokeStyle = '#a8774a'; c.lineWidth = 34; c.strokeRect(17, 17, w - 34, h - 34);
-  ctext(c, 'DAFTAR PAKET', w / 2, 110, FONT(600, 74), '#f4e6c0');
-  c.strokeStyle = 'rgba(244,230,192,.5)'; c.lineWidth = 4; c.beginPath(); c.moveTo(w / 2, 180); c.lineTo(w / 2, h - 70); c.stroke();
-  if (k === 'hemat' || k === 'both') { ctext(c, 'PAKET HEMAT', w * .25, 240, FONT(600, 68), '#ffd45a');
-    ['meja', 'wifi', 'kopi sachet'].forEach((s, i) => { ctext(c, '✓ ' + s, w * .25, 360 + i * 105, '600 60px Quicksand', '#f4f2ec'); }); ctext(c, 'Rp 99rb', w * .25, 720, FONT(600, 64), '#7ad87a'); }
-  if (k === 'both') { ctext(c, 'PAKET SULTAN', w * .75, 240, FONT(600, 68), '#ff8ab0');
-    ctext(c, 'parkir jet', w * .75, 365, '600 60px Quicksand', '#f4f2ec');
-    c.save(); c.translate(w * .75, 520); c.fillStyle = '#d9a33a'; c.beginPath(); c.roundRect(-70, -20, 140, 110, 14); c.fill(); c.strokeStyle = '#d9a33a'; c.lineWidth = 18; c.beginPath(); c.arc(0, -24, 46, Math.PI, 0); c.stroke(); c.fillStyle = '#1e2a24'; c.beginPath(); c.arc(0, 26, 14, 0, TAU); c.fill(); c.fillRect(-6, 26, 12, 34); c.restore();
-    ctext(c, 'Rp 99jt', w * .75, 720, FONT(600, 64), '#ff8ab0'); }
+  ctext(c, 'DAFTAR PAKET', w / 2, 105, FONT(600, 74), '#f4e6c0');
+  c.strokeStyle = 'rgba(244,230,192,.5)'; c.lineWidth = 4; c.beginPath(); c.moveTo(70, 655); c.lineTo(w - 70, 655); c.stroke();
+  if (k === 'hemat' || k === 'both') { ctext(c, 'PAKET HEMAT', w / 2, 215, FONT(600, 70), '#ffd45a');
+    ['meja', 'wifi', 'kopi sachet'].forEach((s, i) => { ctext(c, '✓ ' + s, 170, 315 + i * 80, '600 58px Quicksand', '#f4f2ec', 'left'); }); ctext(c, 'Rp 99rb', w / 2, 590, FONT(600, 62), '#7ad87a'); }
+  if (k === 'both') { ctext(c, 'PAKET SULTAN', w / 2, 745, FONT(600, 70), '#ff8ab0');
+    ctext(c, '✓ parkir jet', w / 2 - 70, 855, '600 58px Quicksand', '#f4f2ec');
+    c.save(); c.translate(w - 190, 860); c.scale(.6, .6); c.fillStyle = '#d9a33a'; c.beginPath(); c.roundRect(-70, -20, 140, 110, 14); c.fill(); c.strokeStyle = '#d9a33a'; c.lineWidth = 18; c.beginPath(); c.arc(0, -24, 46, Math.PI, 0); c.stroke(); c.fillStyle = '#1e2a24'; c.beginPath(); c.arc(0, 26, 14, 0, TAU); c.fill(); c.fillRect(-6, 26, 12, 34); c.restore();
+    ctext(c, 'Rp 99jt', w / 2, 1060, FONT(600, 62), '#ff8ab0'); }
 });
-const PRICE = plane(2.6, 1.72, new THREE.MeshStandardMaterial({ map: PRICETX.tex, roughness: .9, emissiveMap: PRICETX.tex, emissive: '#ffffff', emissiveIntensity: .35 })); PRICE.position.set(198.4, 2.0, -5.98); IN.add(PRICE);
+const PRICE = plane(1.7, 2.3, new THREE.MeshStandardMaterial({ map: PRICETX.tex, roughness: .9, emissiveMap: PRICETX.tex, emissive: '#ffffff', emissiveIntensity: .35 })); PRICE.position.set(198.4, 2.0, -5.98); IN.add(PRICE);
 const NOTETX = ctex(500, 330, (c, w, h) => { c.fillStyle = '#fffbe8'; c.fillRect(0, 0, w, h); for (let i = 0; i < 9; i++) { c.fillStyle = 'rgba(120,160,220,.35)'; c.fillRect(0, 60 + i * 30, w, 2); }
   ctext(c, 'HARAP', w / 2, 120, FONT(600, 96), '#c41c24'); ctext(c, 'TENANG', w / 2, 230, FONT(600, 96), '#c41c24'); });
 const NOTE = plane(.46, .3, new THREE.MeshBasicMaterial({ map: NOTETX.tex, color: '#d8d8d8' })); NOTE.position.set(204.6, 2.38, -5.92); NOTE.rotation.z = .06; IN.add(NOTE);
@@ -401,8 +401,8 @@ const VSCR = plane(.42, .261, new THREE.MeshBasicMaterial({ map: LAPTX.tex, tone
 
 // —— the meeting room (x 225): seminar in front of the dead strategy table ——
 {
-  const P_ = [box(10, .04, 10, 225, -.02, -1, '#3a4250'), box(10, 3.6, .2, 225, 1.8, -5.1, '#5a5e66'), box(.2, 3.6, 10, 220, 1.8, -1, '#565a62'), box(.2, 3.6, 10, 230, 1.8, -1, '#565a62'), box(10.4, .2, 10.4, 225, 3.65, -1, '#2a2d34')];
-  for (let i = 0; i < 6; i++) P_.push(box(10, .03, .03, 225, .005, -5 + i * 1.6, '#4a5260'));
+  const P_ = [box(10, .04, 10, 225, -.02, -1, '#5a6a80'), box(10, 3.6, .2, 225, 1.8, -5.1, '#e6e1d6'), box(.2, 3.6, 10, 220, 1.8, -1, '#ddd6c8'), box(.2, 3.6, 10, 230, 1.8, -1, '#ddd6c8'), box(10.4, .2, 10.4, 225, 3.65, -1, '#d4cdc0'), box(10, .12, .04, 225, .06, -4.99, '#4a4e56')];
+  for (let i = 0; i < 6; i++) P_.push(box(10, .03, .03, 225, .005, -5 + i * 1.6, '#6a7a90'));
   // the old strategy table: round, a dead holo emitter ring in the middle, now holding seminar merch
   P_.push(cyl(1.15, 1.15, .08, 221.9, .76, -3.2, '#2a2d34', 32), tor(1.12, .03, 221.9, .8, -3.2, '#d9a33a', Math.PI / 2, 40), cyl(.35, .45, .72, 221.9, .36, -3.2, '#1d1f24', 16),
     cyl(.3, .3, .03, 221.9, .815, -3.2, '#3a4a5a', 24), tor(.3, .02, 221.9, .83, -3.2, '#5a7a9a', Math.PI / 2, 24));
@@ -427,13 +427,13 @@ const SLIDE = plane(2.9, 1.63, new THREE.MeshBasicMaterial({ map: SLIDETX.tex, t
 
 // —— lockers (x 240): the old weapon racks, now bag lockers; the pantry door held by a hammer ——
 {
-  const P_ = [...wood(9, 8, 241, -.02, -.5, 24), box(9, 3.6, .2, 241, 1.8, -4.1, '#6a6e76'), box(9.4, .2, 8.4, 241, 3.65, -.5, '#2a2d34')];
+  const P_ = [...wood(9, 8, 241, -.02, -.5, 24), box(9, 3.6, .2, 241, 1.8, -4.1, '#e6e1d6'), box(9.4, .2, 8.4, 241, 3.65, -.5, '#d4cdc0'), box(9, .12, .04, 241, .06, -3.99, '#4a4e56')];
   for (let i = 0; i < 7; i++) { const x = 237.6 + i * .58;
-    if (i === 4) { P_.push(box(.56, 2.0, .03, x, 1.0, -3.96, '#24272d'), box(.03, 2.0, .5, x - .265, 1.0, -3.72, '#3a3e46'), box(.03, 2.0, .5, x + .265, 1.0, -3.72, '#3a3e46'), box(.56, .03, .5, x, 1.985, -3.72, '#3a3e46'), box(.56, .03, .5, x, .015, -3.72, '#3a3e46')); continue; }
-    P_.push(rbox(.56, 2.0, .5, x, 1.0, -3.72, '#3a3e46', .03), box(.5, .02, .02, x, 1.96, -3.46, '#c41c24'), rbox(.03, .14, .02, x + .2, 1.05, -3.46, '#c8ccd4', .3), box(.3, .015, .01, x, 1.75, -3.465, '#1d1f24'), box(.3, .015, .01, x, 1.7, -3.465, '#1d1f24'));
-    P_.push(box(.16, .1, .006, x, 1.55, -3.465, '#f4f2ec')); }
+    if (i === 4) { P_.push(box(.56, 2.0, .03, x, 1.0, -3.96, '#26505f'), box(.03, 2.0, .5, x - .265, 1.0, -3.72, '#3d7d99'), box(.03, 2.0, .5, x + .265, 1.0, -3.72, '#3d7d99'), box(.56, .03, .5, x, 1.985, -3.72, '#3d7d99'), box(.56, .03, .5, x, .015, -3.72, '#3d7d99')); continue; }
+    P_.push(rbox(.56, 2.0, .5, x, 1.0, -3.72, '#3d7d99', .03), box(.5, .02, .02, x, 1.96, -3.46, '#c41c24'), rbox(.03, .14, .02, x + .2, 1.05, -3.46, '#c8ccd4', .3), box(.3, .015, .01, x, 1.75, -3.465, '#1d1f24'), box(.3, .015, .01, x, 1.7, -3.465, '#1d1f24'));
+    P_.push(box(.16, .1, .006, x, 1.55, -3.465, '#f4f2ec'), rbox(.05, .06, .025, x + .2, .9, -3.45, '#d9a33a', .2), tor(.016, .004, x + .2, .94, -3.45, '#c8ccd4', 0, 8)); }
   // an open locker: weapon-rack clips inside now hold a tote bag and a backpack
-  P_.push(rbox(.5, .03, .4, 239.92, 1.5, -3.75, '#2a2d34', .2), box(.03, 2.0, .5, 239.66, 1.0, -3.2, '#3a3e46'));
+  P_.push(rbox(.5, .03, .4, 239.92, 1.5, -3.75, '#2a2d34', .2), box(.03, 2.0, .5, 239.66, 1.0, -3.2, '#3d7d99'), rbox(.05, .07, .03, 239.64, 1.05, -2.98, '#d9a33a', .2));
   for (let i = 0; i < 3; i++) P_.push(box(.36, .04, .04, 239.92, .9 + i * .3, -3.9, '#d9a33a'));
   P_.push(rbox(.3, .36, .14, 239.92, 1.15, -3.7, '#d9b28a', .3), tube([V(239.82, 1.33, -3.7), V(239.92, 1.48, -3.7), V(240.02, 1.33, -3.7)], .008, '#b08a60', 10, 4), rbox(.3, .42, .2, 239.92, .55, -3.68, '#2a5a8a', .4), rbox(.2, .14, .05, 239.92, .48, -3.56, '#1d3a5a', .3));
   // bags hanging off a few closed handles + an umbrella leaning
@@ -451,14 +451,14 @@ const DSIGNTX = ctex(900, 160, (c, w, h) => { c.fillStyle = '#1d1f24'; c.fillRec
 const DNOTETX = ctex(460, 330, (c, w, h) => { c.fillStyle = '#fffbe8'; c.fillRect(0, 0, w, h); c.strokeStyle = '#2a5a8a'; c.lineWidth = 6; c.strokeRect(10, 10, w - 20, h - 20);
   ctext(c, 'SEDANG', w / 2, 82, FONT(600, 78), '#c41c24'); ctext(c, 'DIPAKAI', w / 2, 170, FONT(600, 78), '#c41c24'); ctext(c, '14.00–17.00', w / 2, 262, FONT(600, 60), '#1d2330'); });
 {
-  const P_ = [box(12, .04, 12, 260, -.02, -3, '#4a4e56'), box(12, .2, 12.4, 260, 3.65, -3, '#2a2d34')];
-  for (let i = 0; i < 8; i++) P_.push(box(12, .02, .02, 260, .005, 2 - i * 1.4, '#5a5e66'));
+  const P_ = [box(12, .04, 12, 260, -.02, -3, '#8a8478'), box(12, .2, 12.4, 260, 3.65, -3, '#d4cdc0')];
+  for (let i = 0; i < 8; i++) P_.push(box(12, .02, .02, 260, .005, 2 - i * 1.4, '#6a645a'));
   // corridor wall with a framed glass section and the double door
-  P_.push(box(3.6, 3.6, .2, 255.8, 1.8, -3.1, '#7a7e86'), box(3.6, 3.6, .2, 264.2, 1.8, -3.1, '#7a7e86'), box(2.4, .9, .2, 260, 3.15, -3.1, '#7a7e86'));
+  P_.push(box(3.6, 3.6, .2, 255.8, 1.8, -3.1, '#e6e1d6'), box(3.6, 3.6, .2, 264.2, 1.8, -3.1, '#e6e1d6'), box(2.4, .9, .2, 260, 3.15, -3.1, '#e6e1d6'), box(12, .12, .04, 260, .06, -2.99, '#4a4e56'));
   for (const x of [258.82, 260, 261.18]) P_.push(box(.08, 2.7, .12, x, 1.35, -3.06, '#2a2d34'));
   P_.push(box(2.44, .08, .12, 260, 2.7, -3.06, '#2a2d34'), box(2.44, .06, .12, 260, .03, -3.06, '#2a2d34'), box(.04, .5, .06, 259.85, 1.1, -2.98, '#c8ccd4'), box(.04, .5, .06, 260.15, 1.1, -2.98, '#c8ccd4'));
   // inside: dead tactical screens, a round table with batik cloth and snacks
-  P_.push(box(12, 3.6, .2, 260, 1.8, -8.6, '#3a3e46'), box(4.6, 1.9, .08, 260, 1.9, -8.45, '#111418'), box(1.5, 1.0, .08, 257.0, 2.1, -8.45, '#111418'), box(1.5, 1.0, .08, 263.0, 2.1, -8.45, '#111418'));
+  P_.push(box(12, 3.6, .2, 260, 1.8, -8.6, '#d8d0c2'), box(4.6, 1.9, .08, 260, 1.9, -8.45, '#111418'), box(1.5, 1.0, .08, 257.0, 2.1, -8.45, '#111418'), box(1.5, 1.0, .08, 263.0, 2.1, -8.45, '#111418'));
   const cloth = drapedCloth(.95, .74, 22, '#8a4a2a').map(gg => gg.translate(260, 0, -5.6)); P_.push(...cloth);
   for (let i = 0; i < 10; i++) { const a = i * TAU / 10; P_.push(cyl(.025, .03, .2, 260 + Math.sin(a) * .97, .55, -5.6 + Math.cos(a) * .97, '#e8c870', 6)); }   // batik dots on the skirt
   for (const [x, z] of [[259.7, -5.4], [260.35, -5.75], [259.95, -5.95]]) { P_.push(cyl(.14, .12, .02, x, .77, z, '#f4f2ec', 16)); for (let j = 0; j < 4; j++) P_.push(rbox(.06, .04, .06, x - .05 + (j % 2) * .08, .8, z - .03 + Math.floor(j / 2) * .07, ['#7ad87a', '#d9a33a', '#c8506a', '#f4e6c0'][j], .3)); }
@@ -498,6 +498,59 @@ const HANGLAMP = [];
 const UPG = plane(.8, 1.0, new THREE.MeshBasicMaterial({ map: UPGTX.tex, toneMapped: false })); UPG.position.set(282.2, 1.86, -4.935); IN.add(UPG);
 const SPIN = new THREE.Mesh(new THREE.RingGeometry(.052, .068, 24, 1, 0, 2.2), new THREE.MeshBasicMaterial({ color: '#ffffff', toneMapped: false })); SPIN.position.set(282.2, 1.512, -4.93); IN.add(SPIN);
 
+
+// —————————————————— set dressing: windows, framed art, notice board, plants (no readable text) ——————————————————
+const WINTX2 = ctex(1200, 800, (c, w, h) => { const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#3a4a7a'); gr.addColorStop(.55, '#e8906a'); gr.addColorStop(1, '#f4c08a'); c.fillStyle = gr; c.fillRect(0, 0, w, h);
+  for (let i = 0; i < 16; i++) { const x = i * 80 - 10 + 20 * hash(i, 7), bw = 60 + 40 * hash(i, 8), bh = 220 + 380 * hash(i, 9); c.fillStyle = i % 3 ? '#2a2a44' : '#3a3450'; c.fillRect(x, h - bh, bw, bh);
+    c.fillStyle = 'rgba(255,214,150,.85)'; for (let yy = h - bh + 20; yy < h - 20; yy += 34) for (let xx = x + 10; xx < x + bw - 14; xx += 22) if (hash(xx * 3 + yy, i) > .45) c.fillRect(xx, yy, 10, 16); } });
+const ARTTX = [0, 1, 2, 3].map(k => ctex(400, 520, (c, w, h) => { const pal = [['#f4e6c8', '#e8906a', '#3d7d99', '#2a2d34'], ['#e8eef4', '#d9a33a', '#c8506a', '#1d2330'], ['#f2ece0', '#7ad8a0', '#3a6a8a', '#e8b423'], ['#2a2d3a', '#ff8ab0', '#ffd45a', '#7ac8ff']][k];
+  c.fillStyle = pal[0]; c.fillRect(0, 0, w, h);
+  if (k === 0) { c.fillStyle = pal[1]; c.beginPath(); c.arc(w * .55, h * .38, 120, 0, TAU); c.fill(); c.fillStyle = pal[2]; c.fillRect(0, h * .62, w, h * .38); c.fillStyle = pal[3]; c.fillRect(w * .2, h * .52, w * .08, h * .3); }
+  if (k === 1) { for (let i = 0; i < 5; i++) { c.fillStyle = pal[1 + i % 3]; c.fillRect(40 + i * 64, 80 + i * 40, 50, h - 160 - i * 40); } }
+  if (k === 2) { c.fillStyle = pal[2]; c.beginPath(); c.moveTo(0, h); c.lineTo(w * .4, h * .35); c.lineTo(w * .7, h * .7); c.lineTo(w, h * .45); c.lineTo(w, h); c.fill(); c.fillStyle = pal[3]; c.beginPath(); c.arc(w * .75, h * .2, 50, 0, TAU); c.fill(); c.fillStyle = pal[1]; c.fillRect(0, h * .85, w, h * .15); }
+  if (k === 3) { for (let i = 0; i < 6; i++) { c.strokeStyle = pal[1 + i % 3]; c.lineWidth = 18; c.beginPath(); c.arc(w / 2, h / 2, 40 + i * 30, i, i + 3.6); c.stroke(); } } }));
+const BOARDTX = ctex(600, 400, (c, w, h) => { c.fillStyle = '#b8895a'; c.fillRect(0, 0, w, h); for (let i = 0; i < 400; i++) { c.fillStyle = 'rgba(80,50,20,.15)'; c.fillRect(hash(i, 1) * w, hash(i, 2) * h, 3, 3); }
+  for (let i = 0; i < 9; i++) { const x = 40 + (i % 4) * 140 + 20 * hash(i, 3), y = 40 + Math.floor(i / 4) * 120 + 20 * hash(i, 4); c.save(); c.translate(x + 50, y + 45); c.rotate((hash(i, 5) - .5) * .3);
+    c.fillStyle = ['#fffbe8', '#ffe08a', '#bfe8ff', '#ffc8d8'][i % 4]; c.fillRect(-50, -45, 100, 90); c.fillStyle = 'rgba(40,40,60,.35)'; for (let l = 0; l < 4; l++) c.fillRect(-38, -25 + l * 16, 60 + 16 * hash(i, l), 5);
+    c.fillStyle = '#c41c24'; c.beginPath(); c.arc(0, -38, 6, 0, TAU); c.fill(); c.restore(); } });
+const CLOCKTX = ctex(256, 256, (c, w, h) => { c.fillStyle = '#fbfaf6'; c.beginPath(); c.arc(128, 128, 126, 0, TAU); c.fill(); c.fillStyle = '#1d2330'; for (let i = 0; i < 12; i++) { const a = i * TAU / 12; c.save(); c.translate(128 + Math.sin(a) * 104, 128 - Math.cos(a) * 104); c.rotate(a); c.fillRect(-4, -12, 8, i % 3 ? 16 : 26); c.restore(); }
+  c.strokeStyle = '#1d2330'; c.lineWidth = 9; c.beginPath(); c.moveTo(128, 128); c.lineTo(128 + 50, 128 - 30); c.stroke(); c.lineWidth = 6; c.beginPath(); c.moveTo(128, 128); c.lineTo(128 - 20, 128 - 80); c.stroke(); });
+const framed = (tx, w, h, x, y, z, ry = 0, frame = '#2a2d34') => { const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = ry;
+  g.add(merged([rbox(w + .08, h + .08, .04, 0, 0, -.02, frame, .1)])); const m = plane(w, h, new THREE.MeshStandardMaterial({ map: tx.tex, roughness: .8 })); m.position.z = .002; g.add(m); IN.add(g); return g; };
+{ // lobby: a big window wall on the left of the back wall (city at dusk), art above the coffee corner, more plants and a shelf
+  const win = plane(3.2, 2.3, new THREE.MeshBasicMaterial({ map: WINTX2.tex, toneMapped: false, color: new THREE.Color('#ffffff').multiplyScalar(.95) })); win.position.set(194.9, 1.85, -5.98); IN.add(win);
+  const P_ = [box(3.4, .1, .12, 194.9, .66, -5.95, '#2a2d34'), box(3.4, .1, .12, 194.9, 3.04, -5.95, '#2a2d34')];
+  for (const x of [193.25, 194.35, 195.45, 196.55]) P_.push(box(.08, 2.4, .12, x, 1.85, -5.95, '#2a2d34'));
+  P_.push(box(1.6, .04, .28, 202.0, 2.05, -5.86, '#a8774a'), box(1.6, .04, .28, 202.0, 2.55, -5.86, '#a8774a'));
+  for (let i = 0; i < 7; i++) P_.push(rbox(.06, .2 + .06 * hash(i, 2), .16, 201.4 + i * .1, 2.17 + .03 * hash(i, 2), -5.86, ['#c41c24', '#3d7d99', '#d9a33a', '#2a2d34', '#e8e4dc'][i % 5], .1));
+  P_.push(...plant(201.5, 2.57, -5.86, .35, '#e6e0d0', 21), ...plant(202.6, 2.57, -5.86, .3, '#c8a070', 22), ...mug(202.2, 2.07, -5.86, '#f4f2ec'));
+  P_.push(beanBag(206.95, -.85, '#c8506a'), ...plant(196.8, 0, -5.4, 1.0, '#c8a070', 23), ...plant(199.9, 0, -5.5, .8, '#e6e0d0', 24));
+  IN.add(merged(P_));
+  framed(ARTTX[0], .7, .9, 206.2, 1.6, -5.96);
+  framed(ARTTX[3], .9, 1.2, 208.0, 1.8, 2.0, -Math.PI / 2, '#d9a33a');
+}
+{ // meeting room: wall clock, two framed prints, a whiteboard on the left wall, a plant
+  const ck = plane(.42, .42, new THREE.MeshBasicMaterial({ map: CLOCKTX.tex, color: '#e8e8e8' })); ck.position.set(222.2, 2.75, -4.98); IN.add(ck);
+  IN.add(merged([cyl(.23, .23, .03, 222.2, 2.75, -5.0, '#2a2d34', 24).rotateX(0)]));
+  framed(ARTTX[1], .7, .9, 227.8, 1.9, -4.98); framed(ARTTX[2], .8, 1.04, 220.12, 1.8, -3.2, Math.PI / 2);
+  IN.add(merged([rbox(.04, 1.0, 1.7, 220.15, 1.5, -1.0, '#f4f4f0', .05), box(.06, .04, 1.7, 220.18, .98, -1.0, '#8a8f98'), ...plant(220.7, 0, -4.4, 1.3, '#e6e0d0', 25)]));
+}
+{ // locker hall: notice board, fire extinguisher, a bench, a ceiling light strip
+  const nb = plane(1.2, .8, new THREE.MeshStandardMaterial({ map: BOARDTX.tex, roughness: .9 })); nb.position.set(242.75, 1.55, -3.98); IN.add(nb);
+  const P_ = [rbox(1.28, .88, .03, 242.75, 1.55, -3.995, '#6a4a2a', .1)];
+  P_.push(cyl(.08, .08, .5, 236.85, .3, -3.85, '#c41c24', 12), cyl(.03, .03, .08, 236.85, .59, -3.85, '#2a2d34', 8), tube([V(236.85, .6, -3.85), V(236.95, .62, -3.75), V(236.93, .4, -3.72)], .012, '#1d1f24', 8, 4), box(.3, .3, .02, 236.85, 1.5, -3.99, '#c41c24'));
+  P_.push(rbox(2.0, .06, .4, 239.6, .45, -2.6, '#a8774a', .1), box(.06, .42, .36, 238.7, .22, -2.6, '#2a2d34'), box(.06, .42, .36, 240.5, .22, -2.6, '#2a2d34'), rbox(.3, .26, .14, 240.1, .61, -2.6, '#7a5aa8', .3));
+  P_.push(...plant(245.4, 0, -3.6, 1.1, '#e6e0d0', 26));
+  IN.add(merged(P_));
+  const strip = new THREE.Mesh(new THREE.BoxGeometry(6, .04, .2), GLOW('#fff4e0', 1.6)); strip.position.set(240.5, 3.52, -2.5); IN.add(strip);
+}
+{ // command corridor: plants by the door, framed prints, a bench
+  const P_ = [...plant(257.6, 0, -2.7, 1.3, '#e6e0d0', 27), ...plant(262.4, 0, -2.7, 1.2, '#c8a070', 28), rbox(1.4, .06, .4, 255.8, .45, -2.75, '#a8774a', .1), box(.06, .42, .36, 255.2, .22, -2.75, '#2a2d34'), box(.06, .42, .36, 256.4, .22, -2.75, '#2a2d34')];
+  IN.add(merged(P_));
+  framed(ARTTX[2], .7, .9, 256.3, 1.8, -2.99); framed(ARTTX[0], .7, .9, 263.6, 1.8, -2.99);
+  const strip = new THREE.Mesh(new THREE.BoxGeometry(5, .04, .2), GLOW('#fff4e0', 1.6)); strip.position.set(260, 3.52, -1.5); IN.add(strip);
+}
+
 const SET_OF = { land: 'sky', tower: 'sky', loop: 'sky' };
 for (const s of SHOTS) if (!SET_OF[s.id]) SET_OF[s.id] = 'in';
 
@@ -530,14 +583,14 @@ function cam(t, sh) {
     case 'land': case 'loop': landCam(hookTime(t)); break;
     case 'tower': look(V(lerp(-1, 1.5, e), lerp(-5, -8, e), lerp(40, 50, e)), V(0, lerp(-5.0, -5.6, e), 7), 50, .03); break;
     case 'lobby': look(V(lerp(199.6, 199.3, e), 1.5, lerp(1.6, .9, e)), V(198.4, 1.45, -5.9), 50, .12); break;
-    case 'board': look(V(198.5, 1.75, lerp(-2.6, -3.1, e)), V(198.4, 1.88, -5.98), 44, .08); break;
-    case 'meet': look(V(lerp(227.0, 226.7, e), 1.7, lerp(2.6, 2.1, e)), V(225.0, 1.5, -4.6), 48, .12); break;
+    case 'board': look(V(lerp(198.7, 198.5, e), 1.75, lerp(-1.4, -1.8, e)), V(198.4, 1.85, -5.98), 44, .08); break;
+    case 'meet': look(V(lerp(225.0, 224.85, e), 1.75, lerp(2.9, 2.5, e)), V(224.8, 1.55, -4.6), 52, .12); break;
     case 'locker': look(V(lerp(239.0, 239.5, e), 1.45, lerp(.6, .3, e)), V(239.9, 1.15, -3.7), 48, .1); break;
     case 'hammer': { const d = eio(seg(t, sh.t0 + .2, sh.t0 + 1.6)); look(V(lerp(244.6, 244.5, d), lerp(1.45, .5, d), lerp(-1.4, -2.15, d)), V(244.1, lerp(1.1, .1, d), lerp(-3.6, -3.1, d)), 46, .2); break; }
     case 'alarm': look(V(lerp(204.2, 204.4, e), lerp(1.95, 2.05, e), lerp(-4.2, -4.6, e)), V(204.6, 2.2, -5.95), 44, .12); break;
-    case 'tv': look(V(lerp(205.0, 205.5, e), 1.5, lerp(.9, .5, e)), V(207.9, 1.85, -2.3), 46, .12); break;
+    case 'tv': look(V(lerp(204.9, 205.1, e), 1.4, lerp(1.3, 1.05, e)), V(207.2, 1.35, -1.6), 50, .12); break;
     case 'door': { const p = eio(seg(t, T.peek - .8, T.peek + .2)); look(V(lerp(261.6, 260.3, p), lerp(1.55, 1.45, p), lerp(1.9, -2.2, p)), V(lerp(260, 260, p), lerp(1.75, 1.05, p), lerp(-3, -5.6, p)), 48, .1); break; }
-    case 'hangar': look(V(lerp(279.2, 279.4, e), 1.35, lerp(.9, .5, e)), V(281.4, 1.55, -5.0), 48, .12); break;
+    case 'hangar': if (t < T.proses) look(V(lerp(279.2, 279.4, e), 1.35, lerp(.9, .5, e)), V(281.4, 1.55, -5.0), 48, .12); else { const q = seg(t, T.proses, sh.t1); look(V(lerp(280.75, 280.65, q), lerp(1.15, 1.2, q), lerp(-4.3, -4.0, q)), V(280.2, .95, -2.5), 42, .1); } break; case '_': ; break;
     case 'villain': look(V(lerp(204.3, 204.35, e), 1.35, lerp(-1.1, -.85, e)), V(204.35, 1.2, 1.8), 50, .12); break;
     case 'laptop': { const p = eio(seg(t, T.wifi - .6, T.wifi + .4)); look(V(lerp(205.5, 205.4, p), lerp(1.55, 1.45, p), lerp(2.35, 2.15, p)), V(204.82, lerp(.99, .97, p), 1.12), 44, .2); break; }
     default: look(V(0, 1.5, 3), V(0, 1, 0), 40);
@@ -585,7 +638,10 @@ function placeAll(t, sh) {
     deskCrew();
     pose(S[6], { pos: V(197.6, -.1, -2.75), head: .3, drop: .58, lean: -.35, feet: { L: V(.14, .12, .62), R: V(-.12, .12, .58) }, hands: HT.lap, look: { pitch: -.1, yaw: -.4 }, face: { half: true } });
   }
-  if (id === 'tv') { deskCrew(); }
+  if (id === 'lobby') pose(ARM, { pos: V(199.75, 0, -1.7), head: Math.PI + .5 + .1 * Math.sin(t * .8), hands: HT.hips, look: { pitch: -.12, yaw: .25 * Math.sin(t * .6) } });
+  if (id === 'locker') pose(S[3], { pos: V(240.3, 0, -2.85), head: Math.PI + .6, hands: { R: { p: V(-.05, 1.3 + .05 * Math.sin(t * 3), .5), pole: V(-1, -.3, 0) }, L: HT.hips.L }, look: { pitch: .05, yaw: -.35 }, face: { half: true, smirk: .3 } });
+  if (id === 'tv') { deskCrew(); PHONES.visible = true;   // the one by the tv: headphones on, nodding to the music, back to the news
+    pose(CW[1], { pos: V(206.9, -.1, -.85), head: -1.0, drop: .58, lean: -.35, feet: { L: V(.14, .12, .62), R: V(-.12, .12, .58) }, hands: HT.lap, look: { pitch: -.05 + .06 * Math.sin(t * 7.5), yaw: .1 }, face: { shut: true, smirk: .5 } }); }
   if (id === 'villain' || id === 'laptop') {
     sit(CW[0], V(201.2, 0, .12), 0, { look: { pitch: .25 }, face: { half: true } });
     const gl = ss(seg(t, T.glance, T.glance + .3)) * (1 - ss(seg(t, T.glance + 1.6, T.glance + 1.9)));
@@ -616,7 +672,7 @@ function placeAll(t, sh) {
     const shake = dead ? 0 : .006 * ig * Math.sin(t * 70);
     pose(ARM, { pos: V(280.2 + shake, 0, -2.2), head: Math.PI - .25, drop: .48, lean: .55,
       hands: { R: { p: V(-.3, .5, .5), pole: V(-1, 0, 0) }, L: { p: V(.42, 1.05, -.05), pole: V(1, 0, 0) } }, feet: { L: V(.16, .09, .4), R: V(-.14, .09, -.42) }, look: { pitch: -.45 } });
-    setThrust(t, k, k); setArmorPower(dead ? .5 + .5 * die : 1);
+    setThrust(t, k, k); setArmorPower(dead ? .12 + .88 * die : 1);
     HANGLAMP.forEach((m, i) => { if (i >= 5) m.material.color.set('#ff3a2a').multiplyScalar(Math.sin(t * 6 + i) > 0 ? 3 : .4); });
   }
 }
@@ -744,9 +800,9 @@ function hud(t, sh) {
   }
   if (id === 'tower') report3D('neon', 'KANTOR DISEWAKAN', NEON, 12, 2.57);
   if ((id === 'lobby' || id === 'board') && t >= T.hemat + .3) {
-    const b = boxOf(PRICE, 2.6, 1.72); if (onScreen(b)) { const hw = (b[2] - b[0]) / 2;
-      shown.hemat = { text: 'PAKET HEMAT: meja, wifi, kopi sachet', box: [b[0], b[1], b[0] + hw, b[3]] };
-      if (t >= T.sultan + .3) shown.sultan = { text: 'PAKET SULTAN: parkir jet', box: [b[0] + hw, b[1], b[2], b[3]] }; }
+    const b = boxOf(PRICE, 1.7, 2.3); if (onScreen(b)) { const hh = (b[3] - b[1]) * .53;
+      shown.hemat = { text: 'PAKET HEMAT: meja, wifi, kopi sachet', box: [b[0], b[1], b[2], b[1] + hh] };
+      if (t >= T.sultan + .3) shown.sultan = { text: 'PAKET SULTAN: parkir jet', box: [b[0], b[1] + hh, b[2], b[3]] }; }
   }
   if (id === 'meet') { if (t >= T.slide + .2) report3D('kaya', 'CARA CEPAT KAYA', SLIDE, 2.9, 1.63); else report3D('seminar', 'SEMINAR Sukses Bersama', SLIDE, 2.9, 1.63); }
   if (id === 'hammer') report3D('tag', 'JANGAN DIPINDAH', HTAG, .16, .076);
