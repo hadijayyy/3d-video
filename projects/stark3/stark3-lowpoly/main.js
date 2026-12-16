@@ -386,7 +386,7 @@ const NEWSTX = ctex(1280, 720, (c, w, h) => {
   c.fillStyle = '#1a1a2a'; for (let i = 0; i < 14; i++) { const x = i * 95 - 20, hh = 160 + 180 * hash(i, 3); c.fillRect(x, h - 150 - hh, 80, hh + 20); }
   c.fillStyle = '#2a2a38'; c.fillRect(560, 150, 120, 150); c.fillRect(530, 300, 180, 190); c.fillRect(470, 310, 60, 170); c.fillRect(710, 310, 60, 170); c.fillRect(550, 490, 60, 110); c.fillRect(630, 490, 60, 110);
   c.fillStyle = '#ff3a3a'; c.fillRect(580, 200, 80, 18);
-  c.fillStyle = '#c41c24'; c.fillRect(0, h - 180, w, 70); ctext(c, 'BERITA TERKINI', 220, h - 144, FONT(600, 44), '#ffffff');
+  c.fillStyle = '#c41c24'; c.fillRect(0, h - 180, w, 70); ctext(c, 'LIVE', 220, h - 144, FONT(600, 44), '#ffffff');
   c.fillStyle = '#f4f4f0'; c.fillRect(0, h - 110, w, 110); ctext(c, 'ROBOT SERANG KOTA', w / 2, h - 52, FONT(600, 76), '#14161c'); });
 const NEWS = plane(1.76, .99, new THREE.MeshBasicMaterial({ map: NEWSTX.tex, toneMapped: false })); NEWS.position.set(207.92, 2.05, -2.4); NEWS.rotation.y = -Math.PI / 2; IN.add(NEWS);
 // villain's laptop (bigger screen, faces the villain at the desk's far side)
@@ -536,7 +536,7 @@ function cam(t, sh) {
     case 'hammer': { const d = eio(seg(t, sh.t0 + .2, sh.t0 + 1.6)); look(V(lerp(244.6, 244.5, d), lerp(1.45, .5, d), lerp(-1.4, -2.15, d)), V(244.1, lerp(1.1, .1, d), lerp(-3.6, -3.1, d)), 46, .2); break; }
     case 'alarm': look(V(lerp(204.2, 204.4, e), lerp(1.95, 2.05, e), lerp(-4.2, -4.6, e)), V(204.6, 2.2, -5.95), 44, .12); break;
     case 'tv': look(V(lerp(205.0, 205.5, e), 1.5, lerp(.9, .5, e)), V(207.9, 1.85, -2.3), 46, .12); break;
-    case 'door': { const p = eio(seg(t, T.peek - 1.0, T.peek + .2)); look(V(lerp(261.6, 260.3, p), lerp(1.55, 1.45, p), lerp(1.9, -2.2, p)), V(lerp(260, 260, p), lerp(1.75, 1.05, p), lerp(-3, -5.6, p)), 48, .1); break; }
+    case 'door': { const p = eio(seg(t, T.peek - .8, T.peek + .2)); look(V(lerp(261.6, 260.3, p), lerp(1.55, 1.45, p), lerp(1.9, -2.2, p)), V(lerp(260, 260, p), lerp(1.75, 1.05, p), lerp(-3, -5.6, p)), 48, .1); break; }
     case 'hangar': look(V(lerp(279.2, 279.4, e), 1.35, lerp(.9, .5, e)), V(281.4, 1.55, -5.0), 48, .12); break;
     case 'villain': look(V(lerp(204.3, 204.35, e), 1.35, lerp(-1.1, -.85, e)), V(204.35, 1.2, 1.8), 50, .12); break;
     case 'laptop': { const p = eio(seg(t, T.wifi - .6, T.wifi + .4)); look(V(lerp(205.5, 205.4, p), lerp(1.55, 1.45, p), lerp(2.35, 2.15, p)), V(204.82, lerp(.99, .97, p), 1.12), 44, .2); break; }
@@ -751,8 +751,8 @@ function hud(t, sh) {
   if (id === 'meet') { if (t >= T.slide + .2) report3D('kaya', 'CARA CEPAT KAYA', SLIDE, 2.9, 1.63); else report3D('seminar', 'SEMINAR Sukses Bersama', SLIDE, 2.9, 1.63); }
   if (id === 'hammer') report3D('tag', 'JANGAN DIPINDAH', HTAG, .16, .076);
   if (id === 'alarm') report3D('tenang', 'HARAP TENANG', NOTE, .46, .3);
-  if (id === 'tv') report3D('news', 'BERITA TERKINI: ROBOT SERANG KOTA', NEWS, 1.76, .99);
-  if (id === 'door') { report3D('komando', 'RUANG KOMANDO', DSIGN, 1.8, .32); if (t < T.peek - .6) report3D('dipakai', 'SEDANG DIPAKAI 14.00–17.00', DNOTE, .42, .3); }
+  if (id === 'tv') report3D('news', 'LIVE: ROBOT SERANG KOTA', NEWS, 1.76, .99);
+  if (id === 'door') { report3D('komando', 'RUANG KOMANDO', DSIGN, 1.8, .32); if (t < T.peek - .25) report3D('dipakai', 'SEDANG DIPAKAI', DNOTE, .42, .3); }
   if (id === 'hangar') {
     if (t < T.proses) report3D('upg', 'PAKET SULTAN: naik paket? BISA', UPG, .8, 1.0);
     amberPlate(t, 'proses', ['DIPROSES', '3–5 HARI KERJA'], W / 2, 300, T.proses, sh.t1 + .15, { size: 64, report: 'DIPROSES 3–5 HARI KERJA' });

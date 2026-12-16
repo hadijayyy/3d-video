@@ -24,7 +24,7 @@ export const LINES = [
   { id: 'l16', t: 56.40, cue: [56.10, 62.20], text: 'Episode 4: jet tempurnya dijual online. Follow biar nggak ketinggalan.' },
 ];
 export const SHOTS = [
-  { id: 'land', t0: 0 }, { id: 'tower', t0: 3.6 }, { id: 'lobby', t0: 6.8 }, { id: 'board', t0: 11.35 }, { id: 'meet', t0: 15.6 },
+  { id: 'land', t0: 0 }, { id: 'tower', t0: 3.7 }, { id: 'lobby', t0: 6.8 }, { id: 'board', t0: 11.35 }, { id: 'meet', t0: 15.6 },
   { id: 'locker', t0: 22.85 }, { id: 'hammer', t0: 25.7 }, { id: 'alarm', t0: 29.6 }, { id: 'tv', t0: 33.55 }, { id: 'door', t0: 36.5 },
   { id: 'hangar', t0: 41.0 }, { id: 'villain', t0: 48.8 }, { id: 'laptop', t0: 52.0 }, { id: 'loop', t0: 56.1 },
 ];
@@ -39,7 +39,7 @@ export const T = {
   upgrade: 41.3, bisa: 43.4, proses: 45.5,         // hangar screen: upgrade? → BISA → "3–5 hari kerja"
   hush: 47.75, unhush: 48.75,                      // music dies, thrusters power down, one second of silence
   glance: 50.6, wifi: 54.1,                                      // the villain's wifi icon blinks out
-  ep4: 56.4, follow: 60.0,
+  ep4: 56.4, follow: 59.6,
 };
 export const pop = (t, t0, d = 0.32) => { const s = (t - t0) / d; if (s <= 0) return 0; return 1 - Math.exp(-s * 4.2) * Math.cos(s * 7.5); };
 export const subAt = t => { for (const L of LINES) if (t >= L.cue[0] && t < L.cue[1]) return L; return null; };
@@ -49,7 +49,7 @@ export const LOOP_LEAD = DUR - 56.1;   // 6.3 s
 export const hookTime = t => t >= 56.1 ? t - DUR : t;   // −6.3 … 0 in the last shot, 0 … 3.6 in the hook
 export const EVENTS = [
   { t: 0, type: 'jet' }, { t: T.land, type: 'land' }, { t: T.bonk, type: 'bonk' },
-  { t: 3.6, type: 'whoosh' }, { t: T.hemat, type: 'pop' }, { t: T.sultan, type: 'kaching' }, { t: T.slide, type: 'click' },
+  { t: 3.7, type: 'whoosh' }, { t: T.hemat, type: 'pop' }, { t: T.sultan, type: 'kaching' }, { t: T.slide, type: 'click' },
   { t: 24.2, type: 'locker' }, { t: 26.2, type: 'creak' }, { t: T.alarm, type: 'alarm' }, { t: T.alarmOff, type: 'off' },
   { t: 33.55, type: 'news' }, { t: 37.4, type: 'knock' }, { t: T.peek, type: 'arisan' },
   { t: T.upgrade, type: 'beep' }, { t: T.bisa, type: 'beep' }, { t: T.proses, type: 'popup' }, { t: T.hush, type: 'powerdown' },
