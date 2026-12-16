@@ -258,7 +258,7 @@ d = CUT['jarvis'] - CUT['reactor']; tt = t_(d)
 add(fx, norm(np.sin(2 * np.pi * 110 * tt) + .4 * np.sin(2 * np.pi * 220 * tt) + .15 * bp(nzd(d), 1000, 3000)) * (.6 + .4 * np.sign(np.sin(2 * np.pi * 3.3 * tt))) * swell(d, .2, .3), CUT['reactor'], db(-28), -.1)
 for e in EV('zap'): add(fx, zapsnd(.7), e['t'], db(-14), 0); add(fx, thump(1.0, 60), e['t'], db(-22), 0)
 for e in EV('slap'): add(fx, slap(), e['t'], db(-16), .2)
-add(fx, norm(bp(nzd(.35), 1500, 6000)) * swell(.35, .02, .2), 26.55, db(-30), -.2)   # tape
+add(fx, norm(bp(nzd(.35), 1500, 6000)) * swell(.35, .02, .2), EV('slap')[1]['t'] - .3, db(-30), -.2)   # tape
 # chatbot: typing, the 'dots', the ding
 add(fx, keys(1.6, 11), 29.0, db(-28), .2)
 add(fx, ping(1567.98), 31.6, db(-24), .2)

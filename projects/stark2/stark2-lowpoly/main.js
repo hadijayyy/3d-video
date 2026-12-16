@@ -236,7 +236,7 @@ const STKTX = ctex(400, 220, (c, w, h) => { c.fillStyle = '#fbf6e2'; c.fillRect(
 const SEGTX = ctex(520, 110, (c, w, h) => { c.fillStyle = '#e8e8ea'; c.fillRect(0, 0, w, h); c.fillStyle = '#c41c24'; for (let i = 0; i < 26; i++) c.fillRect(i * 20, 0, 8, 10);
   ctext(c, 'SEGEL JANGAN DIRUSAK', w / 2, 64, FONT(600, 38), '#c41c24'); });
 const DRESS = new THREE.Group(); ARM.body.add(DRESS);
-const STK = plane(.1, .055, new THREE.MeshBasicMaterial({ map: STKTX.tex, color: '#d8d8d8' })); STK.position.set(.088, 1.245, .152); STK.rotation.z = -.12; DRESS.add(STK);
+const STK = plane(.1, .055, new THREE.MeshBasicMaterial({ map: STKTX.tex, color: '#d8d8d8' })); STK.position.set(.098, 1.245, .172); STK.rotation.z = -.12; DRESS.add(STK);
 const SEG = plane(.11, .023, new THREE.MeshBasicMaterial({ map: SEGTX.tex, color: '#d0d0d0' })); SEG.position.set(-.035, 1.345, .158); SEG.rotation.set(0, 0, .5); DRESS.add(SEG);
 addTo(DRESS, [paint(new THREE.BoxGeometry(.13, .032, .004).rotateZ(-.45).translate(-.06, 1.24, .156), '#9a9ea6'), tube([V(-.03, 1.26, .158), V(-.09, 1.2, .2), V(-.12, 1.08, .19), V(-.1, .98, .17)], .006, '#c41c24', 16, 5),
   tube([V(-.025, 1.255, .158), V(-.075, 1.19, .21), V(-.1, 1.07, .2), V(-.075, .97, .18)], .006, '#151515', 16, 5)]);

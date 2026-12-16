@@ -13,8 +13,8 @@ export const LINES = [
   { id: 'l5', t: 14.60, cue: [14.60, 17.90], text: 'Mau bikin suit baru? Boleh.' },
   { id: 'l6', t: 18.10, cue: [17.90, 22.30], text: 'Siapin deck 40 slide, presentasi ke tiga divisi.' },
   { id: 'l7', t: 22.50, cue: [22.30, 25.40], text: 'Arc reactor sekarang dari vendor termurah.' },
-  { id: 'l8', t: 25.60, cue: [25.40, 27.70], text: 'Garansinya tujuh hari.' },
-  { id: 'l9', t: 28.00, cue: [27.70, 34.40], text: 'Chatbot pengganti JARVIS? Masih ada. Jawabannya selalu sama…' },
+  { id: 'l8', t: 25.60, cue: [25.40, 27.90], text: 'Garansinya tujuh hari.' },
+  { id: 'l9', t: 28.00, cue: [27.90, 34.60], text: 'Chatbot pengganti JARVIS? Masih ada. Jawabannya selalu sama…' },
   { id: 'l10', t: 34.90, cue: [34.60, 39.20], text: '“Mohon maaf, silakan hubungi divisi terkait.”', who: 'bot' },
   { id: 'l11', t: 39.90, cue: [39.50, 42.30], text: 'Lalu alien datang.' },
   { id: 'l12', t: 43.00, cue: [42.80, 47.95], text: 'Iron Man siap terbang. Approval tinggal satu level lagi.' },
@@ -27,15 +27,15 @@ export const LINES = [
 ];
 export const SHOTS = [
   { id: 'hover', t0: 0 }, { id: 'hq', t0: 6.2 }, { id: 'lab', t0: 11.3 }, { id: 'suit', t0: 14.3 }, { id: 'slide', t0: 17.8 },
-  { id: 'reactor', t0: 22.2 }, { id: 'jarvis', t0: 27.6 }, { id: 'chat', t0: 31.2 }, { id: 'alien', t0: 39.3 }, { id: 'pad', t0: 42.6 },
-  { id: 'city', t0: 51.9 }, { id: 'bridge', t0: 57.2 }, { id: 'loop', t0: 61.2 },
+  { id: 'reactor', t0: 22.2 }, { id: 'jarvis', t0: 28.0 }, { id: 'chat', t0: 31.2 }, { id: 'alien', t0: 39.3 }, { id: 'pad', t0: 42.6 },
+  { id: 'city', t0: 52.1 }, { id: 'bridge', t0: 57.2 }, { id: 'loop', t0: 61.2 },
 ];
 export const shotAt = t => { let i = 0; while (i < SHOTS.length - 1 && t >= SHOTS[i + 1].t0) i++; const s = SHOTS[i]; return { ...s, i, t1: i < SHOTS.length - 1 ? SHOTS[i + 1].t0 : DUR }; };
 // story moments
 export const T = {
   hudA: .2, sputter: 1.0, die: 1.55,               // hook: thrusters flicker and die on the error buzz
   slide: 18.3,                                     // "(1/40)" on the projector
-  zap1: 22.7, zap2: 24.1, sticker: 26.2, segel: 26.9,
+  zap1: 22.7, zap2: 24.1, sticker: 24.6, segel: 24.9,
   dots: 34.0, ding: 34.75,                         // the chatbot types… then answers
   ships: 39.3,
   ignite: 43.2, cuti: 48.95, hush: 48.95, unhush: 49.95,   // thrusters build, then power down: HUD 6/7 SEDANG CUTI, a second of silence
