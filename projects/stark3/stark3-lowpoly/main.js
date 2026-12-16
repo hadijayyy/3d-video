@@ -531,7 +531,7 @@ function cam(t, sh) {
     case 'tower': look(V(lerp(-1, 1.5, e), lerp(-5, -8, e), lerp(40, 50, e)), V(0, lerp(-5.0, -5.6, e), 7), 50, .03); break;
     case 'lobby': look(V(lerp(199.6, 199.3, e), 1.5, lerp(1.6, .9, e)), V(198.4, 1.45, -5.9), 50, .12); break;
     case 'board': look(V(198.5, 1.75, lerp(-2.6, -3.1, e)), V(198.4, 1.88, -5.98), 44, .08); break;
-    case 'meet': look(V(lerp(227.4, 227.0, e), 1.7, lerp(2.4, 1.8, e)), V(224.4, 1.45, -4.6), 48, .12); break;
+    case 'meet': look(V(lerp(227.0, 226.7, e), 1.7, lerp(2.6, 2.1, e)), V(225.0, 1.5, -4.6), 48, .12); break;
     case 'locker': look(V(lerp(239.0, 239.5, e), 1.45, lerp(.6, .3, e)), V(239.9, 1.15, -3.7), 48, .1); break;
     case 'hammer': { const d = eio(seg(t, sh.t0 + .2, sh.t0 + 1.6)); look(V(lerp(244.6, 244.5, d), lerp(1.45, .5, d), lerp(-1.4, -2.15, d)), V(244.1, lerp(1.1, .1, d), lerp(-3.6, -3.1, d)), 46, .2); break; }
     case 'alarm': look(V(lerp(204.2, 204.4, e), lerp(1.95, 2.05, e), lerp(-4.2, -4.6, e)), V(204.6, 2.2, -5.95), 44, .12); break;
