@@ -584,7 +584,7 @@ function cam(t, sh) {
     case 'tower': look(V(lerp(-1, 1.5, e), lerp(-5, -8, e), lerp(40, 50, e)), V(0, lerp(-5.0, -5.6, e), 7), 50, .03); break;
     case 'lobby': look(V(lerp(199.6, 199.3, e), 1.5, lerp(1.6, .9, e)), V(198.4, 1.45, -5.9), 50, .12); break;
     case 'board': look(V(lerp(198.7, 198.5, e), 1.75, lerp(-1.4, -1.8, e)), V(198.4, 1.85, -5.98), 44, .08); break;
-    case 'meet': look(V(lerp(225.0, 224.85, e), 1.75, lerp(2.9, 2.5, e)), V(224.8, 1.55, -4.6), 52, .12); break;
+    case 'meet': look(V(lerp(225.1, 225.0, e), 1.75, lerp(3.0, 2.8, e)), V(225.0, 1.55, -4.6), 52, .12); break;
     case 'locker': look(V(lerp(239.0, 239.5, e), 1.45, lerp(.6, .3, e)), V(239.9, 1.15, -3.7), 48, .1); break;
     case 'hammer': { const d = eio(seg(t, sh.t0 + .2, sh.t0 + 1.6)); look(V(lerp(244.6, 244.5, d), lerp(1.45, .5, d), lerp(-1.4, -2.15, d)), V(244.1, lerp(1.1, .1, d), lerp(-3.6, -3.1, d)), 46, .2); break; }
     case 'alarm': look(V(lerp(204.2, 204.4, e), lerp(1.95, 2.05, e), lerp(-4.2, -4.6, e)), V(204.6, 2.2, -5.95), 44, .12); break;
@@ -802,7 +802,7 @@ function hud(t, sh) {
   if ((id === 'lobby' || id === 'board') && t >= T.hemat + .3) {
     const b = boxOf(PRICE, 1.7, 2.3); if (onScreen(b)) { const hh = (b[3] - b[1]) * .53;
       shown.hemat = { text: 'PAKET HEMAT: meja, wifi, kopi sachet', box: [b[0], b[1], b[2], b[1] + hh] };
-      if (t >= T.sultan + .3) shown.sultan = { text: 'PAKET SULTAN: parkir jet', box: [b[0], b[1] + hh, b[2], b[3]] }; }
+      if (t >= T.sultan + .1) shown.sultan = { text: 'PAKET SULTAN: parkir jet', box: [b[0], b[1] + hh, b[2], b[3]] }; }
   }
   if (id === 'meet') { if (t >= T.slide + .2) report3D('kaya', 'CARA CEPAT KAYA', SLIDE, 2.9, 1.63); else report3D('seminar', 'SEMINAR Sukses Bersama', SLIDE, 2.9, 1.63); }
   if (id === 'hammer') report3D('tag', 'JANGAN DIPINDAH', HTAG, .16, .076);
