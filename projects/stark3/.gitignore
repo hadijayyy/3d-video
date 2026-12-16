@@ -1,0 +1,7 @@
+*.mp4
+*.wav
+poster.jpg
+stills/
+_voice/wav/
+_voice_test/wav/
+__pycache__/

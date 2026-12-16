@@ -33,3 +33,9 @@
 ## QA yang dipakai
 - `still.mjs` contact sheet per shot · `readcheck.mjs` (semua OK) · `ffmpeg blackdetect` = 0 ·
   Whisper pada MP4 final · master.py: I −14,0 LUFS, TP −1,4…−1,5 dBTP, durasi audio = gambar = 11,000 s.
+
+## Pengucapan nama asing (Des 2026, Stark Ep 2)
+- Whisper bukan juri pengucapan: "Aiyen Men" lolos Whisper sebagai "Iron Man", tapi di telinga user terdengar aneh.
+  Untuk nama/istilah asing yang menonjol (terutama di hook), bikin 4–5 varian ejaan `say`, gabung jadi satu mp3
+  berjeda 1 s, dan minta user memilih dengan telinga sebelum produksi.
+- Naskah 18 kalimat / 150+ kata dengan narator Ardi = ±70 s. Untuk target 60 s, batasi ±16 kalimat / ±120 kata.
