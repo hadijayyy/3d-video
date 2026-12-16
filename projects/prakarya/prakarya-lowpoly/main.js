@@ -832,10 +832,10 @@ function hud(t, sh) {
   }
   if (id === 'jendela' && t > T.thumb) glint(W / 2 + 80, 720, seg(t, T.thumb, T.thumb + .8), 80);
   if (id === 'guru2' && t > T.nilai) {   // the teacher's red "100"
-    const s = t - T.nilai, sc = s < .12 ? lerp(2.4, 1, ei(s / .12)) : 1; g.save(); g.translate(W / 2 + 210, 560); g.rotate(-.18); g.scale(sc, sc); g.globalAlpha = Math.min(1, s / .06);
+    const s = t - T.nilai, sc = s < .12 ? lerp(2.4, 1, ei(s / .12)) : 1; g.save(); g.translate(W / 2 + 190, 270); g.rotate(-.18); g.scale(sc, sc); g.globalAlpha = Math.min(1, s / .06);
     g.strokeStyle = '#d61f2a'; g.lineWidth = 12; g.beginPath(); g.ellipse(0, 0, 190, 130, 0, 0, TAU); g.stroke(); g.lineWidth = 6; g.beginPath(); g.moveTo(-170, 105); g.quadraticCurveTo(0, 170, 180, 95); g.stroke();
     g.font = '600 170px "Josefin Sans"'; g.fillStyle = '#d61f2a'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('100', 0, 12); g.restore();
-    if (s > .15) shown.cien = { text: '100', box: [W / 2 + 20, 430, W / 2 + 400, 690] };
+    if (s > .15) shown.cien = { text: '100', box: [W / 2, 140, W / 2 + 380, 400] };
   }
   if (id === 'tahun' || id === 'cucu') tag(t, 'tahun', '20 TAHUN KEMUDIAN', W / 2, 400, T.tahun, T.tahun + 3.7, { size: 80, plate: 'rgba(8,10,16,.82)', stagger: .02 });
   if (id === 'cta') {
