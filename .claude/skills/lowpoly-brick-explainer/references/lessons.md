@@ -39,3 +39,8 @@
   Untuk nama/istilah asing yang menonjol (terutama di hook), bikin 4–5 varian ejaan `say`, gabung jadi satu mp3
   berjeda 1 s, dan minta user memilih dengan telinga sebelum produksi.
 - Naskah 18 kalimat / 150+ kata dengan narator Ardi = ±70 s. Untuk target 60 s, batasi ±16 kalimat / ±120 kata.
+
+## Kualitas visual turun padahal render sama (Stark Ep 3, Des 2026)
+- Penyebabnya art direction, bukan setting render: interior gelap (tembok biru-abu), kamera jauh, banyak shot papan/tanda di tembok kosong, karakter kecil/dari belakang.
+- Resep yang mengembalikan level Ep 1: tembok krem/putih hangat + list lantai gelap untuk kontras; dressing tanpa teks (jendela kota, lukisan abstrak, rak, tanaman, papan pengumuman); minimal satu muka karakter per shot (close-up reaksi pada punchline, orang di foreground yang cuek).
+- Papan teks di video 9:16: bikin potret (≈1,7 × 2,3), bukan lanskap — papan lanskap 2,6 m kepotong kecuali kamera mundur 6 m+. readcheck tidak melaporkan teks yang kepotong (onScreen gagal) → teks itu diam-diam hilang dari log; cek setiap id teks muncul di log.
