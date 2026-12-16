@@ -805,16 +805,16 @@ function hud(t, sh) {
   g.clearRect(0, 0, W, H);
   for (const k in shown) delete shown[k];
   const id = sh.id;
-  if (id === 'jam') digital(t, 'j23', '23.00', W / 2, 360, .25, sh.t1 + .2);
+  if (id === 'jam' || id === 'pintu') digital(t, 'j23', '23.00', W / 2, 360, .25, T.scratch - .05);
   if (id === 'dapur') digital(t, 'j0015', '00.15', W / 2, 330, T.t0015, sh.t1 + .2);
-  if (id === 'jam3') digital(t, 'j0300', '03.00', W / 2, 360, T.t0300, sh.t1 + .2);
+  if (id === 'jam3' || id === 'bangun') digital(t, 'j0300', '03.00', W / 2, 360, T.t0300, 48.6);
   if (id === 'makan' || (id === 'dapur' && t > T.dump + .3)) {   // live stick counter
     const n = sticksAt(t), s = `STIK: ${String(n).padStart(2, '0')}/80`; g.save(); g.font = '600 64px "Josefin Sans"'; const tw = g.measureText(s).width;
     rr(W / 2 - tw / 2 - 34, 1180, tw + 68, 100, 50, n >= 80 ? 'rgba(40,150,80,.92)' : 'rgba(8,10,16,.82)'); g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, W / 2, 1232); g.restore();
     shown.stik = { text: 'STIK: 00/80', box: [W / 2 - tw / 2 - 34, 1180, W / 2 + tw / 2 + 34, 1280] };
   }
   if (id === 'makan' && t > T.freezeB) { const e = seg(t, T.freezeB, T.freezeB + .4); g.save(); g.globalAlpha = ss(e); g.font = '600 76px "Josefin Sans"'; g.fillStyle = '#bfe8ff'; g.strokeStyle = '#2a5a8a'; g.lineWidth = 10; g.textAlign = 'center';
-    g.translate(W / 2 - 170, 1000); g.rotate(-.12); g.strokeText('BRRR!', 0, 0); g.fillText('BRRR!', 0, 0); g.restore(); if (t > T.freezeB + .45) shown.brrr = { text: 'BRRR!', box: [W / 2 - 300, 930, W / 2 - 40, 1020] }; }
+    g.translate(W / 2 - 170, 1000); g.rotate(-.12); g.strokeText('BRRR!', 0, 0); g.fillText('BRRR!', 0, 0); g.restore(); if (t > T.freezeB + .25) shown.brrr = { text: 'BRRR!', box: [W / 2 - 300, 930, W / 2 - 40, 1020] }; }
   if (id === 'tidur') {
     const a = ss(seg(t, T.klien, T.klien + .3)) * (1 - ss(seg(t, sh.t1 - .2, sh.t1 + .2)));
     if (a > 0) { g.save(); g.globalAlpha = a; rr(110, 250, W - 220, 280, 34, 'rgba(8,10,16,.82)');
@@ -835,9 +835,9 @@ function hud(t, sh) {
     const s = t - T.nilai, sc = s < .12 ? lerp(2.4, 1, ei(s / .12)) : 1; g.save(); g.translate(W / 2 + 210, 560); g.rotate(-.18); g.scale(sc, sc); g.globalAlpha = Math.min(1, s / .06);
     g.strokeStyle = '#d61f2a'; g.lineWidth = 12; g.beginPath(); g.ellipse(0, 0, 190, 130, 0, 0, TAU); g.stroke(); g.lineWidth = 6; g.beginPath(); g.moveTo(-170, 105); g.quadraticCurveTo(0, 170, 180, 95); g.stroke();
     g.font = '600 170px "Josefin Sans"'; g.fillStyle = '#d61f2a'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('100', 0, 12); g.restore();
-    if (s > .25) shown.cien = { text: '100', box: [W / 2 + 20, 430, W / 2 + 400, 690] };
+    if (s > .15) shown.cien = { text: '100', box: [W / 2 + 20, 430, W / 2 + 400, 690] };
   }
-  if (id === 'tahun') tag(t, 'tahun', '20 TAHUN KEMUDIAN', W / 2, 400, T.tahun, sh.t1 + .2, { size: 80, plate: 'rgba(8,10,16,.82)', stagger: .02 });
+  if (id === 'tahun' || id === 'cucu') tag(t, 'tahun', '20 TAHUN KEMUDIAN', W / 2, 400, T.tahun, T.tahun + 3.7, { size: 80, plate: 'rgba(8,10,16,.82)', stagger: .02 });
   if (id === 'cta') {
     const a = ss(seg(t, T.cta, T.cta + .35)); g.save(); g.globalAlpha = .55 * a; g.fillStyle = '#05060a'; g.fillRect(0, 0, W, H); g.globalAlpha = a;
     const y = 760 + (1 - a) * 40; rr(90, y, W - 180, 330, 40, '#fff6e0'); g.font = '600 72px "Josefin Sans"'; g.fillStyle = '#3a2410'; g.textAlign = 'center'; g.textBaseline = 'middle';

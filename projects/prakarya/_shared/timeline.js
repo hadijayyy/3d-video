@@ -28,7 +28,7 @@ export const SHOTS = [
   { id: 'ukur', t0: 35.0 }, { id: 'lem', t0: 37.2 }, { id: 'genteng', t0: 39.4 }, { id: 'tidur', t0: 41.6 },
   { id: 'jam3', t0: 45.8 }, { id: 'bangun', t0: 46.7 }, { id: 'reveal', t0: 49.7 },
   { id: 'kelas', t0: 55.6 }, { id: 'jendela', t0: 60.6 }, { id: 'jawab', t0: 63.2 }, { id: 'guru2', t0: 65.5 },
-  { id: 'tahun', t0: 68.2 }, { id: 'cucu', t0: 71.1 }, { id: 'freeze2', t0: 75.8 }, { id: 'telpon', t0: 76.8 }, { id: 'nenek', t0: 78.5 },
+  { id: 'tahun', t0: 68.5 }, { id: 'cucu', t0: 71.1 }, { id: 'freeze2', t0: 75.8 }, { id: 'telpon', t0: 76.8 }, { id: 'nenek', t0: 78.5 },
   { id: 'cta', t0: 84.0 },
 ];
 export const shotAt = t => { let i = 0; while (i < SHOTS.length - 1 && t >= SHOTS[i + 1].t0) i++; const s = SHOTS[i]; return { ...s, i, t1: i < SHOTS.length - 1 ? SHOTS[i + 1].t0 : DUR }; };
@@ -36,9 +36,9 @@ export const shotAt = t => { let i = 0; while (i < SHOTS.length - 1 && t >= SHOT
 export const T = {
   scratch: 4.62, hush: 4.62, unhush: 5.2,       // record scratch, Mak freezes, half a second of silence
   shout: 5.3, keys: 16.45, knock: 17.6, roll: 18.55, ching: 26.15,
-  t0015: 26.8, dump: 27.0, freezeB: 33.15, ukur: 35.0, lem: 37.2, genteng: 39.4, tidur: 41.6, klien: 42.0,
+  t0015: 26.8, dump: 27.0, freezeB: 32.7, ukur: 35.0, lem: 37.2, genteng: 39.4, tidur: 41.6, klien: 42.0,
   t0300: 45.9, hush2: 48.65, choir: 49.7, lab1: 50.3, lab2: 51.4, lab3: 52.5,
-  peek: 61.2, thumb: 61.7, nilai: 66.9, tahun: 68.4, scratch2: 75.62, ring: 76.9, piano: 78.4, cut: 84.0, cta: 84.15,
+  peek: 61.2, thumb: 61.7, nilai: 66.4, tahun: 68.6, scratch2: 75.62, ring: 76.9, piano: 78.4, cut: 84.0, cta: 84.15,
 };
 // helpers
 export const pop = (t, t0, d = 0.32) => { const s = (t - t0) / d; if (s <= 0) return 0; return 1 - Math.exp(-s * 4.2) * Math.cos(s * 7.5); };
