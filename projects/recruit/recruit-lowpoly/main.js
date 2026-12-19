@@ -973,7 +973,7 @@ function chatCard(t, t0, t1) {   // Cap's chat with HRD
     if (t > T.send + .3) { const rd = t >= T.read; g.strokeStyle = rd ? '#2f9af0' : '#9aa0a8'; g.lineWidth = 5; for (const dx of [0, 14]) { g.beginPath(); g.moveTo(x + w - 100 + dx, yy + bh + 26); g.lineTo(x + w - 90 + dx, yy + bh + 36); g.lineTo(x + w - 70 + dx, yy + bh + 14); g.stroke(); } }
     yy += bh + 60; }
   if (t >= T.reply - 1.1 && t < T.reply) { rr(x + 30, yy, 150, 70, 35, '#eceff4'); for (let i = 0; i < 3; i++) { g.fillStyle = '#8a8f98'; g.beginPath(); g.arc(x + 70 + i * 34, yy + 35 + 6 * Math.sin(t * 12 + i), 9, 0, TAU); g.fill(); } }
-  if (t >= T.reply) bubble(t, 'reply', 'Kandidat masih proses seleksi ya Kak. Mohon ditunggu maks. 14 hari kerja 🙏', T.reply, x + 30, yy, w - 120, false);
+  if (t >= T.reply) bubble(t, 'reply', 'Masih proses seleksi ya Kak. Maks. 14 hari kerja 🙏', T.reply, x + 30, yy, w - 120, false);
   g.restore();
 }
 function hud(t, sh) {
@@ -987,17 +987,17 @@ function hud(t, sh) {
     if (t > T.post + .3) reportRect('benefit', 'Gaji kompetitif · Benefit menarik', s, .075, .158, 560, 1180, 40, 790, 520, 860); }
   if (id === 'test') chips(t, ['PSIKOTES', 'POHON 2B', 'INTERVIEW'], t >= T.pohon ? 1 : 0, 230, sh.t0 + .15, sh.t1 + .15);
   if (id === 'intv') { chips(t, ['PSIKOTES', 'POHON 2B', 'INTERVIEW'], 2, 230, sh.t0, 29.9); if (t >= T.ask) bubble(t, 'ask', 'Kenapa resign dari perusahaan sebelumnya?', T.ask, 140, 330, W - 280, false); }
-  if (id === 'certs' && t > T.sertif + .1) report3D('binder', 'SERTIFIKAT', BINDER.cover, .33, .41);
+  if (id === 'certs' && t > T.sertif + .1) reportRect('binder', 'SERTIFIKAT', BINDER.cover, .33, .41, 512, 640, 56, 120, 456, 240);
   if (id === 'hulk') stampTag(t, 'gagal1', 'TIDAK LOLOS', W / 2, 520, T.stampHulk, sh.t1 + .15);
   if (id === 'strange') stampTag(t, 'gagal2', 'TIDAK LOLOS', W / 2, 520, T.stampStrange, sh.t1 + .15, { rot: .08 });
   if (id === 'thor') stampTag(t, 'gagal3', 'TIDAK LOLOS', W / 2, 520, T.stampThor, sh.t1 + .15, { rot: -.06 });
   if (id === 'intern') tag(t, 'nephew', 'KEPONAKAN DIREKTUR', W / 2, 330, T.nephew, 61.2, { size: 56, color: '#ffe08a', plate: 'rgba(20,12,6,.72)', stagger: .02 });
   if (id === 'org') { if (t > T.intern + .2) reportRect('intern', 'INTERN', SLIDE, 3.2, 1.8, 1280, 720, 470, 550, 810, 690);
-    tag(t, 'gaji', 'GAJI: PENGALAMAN KERJA', W / 2, 1340, 67.3, sh.t1 + .15, { size: 54, color: '#ffffff', plate: 'rgba(196,28,36,.88)', stagger: .015 }); }
+    tag(t, 'gaji', 'GAJI: PENGALAMAN KERJA', W / 2, 1340, 66.9, sh.t1 + .15, { size: 54, color: '#ffffff', plate: 'rgba(196,28,36,.88)', stagger: .015 }); }
   if (id === 'cap') chatCard(t, T.send - .5, sh.t1 + .15);
   if (id === 'cv' && t > T.door + .5) report3D('cv', 'CV', CVF.label, .13, .081);
   if (id === 'dtest') { stampTag(t, 'gagal4', 'TIDAK LOLOS', W / 2, 460, T.gagal, sh.t1 + .15, { rot: -.08 });
-    tag(t, 'pensil', 'WAJIB PENSIL 2B', W / 2, 700, 107.6, sh.t1 + .15, { size: 56, color: '#1d2330', plate: 'rgba(255,227,106,.95)', stagger: .02 }); }
+    tag(t, 'pensil', 'WAJIB PENSIL 2B', W / 2, 700, 107.3, sh.t1 + .15, { size: 56, color: '#1d2330', plate: 'rgba(255,227,106,.95)', stagger: .02 }); }
   if (id === 'warkop') { if (t >= 113.6 && t < 118.5) reportRect('file', 'CV_Doom_final_revisi7.pdf', WSCR, .42, .261, 900, 560, 90, 4, 900, 64);
     tag(t, 'selamat', 'DUNIA SELAMAT', W / 2, 330, T.selamat, sh.t1 + .15, { size: 60, color: '#ffffff', plate: 'rgba(58,138,106,.9)', stagger: .025 }); }
   if (id === 'close') amberPlate(t, 'proses', ['MASIH PROSES', 'SELEKSI'], W / 2, 300, 125.4, DUR + 1, { size: 62, report: 'MASIH PROSES SELEKSI' });

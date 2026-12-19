@@ -51,7 +51,7 @@ export const T = {
   psiko: 22.6, pohon: 25.1, cheat: 23.6,
   ask: 31.5, punch9: 34.2,
   sertif: 40.95,
-  stampHulk: 42.8, stampStrange: 46.2, stampThor: 50.9,
+  stampHulk: 42.6, stampStrange: 46.2, stampThor: 50.9,
   nephew: 56.5, excel: 61.2, ppt: 62.0,
   intern: 66.35, gaji: 67.65,
   panik: 73.75, send: 75.6, read: 76.7, reply: 79.4, cal: 82.4,
