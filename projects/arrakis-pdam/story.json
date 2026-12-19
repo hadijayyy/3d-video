@@ -1,0 +1,151 @@
+{
+  "title": "Arrakis dikelola PDAM",
+  "handle": "",
+  "lang": "id",
+  "voice": {
+    "engine": "pocket",
+    "tempo": 0.86,
+    "tries": 8
+  },
+  "gap": 0.26,
+  "captionWords": 3,
+  "drift": 0.05,
+  "tagText": {
+    "problem": "GANGGUAN",
+    "solution": "UPAYA",
+    "twist": "TAPI…",
+    "result": "HASIL"
+  },
+  "palette": {
+    "skyTop": "#c7783e",
+    "skyBottom": "#f3cf96",
+    "fog": "#e9bf86",
+    "ground": "#d9a465",
+    "soil": "#b9834c",
+    "rock": "#7a5136"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "tag": "problem",
+      "hud": "Arrakis × [PDAM]",
+      "text": "Planet paling kering di galaksi. Dan airnya sekarang... diurus *PDAM*.",
+      "say": "Planet paling kering di galaksi. Dan airnya sekarang, diurus, pe de a em."
+    },
+    {
+      "id": "serang",
+      "hud": "Serangan [3 hari] lagi",
+      "text": "Harkonnen nyerang *tiga hari* lagi. Fremen butuh air buat pasukan.",
+      "say": "Harkonen, nyerang tiga hari lagi. Fremen, butuh air buat pasukan."
+    },
+    {
+      "id": "jam2",
+      "hud": "Air ngalir [02.00]",
+      "text": "Masalahnya, air cuma ngalir... *jam dua pagi*.",
+      "say": "Masalahnya, air cuma ngalir, jam dua pagi."
+    },
+    {
+      "id": "hari12",
+      "hud": "Hari [1] & [2]",
+      "text": "Hari pertama, air *mati*. Hari kedua, airnya *keruh*.",
+      "say": "Hari pertama, air mati. Hari kedua, airnya keruh."
+    },
+    {
+      "id": "pasir",
+      "hud": "Hari [3]",
+      "text": "Hari ketiga ngalir lancar... tapi yang keluar *pasir*.",
+      "say": "Hari ketiga, ngalir lancar. Tapi yang keluar, pasir."
+    },
+    {
+      "id": "stillsuit",
+      "tag": "twist",
+      "hud": "Aturan [baru]",
+      "text": "Stillsuit kena aturan baru. Daur ulang keringat sendiri wajib pakai *meteran*. Ditagih *per tetes*.",
+      "say": "Stil sut, kena aturan baru. Daur ulang keringat sendiri, wajib pakai meteran. Ditagih, per tetes."
+    },
+    {
+      "id": "segel",
+      "hud": "Sumur [disegel]",
+      "text": "Sumur rahasia Fremen? *Disegel*. Belum ada izin.",
+      "say": "Sumur, rahasia milik Fremen? Disegel. Belum ada izin."
+    },
+    {
+      "id": "izin",
+      "tag": "solution",
+      "hud": "Sumur [darurat]",
+      "text": "Fremen mau bikin sumur darurat. Tapi harus ada *surat izin*, *surat rekomendasi*, dan *persetujuan* kepala cabang.",
+      "say": "Fremen mau bikin sumur darurat. Tapi harus ada surat izin, surat rekomendasi, dan persetujuan kepala cabang."
+    },
+    {
+      "id": "cuti",
+      "tag": "twist",
+      "hud": "Kepala cabang [cuti]",
+      "text": "Kepala cabangnya lagi *cuti*. Di *planet lain*.",
+      "say": "Kepala cabangnya, lagi cuti. Di planet lain.",
+      "hold": 0.3
+    },
+    {
+      "id": "tagihan",
+      "tag": "problem",
+      "hud": "Tagihan [×3]",
+      "text": "Tagihan bulan ini naik *tiga kali lipat*. Padahal airnya ngalir cuma *sebelas menit*.",
+      "say": "Tagihan bulan ini, naik tiga kali lipat. Padahal airnya ngalir, cuma sebelas menit."
+    },
+    {
+      "id": "telepon",
+      "hud": "Call [center]",
+      "text": "Lalu Paul telepon call center. *\"Airnya kapan nyala?\"*",
+      "say": "Lalu Pool, telepon kol senter. Airnya, kapan nyala?"
+    },
+    {
+      "id": "jawab",
+      "hud": "Gangguan [teknis]",
+      "text": "Jawabannya: \"Mohon maaf, sedang ada *gangguan teknis*.\"",
+      "say": "Jawabannya. Mohon maaf. Sedang ada gangguan teknis.",
+      "hold": 0.3
+    },
+    {
+      "id": "cacing",
+      "tag": "twist",
+      "hud": "Cacing [pasir]",
+      "text": "Tiba-tiba tanah bergetar. *Cacing pasir raksasa* muncul. Semua orang *bersujud*.",
+      "say": "Tiba tiba, tanah bergetar. Cacing pasir raksasa, muncul. Semua orang, bersujud."
+    },
+    {
+      "id": "stiker",
+      "hud": "Petugas [PDAM]",
+      "text": "Lalu petugas PDAM turun dari motor... dan nempel stiker di badannya: *\"Disegel. Menunggak tiga bulan.\"*",
+      "say": "Lalu petugas pe de a em turun dari motor, dan nempel stiker di badannya. Disegel. Menunggak tiga bulan.",
+      "sfx": null,
+      "hold": 0.4
+    },
+    {
+      "id": "kuasai",
+      "tag": "result",
+      "hud": "Harkonnen [berkuasa]",
+      "text": "Harkonnen akhirnya berhasil menguasai Arrakis. Tapi begitu mengambil alih, mereka menerima seluruh tunggakan PDAM selama *sepuluh ribu tahun*.",
+      "say": "Harkonen akhirnya berhasil menguasai Arakis. Tapi begitu mengambil alih, mereka menerima seluruh tunggakan pe de a em, selama sepuluh ribu tahun."
+    },
+    {
+      "id": "denda",
+      "hud": "+ [Denda]",
+      "text": "Ditambah *denda keterlambatan*. Komandan mereka baca tagihan, langsung perintahkan *evakuasi*.",
+      "say": "Ditambah denda keterlambatan. Komandan mereka baca tagihan, langsung perintahkan evakuasi."
+    },
+    {
+      "id": "mundur",
+      "hud": "Arrakis [selamat]",
+      "text": "Mereka mundur. Arrakis selamat. Bukan karena Paul. Tapi karena *PDAM*.",
+      "say": "Mereka mundur. Arakis selamat. Bukan karena Pol. Tapi karena, pe de a em.",
+      "hold": 0.4
+    },
+    {
+      "id": "penutup",
+      "tag": "twist",
+      "hud": "Masih [gangguan]",
+      "text": "Dan air di Arrakis? Sampai hari ini masih *gangguan teknis*. Katanya... menunggu *koordinasi lintas galaksi*.",
+      "say": "Dan air di Arakis? Sampai hari ini, masih gangguan teknis. Katanya, menunggu koordinasi lintas galaksi.",
+      "hold": 1.6
+    }
+  ]
+}
