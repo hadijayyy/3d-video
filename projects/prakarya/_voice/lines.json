@@ -1,0 +1,122 @@
+[
+ {
+  "id": "l1",
+  "who": "anak",
+  "text": "Mak, besok disuruh bawa rumah-rumahan dari stik eskrim.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+10%",
+  "pitch": "+38Hz"
+ },
+ {
+  "id": "l2",
+  "who": "mak",
+  "text": "JAM BERAPA INI?! Kenapa baru bilang sekarang?!",
+  "say": "Jam berapa ini?! Kenapa baru bilang sekarang?!",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+14%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "l3",
+  "who": "anak",
+  "text": "Lupa, Mak… Kata Bu Guru harus ada pagernya, jendelanya juga bisa dibuka.",
+  "say": "Lupa, Mak... Kata Bu Guru harus ada pagernya, jendelanya juga bisa dibuka.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+18%",
+  "pitch": "+38Hz"
+ },
+ {
+  "id": "l4",
+  "who": "mak",
+  "text": "Koh, ada stik eskrim?",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "l5",
+  "who": "koh",
+  "text": "Adanya es krimnya, Bu.",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "-8%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "l6",
+  "who": "mak",
+  "text": "Ya udah, 20.",
+  "say": "Ya udah, dua puluh.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+0%",
+  "pitch": "-4Hz"
+ },
+ {
+  "id": "l7",
+  "who": "mak",
+  "text": "Habisin! Kita butuh 80 stik!",
+  "say": "Habisin! Kita butuh delapan puluh stik!",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+12%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "l8",
+  "who": "mak",
+  "text": "Nak, gimana?",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-14%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "l9",
+  "who": "guru",
+  "text": "Wah, bagus banget. Ini bikin sendiri?",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+2%",
+  "pitch": "+14Hz"
+ },
+ {
+  "id": "l10",
+  "who": "anak",
+  "text": "…Iya, Bu.",
+  "say": "Iya, Bu.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-12%",
+  "pitch": "+36Hz"
+ },
+ {
+  "id": "l11",
+  "who": "guru",
+  "text": "Nilainya 100.",
+  "say": "Nilainya seratus.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+0%",
+  "pitch": "+14Hz"
+ },
+ {
+  "id": "l12",
+  "who": "cucu",
+  "text": "Pah, besok disuruh bawa rumah-rumahan dari stik eskrim.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+10%",
+  "pitch": "+42Hz"
+ },
+ {
+  "id": "l13",
+  "who": "dewasa",
+  "text": "Mak…",
+  "say": "Mak...",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "-10%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "l14",
+  "who": "mak",
+  "text": "“Ke sini. Lemnya masih Mak simpen.”",
+  "say": "Ke sini. Lemnya masih, Mak simpen.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-16%",
+  "pitch": "-10Hz"
+ }
+]

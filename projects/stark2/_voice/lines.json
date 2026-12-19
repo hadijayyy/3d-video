@@ -1,0 +1,110 @@
+[
+ {
+  "id": "l1",
+  "text": "Iron Man gagal nyelametin kota…",
+  "say": "Aiyen Men, gagal nyelametin kota...",
+  "asr": "Iron Man gagal nyelametin kota"
+ },
+ {
+  "id": "l2",
+  "text": "gara-gara pengajuan terbangnya belum di-approve.",
+  "say": "gara-gara pengajuan terbangnya, belum di-aprov.",
+  "asr": "gara-gara pengajuan terbangnya belum di-approve"
+ },
+ {
+  "id": "l3",
+  "text": "Ini Stark Industries. Enam bulan setelah Tony Stark pergi.",
+  "say": "Ini Stark Industries. Enam bulan setelah, Toni Stark pergi."
+ },
+ {
+  "id": "l4",
+  "text": "Labnya Tony sekarang jadi ruang meeting.",
+  "say": "Labnya Tony, sekarang jadi ruang miting.",
+  "asr": "Labnya Tony sekarang jadi ruang meeting"
+ },
+ {
+  "id": "l5",
+  "text": "Mau bikin suit baru? Boleh.",
+  "say": "Mau bikin sut baru? Boleh.",
+  "asr": "Mau bikin suit baru? Boleh."
+ },
+ {
+  "id": "l6",
+  "text": "Siapin deck 40 slide, presentasi ke tiga divisi.",
+  "say": "Siapin deck, empat puluh slaid, presentasi ke tiga divisi.",
+  "asr": "Siapin deck 40 slide, presentasi ke tiga divisi"
+ },
+ {
+  "id": "l7",
+  "text": "Arc reactor sekarang dari vendor termurah.",
+  "say": "Arc reaktor, sekarang dari vendor termurah.",
+  "asr": "Arc reactor sekarang dari vendor termurah"
+ },
+ {
+  "id": "l8",
+  "text": "Garansinya tujuh hari.",
+  "rate": "-6%"
+ },
+ {
+  "id": "l9",
+  "text": "Chatbot pengganti JARVIS? Masih ada. Jawabannya selalu sama…",
+  "say": "Chatbot pengganti Jarvis? Masih ada. Jawabannya, selalu sama...",
+  "asr": "Chatbot pengganti JARVIS? Masih ada. Jawabannya selalu sama"
+ },
+ {
+  "id": "l10",
+  "text": "“Mohon maaf, silakan hubungi divisi terkait.”",
+  "say": "Mohon maaf, silakan hubungi divisi terkait.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-4%",
+  "pitch": "+2Hz",
+  "asr": "Mohon maaf, silakan hubungi divisi terkait."
+ },
+ {
+  "id": "l11",
+  "text": "Lalu alien datang.",
+  "say": "Lalu... alien datang.",
+  "rate": "-8%"
+ },
+ {
+  "id": "l12",
+  "text": "Iron Man siap terbang. Approval tinggal satu level lagi.",
+  "say": "Aiyen Men siap terbang. Apruval, tinggal satu level lagi.",
+  "asr": "Iron Man siap terbang. Approval tinggal satu level lagi"
+ },
+ {
+  "id": "l13",
+  "text": "Approver terakhir…",
+  "say": "Apruver terakhir...",
+  "asr": "Approver terakhir"
+ },
+ {
+  "id": "l14",
+  "text": "…sedang cuti.",
+  "say": "sedang cuti.",
+  "rate": "-10%"
+ },
+ {
+  "id": "l15",
+  "text": "Untungnya kota selamat. Aliennya mundur sendiri.",
+  "say": "Untungnya, kota selamat. Aliennya, mundur sendiri."
+ },
+ {
+  "id": "l16",
+  "text": "Ternyata mereka juga… nunggu approval atasannya.",
+  "say": "Ternyata mereka juga... nunggu apruval atasannya.",
+  "asr": "Ternyata mereka juga nunggu approval atasannya"
+ },
+ {
+  "id": "l17",
+  "text": "Ep 3: Avengers Tower dijadiin coworking space.",
+  "say": "Episode tiga. Avenjers Tower, dijadiin kowerking spes.",
+  "asr": "Episode 3. Avengers Tower dijadiin coworking space"
+ },
+ {
+  "id": "l18",
+  "text": "Follow biar nggak ketinggalan.",
+  "say": "Folo, biar nggak ketinggalan.",
+  "asr": "Follow biar nggak ketinggalan"
+ }
+]

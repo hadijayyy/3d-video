@@ -20,3 +20,14 @@ Manual:
 cd .claude/skills/3d-build-explainer && npm install
 bash scripts/make.sh examples/bata-selang-seling     # -> examples/bata-selang-seling/out/final.mp4
 ```
+
+## Skill kedua: Low-poly / Brick Toy explainer
+
+[`.claude/skills/lowpoly-brick-explainer`](.claude/skills/lowpoly-brick-explainer/SKILL.md) (paket: `lowpoly-brick-explainer.skill`)
+— explainer 9:16 pendek (±11 s, narasi Indonesia) dalam dua gaya Lemo-Opuscar: **Low-poly Island** dan **Brick Toy**.
+Naskah 4 kalimat → edge-tts + cek Whisper → timeline bersama → scene Three.js → musik & foley sintetis → master −14 LUFS.
+Sumber empat film sample "Rumah Panggung" (Low-poly, Brick, Mechanism, Cutaway) ada di `lemo-samples/`.
+
+Pakai: minta misalnya "bikin video gaya low poly / brick toy: kenapa genteng dipasang miring".
+Manual: `sh .claude/skills/lowpoly-brick-explainer/scripts/new.sh lowpoly projects/<topik> <topik>-lowpoly`
+lalu ikuti langkah di SKILL.md.

@@ -1,0 +1,17 @@
+Stark Industries Ep 3: Avengers Tower Jadi Coworking Space — Low-poly satire (9:16, 24 fps, 62.4 s) · sources and licences
+
+Content      A satirical parody. Names from the script (Iron Man, Avengers, Thor) are spoken and subtitled as a
+             joke; the film shows no Marvel costume, logo or likeness. The armour, the masked villain, the coworkers, the hammer,
+             the tower and the coworking floor are generic low-poly designs; signs are plain text, with no logo.
+             All events are fiction.
+Narration    Generated with the edge-tts client (https://github.com/rany2/edge-tts) using Microsoft Edge's online text-to-speech
+             service: id-ID-ArdiNeural (narrator, per-line text/rate in ../_voice/lines.json). The voice audio is not licensed here: its reuse is governed by Microsoft's
+             terms for that service. Checked back to text with faster-whisper (MIT) and the Whisper "small" model (MIT).
+Music & SFX  Synthesized in code (../_shared/audio.py, mix.py, and the library's core/audio/sfx.py and pluck.py). No samples, no
+             recorded music.
+Fonts        Quicksand 600 and Josefin Sans 600 — Google Fonts, SIL Open Font License 1.1 (fonts/).
+3D           All characters, sets and props built procedurally in code (kit.js, main.js). No external models or textures.
+Code         Built with the Lemo-Opuscar film library (MIT; https://github.com/lemomo-ai/lemo-opuscar): render tools
+             (core/render), core/lib.js; post.js adapted from styles/lowpoly-island/demo (MIT) for a perspective camera with
+             depth of field. three.js (MIT), including RoundedBoxGeometry and BufferGeometryUtils.
+Mastering    ../_shared/master.py (ffmpeg 6.1: loudness to −14 LUFS, true peak ≤ −1.5 dBTP, AAC 192 kb/s).

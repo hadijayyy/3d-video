@@ -1,0 +1,15 @@
+<FILM TITLE> — Brick Toy (9:16, 24 fps) · sources and licences of third-party material
+
+Narration    Generated with the edge-tts client (https://github.com/rany2/edge-tts) using Microsoft Edge's online text-to-speech
+             service, voice id-ID-ArdiNeural (rate +4 %). The voice audio is not licensed here: its reuse is governed by
+             Microsoft's terms for that service. Checked back to text with faster-whisper (MIT) and the Whisper "small" model (MIT).
+Music & SFX  Synthesized in code (../_shared/audio.py, mix.py, and the library's core/audio/sfx.py and pluck.py). No samples, no
+             recorded music.
+Fonts        Fredoka — Google Fonts, SIL Open Font License 1.1 (the library's core/fonts).
+3D assets    Poly Haven, CC0 (https://polyhaven.com; the library's core/assets/polyhaven): photo_studio_loft_hall HDRI,
+             american_walnut_veneer texture, tea_set_01 model.
+Bricks       House, columns, water plates and stair built procedurally in code (main.js, bricks.js). Generic interlocking-brick
+             shapes only; no LEGO logos, minifigures or set models.
+Code         Built with the Lemo-Opuscar film library (MIT; https://github.com/lemomo-ai/lemo-opuscar): render tools
+             (core/render), core/lib.js; bricks.js from styles/brick-toy/demo and post.js adapted from core/three/post.js (MIT). three.js (MIT).
+Mastering    ../_shared/master.py (ffmpeg 6.1: two-pass-equivalent loudness to −14 LUFS, true peak ≤ −1.5 dBTP, AAC 192 kb/s).
