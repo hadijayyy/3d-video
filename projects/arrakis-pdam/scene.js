@@ -615,7 +615,8 @@ function updWorm(st, t, cur) {
   const sad = Sk.p(t, 0.86, 1.0);
   S.worm.position.y = lerp(-17, 0, r1) - sad * 0.8;
   S.worm.rotation.x = Math.sin(t * 0.8) * 0.01 + sad * 0.06;
-  S.worm.setMouth(Cc.p(t, 0.55, 1.0, ease.inOut) + (cur === 'stiker' ? 1 : 0) - sad * 0.55);
+  const mo = cur === 'stiker' ? 1 : 0.45 + 0.55 * Cc.p(t, 0.45, 0.95, ease.inOut);
+  S.worm.setMouth(Math.min(1, mo) - sad * 0.45);
   S.crater.visible = r1 > 0.01; S.crater.scale.set(lerp(0.6, 1, r1), lerp(0.6, 1, r1), 0.45);
   // sand burst + falling sand
   const tb = Cc.at(0.3);
