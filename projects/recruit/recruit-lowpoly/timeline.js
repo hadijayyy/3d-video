@@ -1,58 +1,78 @@
-// Shared timeline for "Stark Industries Setelah Tony Pergi, Ep 3: Avengers Tower Jadi Coworking Space" (62.4 s, parody): one
-// source of truth for voice, subtitles, picture and sound. Sets live in one scene, 100 m apart along x
-// (sky/rooftop 0, tower interior 200, villain desk 300). The last shot runs into the first frame so the film loops.
+// Shared timeline for "Avengers Open Recruitment" (129.8 s, parody): one source of truth for voice, subtitles, picture and
+// sound. Sets live in one scene, spread along x (HRD office 0, test hall 40, interview room 80, presentation room 120, ops room
+// 160, tower lobby 200, warkop 240). The last shot ends on the hook's desk, so the film loops.
 import { clamp, seg, ss, eio, eo } from '/core/lib.js';
 
-export const DUR = 62.4;
+export const DUR = 129.8;
 // line start = when the voice starts; cue = subtitle on/off (>= max(1.8, speech + 0.6), never overlapping)
 export const LINES = [
-  { id: 'l1', t: 0.40, cue: [0.00, 3.29], text: 'Iron Man ditolak masuk markasnya sendiri.' },
-  { id: 'l2', t: 3.59, cue: [3.29, 6.75], text: 'Markas Avengers sekarang disewakan jadi kantor.' },
-  { id: 'l3', t: 7.05, cue: [6.75, 11.31], text: 'Paket paling murah: meja, wifi, sama kopi sachet.' },
-  { id: 'l4', t: 11.61, cue: [11.31, 15.59], text: 'Mau parkir jet? Harus paket paling mahal.' },
-  { id: 'l5', t: 15.89, cue: [15.59, 20.00], text: 'Ruang rapat buat nyusun strategi lawan alien… sekarang disewa per jam.' },
-  { id: 'l6', t: 20.30, cue: [20.00, 22.82], text: 'Lagi dipakai seminar cara cepat kaya.' },
-  { id: 'l7', t: 23.12, cue: [22.82, 25.70], text: 'Lemari senjata sekarang buat nitip tas.' },
-  { id: 'l8', t: 26.00, cue: [25.70, 29.59], text: 'Palu Thor? Jadi ganjel pintu.' },
-  { id: 'l9', t: 29.89, cue: [29.59, 33.76], text: 'Alarm bahaya kota… dimatiin. Katanya berisik.' },
-  { id: 'l10', t: 34.06, cue: [33.76, 36.18], text: 'Lalu robot raksasa nyerang kota.' },
-  { id: 'l11', t: 36.48, cue: [36.18, 40.82], text: 'Ruang komandonya… udah dipesan orang. Lagi arisan.' },
-  { id: 'l12', t: 41.12, cue: [40.82, 44.70], text: 'Mau naik paket biar bisa terbang? Bisa.' },
-  { id: 'l13', t: 45.00, cue: [44.70, 48.80], text: 'Prosesnya… tiga sampai lima hari kerja.' },
-  { id: 'l14', t: 49.10, cue: [48.80, 51.99], text: 'Untungnya, penjahatnya juga kerja di sini.' },
-  { id: 'l15', t: 52.29, cue: [51.99, 56.10], text: 'Serangannya ketunda. Wifi-nya lemot.' },
-  { id: 'l16', t: 56.40, cue: [56.10, 62.20], text: 'Episode 4: jet tempurnya dijual online. Follow biar nggak ketinggalan.' },
+  { id: 'l1', t: 0.40, cue: [0.00, 4.96], text: "Doom udah dateng. Avengers kekurangan orang." },
+  { id: 'l2', t: 5.26, cue: [4.96, 9.25], text: "Solusinya? Buka lowongan lewat HRD." },
+  { id: 'l3', t: 9.55, cue: [9.25, 11.50], text: "Lowongan dibuka hari itu juga." },
+  { id: 'l4', t: 11.80, cue: [11.50, 16.75], text: "Syaratnya: usia maksimal 25 tahun, pengalaman minimal 10 tahun," },
+  { id: 'l5', t: 17.05, cue: [16.75, 21.24], text: "bisa kerja di bawah tekanan… termasuk tekanan dari kehancuran multiverse." },
+  { id: 'l6', t: 21.54, cue: [21.24, 27.34], text: "Tahap pertama psikotes. Kedua, gambar pohon pakai pensil 2B." },
+  { id: 'l7', t: 27.64, cue: [27.34, 29.96], text: "Ketiga, interview user." },
+  { id: 'l8', t: 30.26, cue: [29.96, 33.89], text: "Spider-Man ditanya: “Kenapa resign dari perusahaan sebelumnya?”" },
+  { id: 'l9', t: 34.19, cue: [33.89, 36.89], text: "Padahal dia belum pernah punya perusahaan." },
+  { id: 'l10', t: 37.19, cue: [36.89, 42.15], text: "Kekuatan super ternyata nggak dihitung. Yang dihitung sertifikat." },
+  { id: 'l11', t: 42.45, cue: [42.15, 45.20], text: "Hulk gagal karena nggak punya sertifikat K3." },
+  { id: 'l12', t: 45.50, cue: [45.20, 48.90], text: "Doctor Strange ditolak… ijazahnya belum dilegalisir." },
+  { id: 'l13', t: 49.20, cue: [48.90, 54.63], text: "Thor? Nggak diterima karena pengalaman kerjanya di Asgard nggak bisa diverifikasi." },
+  { id: 'l14', t: 54.93, cue: [54.63, 57.92], text: "Yang akhirnya lolos justru keponakan direktur." },
+  { id: 'l15', t: 58.22, cue: [57.92, 65.19], text: "Pengalaman tempur nol. Tapi punya sertifikat Excel, PowerPoint, dan kemampuan komunikasi yang baik." },
+  { id: 'l16', t: 65.49, cue: [65.19, 70.51], text: "Jabatan: Intern. Gaji: pengalaman kerja." },
+  { id: 'l17', t: 70.81, cue: [70.51, 74.88], text: "Doom makin dekat. Captain America mulai panik." },
+  { id: 'l18', t: 75.18, cue: [74.88, 78.08], text: "Dia tanya HRD, “Kapan tim baru bisa turun?”" },
+  { id: 'l19', t: 78.38, cue: [78.08, 82.08], text: "Jawabannya: “Kandidat masih dalam proses seleksi, Kak." },
+  { id: 'l20', t: 82.38, cue: [82.08, 85.34], text: "Mohon ditunggu maksimal 14 hari kerja.”" },
+  { id: 'l21', t: 85.64, cue: [85.34, 90.37], text: "Akhirnya Doom datang sendiri ke markas. Semua Avengers siap tempur." },
+  { id: 'l22', t: 90.67, cue: [90.37, 93.78], text: "Pintu terbuka… ternyata dia bawa CV." },
+  { id: 'l23', t: 94.08, cue: [93.78, 100.31], text: "HRD langsung bertanya: “Ekspektasi gajinya berapa, Pak? Bisa join secepatnya?”" },
+  { id: 'l24', t: 100.61, cue: [100.31, 104.67], text: "Doom ikut psikotes. Dia gambar pohon pakai sihir." },
+  { id: 'l25', t: 104.97, cue: [104.67, 110.43], text: "Tetap gagal. Alasannya? Salah pakai pensil." },
+  { id: 'l26', t: 110.73, cue: [110.43, 115.65], text: "Doom akhirnya nggak jadi menghancurkan dunia. Dia malah sibuk revisi CV." },
+  { id: 'l27', t: 115.95, cue: [115.65, 122.21], text: "Dunia selamat. Bukan karena Avengers. Tapi karena HRD." },
+  { id: 'l28', t: 122.51, cue: [122.21, 129.60], text: "Dan hasil rekrutmen Avengers? Sampai sekarang… masih dalam proses seleksi." },
 ];
+// shots (hard cuts)
 export const SHOTS = [
-  { id: 'land', t0: 0 }, { id: 'tower', t0: 3.7 }, { id: 'lobby', t0: 6.8 }, { id: 'board', t0: 11.35 }, { id: 'meet', t0: 15.6 },
-  { id: 'locker', t0: 22.85 }, { id: 'hammer', t0: 25.7 }, { id: 'alarm', t0: 29.6 }, { id: 'tv', t0: 33.55 }, { id: 'door', t0: 36.5 },
-  { id: 'hangar', t0: 41.0 }, { id: 'villain', t0: 48.8 }, { id: 'laptop', t0: 52.0 }, { id: 'loop', t0: 56.1 },
+  { id: 'hook', t0: 0 }, { id: 'poster', t0: 9.25 }, { id: 'test', t0: 21.25 }, { id: 'intv', t0: 27.35 }, { id: 'certs', t0: 36.9 },
+  { id: 'hulk', t0: 42.15 }, { id: 'strange', t0: 45.2 }, { id: 'thor', t0: 48.9 }, { id: 'intern', t0: 54.65 }, { id: 'org', t0: 65.2 },
+  { id: 'cap', t0: 70.5 }, { id: 'doomin', t0: 85.35 }, { id: 'cv', t0: 90.4 }, { id: 'hrd', t0: 93.8 }, { id: 'dtest', t0: 100.35 },
+  { id: 'warkop', t0: 110.45 }, { id: 'close', t0: 122.2 },
 ];
 export const shotAt = t => { let i = 0; while (i < SHOTS.length - 1 && t >= SHOTS[i + 1].t0) i++; const s = SHOTS[i]; return { ...s, i, t1: i < SHOTS.length - 1 ? SHOTS[i + 1].t0 : DUR }; };
-// story moments
+// story moments (from the narration's word timings)
 export const T = {
-  land: .5, bonk: 1.0,                           // hook: touch down on the pad, walk into the turnstile, bonk
-  hemat: 7.1, sultan: 12.45,                       // price board columns
-  slide: 20.0,                                     // seminar slide flips to "CARA CEPAT KAYA"
-  alarm: 29.75, alarmOff: 30.9,                    // alarm flashes, then the switch is taped off
-  peek: 39.3,                                      // the camera reaches the glass: ibu-ibu arisan
-  upgrade: 41.3, bisa: 43.4, proses: 45.5,         // hangar screen: upgrade? → BISA → "3–5 hari kerja"
-  hush: 47.75, unhush: 48.75,                      // music dies, thrusters power down, one second of silence
-  glance: 50.6, wifi: 54.1,                                      // the villain's wifi icon blinks out
-  ep4: 56.4, follow: 59.6,
+  scratch: 3.99, hush1: 4.55,                       // record scratch after "kekurangan orang", half a second of silence
+  hrd: 5.4,                                         // "lewat HRD": the HRD officer looks up and smiles
+  post: 9.55, req25: 13.45, req10: 15.45, multi: 19.85,
+  psiko: 22.6, pohon: 25.1, cheat: 23.6,
+  ask: 31.5, punch9: 34.2,
+  sertif: 40.95,
+  stampHulk: 42.8, stampStrange: 46.2, stampThor: 50.9,
+  nephew: 56.5, excel: 61.2, ppt: 62.0,
+  intern: 66.35, gaji: 67.65,
+  panik: 73.75, send: 75.6, read: 76.7, reply: 79.4, cal: 82.4,
+  doomIn: 85.6, siap: 88.2, door: 90.9, cv: 92.45,
+  hrdAsk: 95.5,
+  sihir: 103.7, gagal: 105.25, pensil: 108.25,
+  revisi: 114.4, selamat: 115.95, karenaHRD: 120.3,
+  dim: 124.4,
 };
 export const pop = (t, t0, d = 0.32) => { const s = (t - t0) / d; if (s <= 0) return 0; return 1 - Math.exp(-s * 4.2) * Math.cos(s * 7.5); };
 export const subAt = t => { for (const L of LINES) if (t >= L.cue[0] && t < L.cue[1]) return L; return null; };
-// the hook's camera path is parameterised by "hook time"; the last shot plays the same path from LOOP_LEAD seconds
-// before 0 so its final frame meets frame 0 exactly.
-export const LOOP_LEAD = DUR - 56.1;   // 6.3 s
-export const hookTime = t => t >= 56.1 ? t - DUR : t;   // −6.3 … 0 in the last shot, 0 … 3.6 in the hook
 export const EVENTS = [
-  { t: 0, type: 'jet' }, { t: T.land, type: 'land' }, { t: T.bonk, type: 'bonk' },
-  { t: 3.7, type: 'whoosh' }, { t: T.hemat, type: 'pop' }, { t: T.sultan, type: 'kaching' }, { t: T.slide, type: 'click' },
-  { t: 24.2, type: 'locker' }, { t: 26.2, type: 'creak' }, { t: T.alarm, type: 'alarm' }, { t: T.alarmOff, type: 'off' },
-  { t: 33.55, type: 'news' }, { t: 37.4, type: 'knock' }, { t: T.peek, type: 'arisan' },
-  { t: T.upgrade, type: 'beep' }, { t: T.bisa, type: 'beep' }, { t: T.proses, type: 'popup' }, { t: T.hush, type: 'powerdown' },
-  { t: T.wifi, type: 'thud' }, { t: T.ep4, type: 'pop' }, { t: T.follow, type: 'pop' },
+  { t: 0, type: 'hit' }, { t: T.scratch, type: 'scratch' }, { t: T.hrd, type: 'ding' }, { t: T.post, type: 'pop' },
+  { t: T.req25, type: 'tick' }, { t: T.req10, type: 'tick' }, { t: T.multi, type: 'tick' },
+  { t: T.psiko, type: 'bell' }, { t: T.cheat, type: 'peek' }, { t: T.ask, type: 'tap' }, { t: T.punch9, type: 'cricket' },
+  { t: T.sertif, type: 'thump' }, { t: 42.4, type: 'creak' },
+  { t: T.stampHulk, type: 'stamp' }, { t: T.stampStrange, type: 'stamp' }, { t: T.stampThor, type: 'stamp' },
+  { t: T.stampHulk + .5, type: 'mail' }, { t: T.stampStrange + .5, type: 'mail' }, { t: T.stampThor + .5, type: 'mail' },
+  { t: T.nephew, type: 'sparkle' }, { t: T.ppt, type: 'swoosh' }, { t: T.intern, type: 'pop' },
+  { t: T.send, type: 'send' }, { t: T.read, type: 'read' }, { t: T.reply, type: 'recv' }, { t: T.cal, type: 'flip' },
+  { t: T.doomIn, type: 'boom' }, { t: T.siap, type: 'ready' }, { t: T.door, type: 'door' }, { t: T.cv, type: 'cut' },
+  { t: T.sihir, type: 'magic' }, { t: T.gagal, type: 'stamp' }, { t: T.revisi, type: 'typing' }, { t: T.dim, type: 'lights' },
   ...LINES.map(L => ({ t: L.t, type: 'voice', id: L.id })),
 ];
