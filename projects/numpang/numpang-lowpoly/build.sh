@@ -14,6 +14,6 @@ node core/render/events.mjs "$HERE" --size 1080x1920
 cd "$HERE"
 "$PY" mix.py
 "$PY" ../_shared/master.py out/video.mp4 out/mix.wav "$NAME.mp4"
-ffmpeg -y -loglevel error -ss 0.9 -i "$NAME.mp4" -frames:v 1 -q:v 2 poster.jpg
+ffmpeg -y -loglevel error -ss 2.6 -i "$NAME.mp4" -frames:v 1 -q:v 2 poster.jpg
 "$PY" "$ROOT/_shared/make_srt.py" timeline.js subtitles_id.srt
 echo "done: $HERE/$NAME.mp4"
