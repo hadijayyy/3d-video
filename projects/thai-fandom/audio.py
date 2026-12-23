@@ -57,7 +57,7 @@ def boing(): t = T(.35); return np.sin(2*np.pi*(150*t+60*np.sin(2*np.pi*9*t)/9))
 BPM = 120; B = 60 / BPM; bar = 4 * B; ROOT = 41
 CH = [[24, 28, 31, 35], [24, 28, 33, 36], [24, 29, 33, 36], [23, 26, 31, 35]]; PR = [0, -3, 5, 7]
 # energy per section: 0 silent, 1 sparse plucks, 2 light groove, 3 full groove
-SEC = [(0, 2), (S("bukan"), 3), (S("tertarik")-.08, 1), (S("target")-.08, 3), (S("like"), 2), (S("datang"), 3), (S("pelajaran")-.08, 1), (S("kejar"), 3), (S("peduli")-.08, 0), (S("mesin")-.08, 2), (W("mesin", "mengubah"), 3), (S("terkenal")-.08, 2), (E("terkenal")-.3, 0), (W("bertahan", "community")-.05, 2), (W("bertahan", "bertahan"), 3), (S("tanya")-.08, 1), (W("tanya", "percaya"), 2), (DUR-1.55, 0)]
+SEC = [(0, 1), (S("bukan"), 3), (S("tertarik")-.08, 1), (S("target")-.08, 3), (S("like"), 2), (S("datang"), 3), (S("pelajaran")-.08, 1), (S("kejar"), 3), (S("peduli")-.08, 0), (S("mesin")-.08, 2), (W("mesin", "mengubah"), 3), (S("terkenal")-.08, 2), (E("terkenal")-.3, 0), (W("bertahan", "community")-.05, 2), (W("bertahan", "bertahan"), 3), (S("tanya")-.08, 1), (W("tanya", "percaya"), 2), (DUR-1.55, 0)]
 lvl = lambda t: [l for s, l in SEC if t >= s - 1e-6][-1]
 k = 0
 while k * B < DUR:
@@ -75,10 +75,10 @@ while k * B < DUR:
 
 H = lambda *a, **k: add(fx, *a, **k)
 cuts = [S(b) - .08 for b in ("bukan", "thailand", "duo", "hasil", "tertarik", "target", "like", "datang", "pelajaran", "kejar", "peduli", "mesin", "terkenal", "tanya")] + [W("bukan", "tapi")-.08, W("duo", "mempromosikan")-.08, W("datang", "melakukan")-.08, W("datang", "bahkan")-.08, W("tanya", "kamu")-.08]
-for c in cuts: H(whoosh(), c - .33, .75)
+for c in cuts: H(whoosh(), c - .36, .42)
 def stamp(t, m=96, g=1): H(thud(95), t, .5*g); H(ting(m), t, .3*g, .3)
-H(thud(55), .5, 1.0); H(ting(88), .5, .5)                                                         # restaurant lands on the globe
-stamp(W("hook", "trending")); stamp(W("hook", "sedunia"), 98); [H(popp(420+50*i), W("hook", "trending")-.05+i*.07, .55, .5*(-1)**i) for i in range(11)]
+H(thud(55), .5, .6); H(ting(88), .5, .22)                                                         # restaurant lands on the globe
+stamp(W("hook", "trending")); stamp(W("hook", "sedunia"), 98); [H(popp(420+50*i), W("hook", "trending")-.05+i*.07, .28, .5*(-1)**i) for i in range(11)]
 c = S("bukan"); [H(thud(f), c+d, .7) for d, f in ((.18, 65), (.38, 100), (.5, 110))]; stamp(W("bukan", "makanan"))
 H(crowd(1.9), W("bukan", "tapi")-.05, .9); stamp(W("bukan", "fans"), 100)
 t = T(1.1); H(flt(saw(1, np.cumsum(70+60*np.exp(-t*1.2)+8*np.sin(2*np.pi*13*t))/SR, 14), 900, "low")*np.minimum(t/.05, 1)*np.minimum((1.1-t)/.4, 1)*.35, S("thailand")-.05); [H(coin(84), S("thailand")+.75+d, .7) for d in (0, .16)]; stamp(W("thailand", "thailand"))
@@ -111,7 +111,7 @@ with wave.open(str(P / "build/bed.wav"), "wb") as w: w.setnchannels(2); w.setsam
 print("bed.wav", round(DUR, 2)); 
 if "--bed-only" in sys.argv: sys.exit()
 (P / "out").mkdir(exist_ok=True)
-g = "[1:a]aformat=channel_layouts=stereo,acompressor=threshold=-20dB:ratio=2.5:attack=6:release=90:makeup=1.5,asplit=2[v][k];[2:a]volume=-8dB[b];[b][k]sidechaincompress=threshold=0.035:ratio=5:attack=12:release=220[d];[v][d]amix=inputs=2:normalize=0:duration=longest"
+g = "[1:a]aformat=channel_layouts=stereo,acompressor=threshold=-20dB:ratio=2.5:attack=6:release=90:makeup=1.5,asplit=2[v][k];[2:a]volume=-11dB[b];[b][k]sidechaincompress=threshold=0.035:ratio=5:attack=12:release=220[d];[v][d]amix=inputs=2:normalize=0:duration=longest"
 base = ["ffmpeg", "-hide_banner", "-nostats", "-y", "-i", str(P/"build/video.mp4"), "-i", str(P/"build/voice.wav"), "-i", str(P/"build/bed.wav")]
 r = subprocess.run(base + ["-filter_complex", g + ",loudnorm=I=-14:TP=-1.2:LRA=9:print_format=json[a]", "-map", "[a]", "-f", "null", "-"], capture_output=True, text=True).stderr
 j = json.loads(r[r.rindex("{"):r.rindex("}")+1])
