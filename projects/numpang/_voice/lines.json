@@ -1,0 +1,118 @@
+[
+ {
+  "id": "l1",
+  "text": "Tetangga Pak Darto mau hajatan, numpang terasnya dikit."
+ },
+ {
+  "id": "l2",
+  "text": "Sejak itu, Pak Darto masuk rumah sendiri harus bawa… amplop.",
+  "say": "Sejak itu, Pak Darto masuk rumah sendiri, harus bawa..."
+ },
+ {
+  "id": "l2b",
+  "text": "amplop."
+ },
+ {
+  "id": "l3",
+  "text": "Masalahnya, gang ini punya hukum nggak tertulis."
+ },
+ {
+  "id": "l4",
+  "text": "Tetangga hajatan, nggak boleh bilang… keberatan.",
+  "say": "Tetangga hajatan, nggak boleh bilang..."
+ },
+ {
+  "id": "l4b",
+  "text": "keberatan."
+ },
+ {
+  "id": "l5",
+  "text": "Hari pertama, numpang naruh kursi."
+ },
+ {
+  "id": "l6",
+  "text": "Hari kedua, kursinya numpang pakai tenda."
+ },
+ {
+  "id": "l7",
+  "text": "Hari ketiga, pelaminannya masuk ruang tamu."
+ },
+ {
+  "id": "l8",
+  "text": "Kulkasnya penuh es buah.",
+  "say": "Kulkasnya penuh, es buah."
+ },
+ {
+  "id": "l9",
+  "text": "Antrean toiletnya empat puluh tujuh orang."
+ },
+ {
+  "id": "l10",
+  "text": "Pak Darto pulang kerja, dicegat penerima tamu."
+ },
+ {
+  "id": "l11",
+  "text": "“Maaf Pak, dari pihak cowok atau cewek?”",
+  "say": "Maaf Pak, dari pihak cowok, atau cewek?",
+  "voice": "id-ID-GadisNeural",
+  "rate": "+2%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "l12",
+  "text": "Dia jawab:",
+  "say": "Dia jawab."
+ },
+ {
+  "id": "l12b",
+  "text": "“Dari pihak… pemilik rumah.”",
+  "say": "Dari pihak... pemilik rumah.",
+  "voice": "jv-ID-DimasNeural",
+  "rate": "-8%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "l13",
+  "text": "Pak Darto naik ke pelaminan, siap bilang keberatan."
+ },
+ {
+  "id": "l14",
+  "text": "Musik berhenti. Pengantinnya cuma bisik:",
+  "say": "Musik berhenti. Pengantinnya cuma bisik."
+ },
+ {
+  "id": "l15",
+  "text": "“Pak, fotonya dua jari ya.”",
+  "say": "Pak, fotonya dua jari ya.",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-6%",
+  "pitch": "+14Hz"
+ },
+ {
+  "id": "l16",
+  "text": "Besoknya tenda dibongkar. Bukan karena ditegur."
+ },
+ {
+  "id": "l17",
+  "text": "Tapi karena prasmanannya abis."
+ },
+ {
+  "id": "l18",
+  "text": "Terus tetangganya dateng."
+ },
+ {
+  "id": "l19",
+  "text": "“Pak, minggu depan khitanan. Numpang… dikit.”",
+  "say": "Pak, minggu depan khitanan. Numpang...",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "pitch": "+16Hz"
+ },
+ {
+  "id": "l19b",
+  "text": "dikit.",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "pitch": "+16Hz"
+ }
+]
