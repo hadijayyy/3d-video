@@ -1,0 +1,30 @@
+{
+  "title": "Rahasia marketing Thailand: followers vs community",
+  "handle": "",
+  "lang": "id",
+  "voice": { "engine": "files", "trimDb": -42, "filter": "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11" },
+  "whisperModel": "large-v3-turbo",
+  "gap": 0.22, "leadIn": 0.12, "tail": 1.7,
+  "beats": [
+    { "id": "hook", "text": "Bayangin, promosi restoran bisa *trending sedunia*..." },
+    { "id": "bukan", "text": "Bukan karena makanannya viral, tapi karena *fans* dua orang artis!",
+      "say": "Bukan karena makanannya viral, tapi karena fans dua orang artis." },
+    { "id": "thailand", "text": "Ini yang baru dilakukan *Thailand*." },
+    { "id": "duo", "text": "Pemerintahnya menggandeng *Pond* dan *Phuwin*, dua aktor populer, untuk mempromosikan restoran lokal lewat kampanye *Thai SELECT*.",
+      "say": "Pemerintahnya menggandeng Pond dan Puwin, dua aktor populer, untuk mempromosikan restoran lokal lewat kampanye Thai Select." },
+    { "id": "hasil", "text": "Hasilnya? Hashtag mereka tembus *nomor satu* di trending X global!",
+      "say": "Hasilnya? Hashtag mereka tembus nomor satu di trending eks global." },
+    { "id": "tertarik", "text": "Tapi yang bikin saya tertarik *bukan* trending-nya.", "say": "Tapi yang bikin saya tertarik, bukan trendingnya." },
+    { "id": "target", "text": "Target kampanye ini adalah menciptakan dampak ekonomi hingga *80 juta baht*.",
+      "say": "Target kampanye ini adalah menciptakan dampak ekonomi hingga delapan puluh juta bat." },
+    { "id": "like", "text": "Fans bukan cuma disuruh *like* dan *komentar*." , "say": "Fans bukan cuma disuruh laik dan komentar." },
+    { "id": "datang", "text": "Mereka diajak *datang* ke restoran, melakukan *pembelian*, bahkan berkesempatan *bertemu idolanya*." },
+    { "id": "pelajaran", "text": "Nah, ini pelajaran marketing yang *mahal*." },
+    { "id": "kejar", "text": "Banyak bisnis sibuk mengejar *followers*." },
+    { "id": "peduli", "text": "Padahal followers *belum tentu* peduli." },
+    { "id": "mesin", "text": "Thailand justru memanfaatkan kekuatan *komunitas* untuk mengubah *perhatian* menjadi *tindakan nyata*." },
+    { "id": "terkenal", "text": "Ingat, *audience* bisa membuat kita terkenal.", "say": "Ingat, audiens bisa membuat kita terkenal." },
+    { "id": "bertahan", "text": "Tapi *community* bisa membuat sesuatu yang kita bangun *bertahan lama*." },
+    { "id": "tanya", "text": "Pertanyaannya... Kamu sedang membangun *followers*, atau sedang membangun orang-orang yang *percaya* pada gagasanmu?" }
+  ]
+}

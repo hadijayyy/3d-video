@@ -1,0 +1,34 @@
+{
+ "skin": "#f0c6a4",
+ "build": 0.94,
+ "face": {
+  "jaw": 0.9,
+  "chin": 0.95,
+  "nose": 0.8,
+  "smileLines": 0,
+  "blush": 1.4,
+  "mouth": "open",
+  "smile": 0.85,
+  "brows": 1.0,
+  "browColor": "#3b2417",
+  "lip": "#7a2b2b"
+ },
+ "hair": {
+  "style": "curtain",
+  "root": "#2d1a10",
+  "tip": "#8a5530"
+ },
+ "glasses": {
+  "type": "none"
+ },
+ "top": {
+  "type": "biker",
+  "color": "#f4f1ea",
+  "roughness": 0.36,
+  "inner": "#16181d",
+  "sleeve": "long"
+ },
+ "pants": "#1b1d24",
+ "shoes": "#f4f1ea",
+ "soles": "#2a2c33"
+}

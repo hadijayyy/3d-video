@@ -1,0 +1,35 @@
+{
+ "detail": 2.1,
+ "skin": "#a86c46",
+ "build": 1.0,
+ "face": {
+  "jaw": 1,
+  "chin": 1,
+  "nose": 0.85,
+  "smileLines": 0,
+  "blush": 1.2,
+  "mouth": "open",
+  "smile": 0.92,
+  "brows": 1.0,
+  "browColor": "#241812",
+  "lip": "#7a2b2b"
+ },
+ "hair": {
+  "style": "curly",
+  "root": "#140e0c",
+  "tip": "#38251b"
+ },
+ "glasses": {
+  "type": "round",
+  "color": "#c9962f"
+ },
+ "top": {
+  "type": "crew",
+  "color": "#ffc52e",
+  "roughness": 0.8,
+  "sleeve": "short"
+ },
+ "pants": "#2c3b62",
+ "shoes": "#e8463a",
+ "soles": "#ffffff"
+}
