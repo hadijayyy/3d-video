@@ -2,7 +2,7 @@
   "title": "Rahasia marketing Thailand: followers vs community",
   "handle": "",
   "lang": "id",
-  "voice": { "engine": "files", "trimDb": -42, "filter": "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11" },
+  "voice": { "engine": "files", "tempo": 0.85, "trimDb": -42, "filter": "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11" },
   "whisperModel": "large-v3-turbo",
   "gap": 0.22, "leadIn": 0.12, "tail": 1.7,
   "beats": [
