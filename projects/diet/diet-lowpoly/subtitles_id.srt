@@ -1,0 +1,56 @@
+1
+00:00:00,100 --> 00:00:01,950
+“FIX! Besok gue diet!”
+
+2
+00:00:01,950 --> 00:00:03,900
+“Gak ada lagi khilaf!”
+
+3
+00:00:05,150 --> 00:00:07,450
+“Mulai besok hidup gue berubah.”
+
+4
+00:00:07,800 --> 00:00:11,600
+“Makan teratur, hidup sehat, pokoknya disiplin!”
+
+5
+00:00:19,950 --> 00:00:22,900
+“Pagi ini adalah awal dari kehidupan baru!”
+
+6
+00:00:32,650 --> 00:00:34,900
+“Eh… ini siapa yang beli?”
+
+7
+00:00:35,200 --> 00:00:37,300
+“Sayang dong kalau gak dimakan.”
+
+8
+00:00:37,850 --> 00:00:39,800
+“Kita hargai rezeki.”
+
+9
+00:00:40,250 --> 00:00:42,100
+“Cuma satu kok…”
+
+10
+00:00:42,200 --> 00:00:44,200
+“Eh, tambah satu lagi…”
+
+11
+00:00:44,450 --> 00:00:46,350
+“Ya udah, sekalian!”
+
+12
+00:00:52,150 --> 00:00:54,900
+“Dietnya bukan batal… cuma diundur!”
+
+13
+00:00:55,350 --> 00:00:56,800
+“PRANKKK!”
+
+14
+00:00:56,800 --> 00:00:59,950
+“AWUR-AWUR EMPLOKK!”
+
