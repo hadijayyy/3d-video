@@ -1,0 +1,18 @@
+Avengers Open Recruitment — Low-poly office satire (9:16, 24 fps, 129.8 s) · sources and licences
+
+Content      A satirical parody. The heroes and the villain are parody designs, recognisable by silhouette, costume colours and
+             props; every official emblem is replaced (a plain roundel instead of the shield star and chest star, a small bug instead
+             of the spider emblem, no team "A" logo). Names from the script are spoken and subtitled as a joke. The HRD officer,
+             the director's nephew, the panel and the candidates are generic characters. All events are fiction.
+Narration    Generated with the edge-tts client (https://github.com/rany2/edge-tts) using Microsoft Edge's online text-to-speech
+             service: id-ID-ArdiNeural (narrator, +2 % rate, −3 Hz; per-line text in ../_voice/lines.json). The voice audio is not
+             licensed here: its reuse is governed by Microsoft's terms for that service. Checked back to text with faster-whisper
+             (MIT) and the Whisper "small" model (MIT).
+Music & SFX  Synthesized in code (../_shared/audio.py, mix.py, and the library's core/audio/sfx.py and pluck.py). No samples, no
+             recorded music.
+Fonts        Quicksand 600 and Josefin Sans 600 — Google Fonts, SIL Open Font License 1.1 (fonts/).
+3D           All characters, sets and props built procedurally in code (kit.js, main.js). No external models or textures.
+Code         Built with the Lemo-Opuscar film library (MIT; https://github.com/lemomo-ai/lemo-opuscar): render tools
+             (core/render), core/lib.js; post.js adapted from styles/lowpoly-island/demo (MIT) for a perspective camera with
+             depth of field. three.js (MIT), including RoundedBoxGeometry and BufferGeometryUtils.
+Mastering    ../_shared/master.py (ffmpeg 6.1: loudness to −14 LUFS, true peak ≤ −1.5 dBTP, AAC 192 kb/s).

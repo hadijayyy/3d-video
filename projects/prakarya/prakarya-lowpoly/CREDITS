@@ -1,0 +1,18 @@
+Mak lembur prakarya — Low-poly family comedy skit (9:16, 24 fps, 88 s) · sources and licences
+
+Content      An original comedy skit from the user's script. All characters (Mak, Bapak, Kakak, the kid, Koh at the shop,
+             Bu Guru, classmates, the grown-up kid and his daughter) are generic low-poly designs; no real people, brands,
+             logos or shop names (the signs "APOTEK SEHAT", "TOKO SINAR JAYA", "BENGKEL MOTOR" are invented).
+Voices       Generated with the edge-tts client (https://github.com/rany2/edge-tts) using Microsoft Edge's online text-to-speech
+             service: id-ID-GadisNeural (Mak, Bu Guru, the kid, the granddaughter — different rate/pitch per character) and
+             id-ID-ArdiNeural (Koh, the grown-up kid); per-line settings in ../_voice/lines.json. Mak's phone line is
+             band-passed in ../_voice/phone.py. The voice audio is not licensed here: its reuse is governed by Microsoft's terms
+             for that service. Checked back to text with faster-whisper (MIT) and the Whisper "small" model (MIT).
+Music & SFX  Synthesized in code (../_shared/audio.py, mix.py, and the library's core/audio/sfx.py and pluck.py). No samples, no
+             recorded music.
+Fonts        Quicksand 600 and Josefin Sans 600 — Google Fonts, SIL Open Font License 1.1 (fonts/).
+3D           All characters, sets and props built procedurally in code (kit.js, main.js). No external models or textures.
+Code         Built with the Lemo-Opuscar film library (MIT; https://github.com/lemomo-ai/lemo-opuscar): render tools
+             (core/render), core/lib.js; post.js adapted from styles/lowpoly-island/demo (MIT) for a perspective camera with
+             depth of field. three.js (MIT), including RoundedBoxGeometry and BufferGeometryUtils.
+Mastering    ../_shared/master.py (ffmpeg 6.1: loudness to −14 LUFS, true peak ≤ −1.5 dBTP, AAC 192 kb/s).

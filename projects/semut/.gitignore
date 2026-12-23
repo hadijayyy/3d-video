@@ -1,0 +1,7 @@
+# media is rebuilt by each film's build.sh (and delivered outside git), like the rest of this repo
+*.mp4
+*.wav
+poster.jpg
+stills/
+_voice/wav/
+__pycache__/

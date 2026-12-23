@@ -1,0 +1,113 @@
+[
+ {
+  "id": "l1",
+  "text": "Jensen Huang jadi ketua koperasi desa?",
+  "say": "Jensen Huwang jadi ketua koperasi desa?"
+ },
+ {
+  "id": "l2",
+  "text": "Petani beli pupuk, pulangnya malah ditawarin GPU.",
+  "say": "Petani beli pupuk, pulangnya malah ditawarin ji pi yu."
+ },
+ {
+  "id": "l3",
+  "text": "Biasanya koperasi cuma jual beras, minyak goreng, sama pupuk."
+ },
+ {
+  "id": "l4",
+  "text": "Begitu dia yang mimpin… mau beli beras, harus login dulu.",
+  "say": "Begitu dia yang mimpin... mau beli beras, harus login dulu."
+ },
+ {
+  "id": "l5",
+  "text": "Mau beli pupuk? Sabar, sistemnya lagi training AI.",
+  "say": "Mau beli pupuk? Sabar, sistemnya lagi trening, e ai."
+ },
+ {
+  "id": "l6",
+  "text": "Suatu hari, seorang petani datang."
+ },
+ {
+  "id": "l7",
+  "text": "“Pak, pupuk urea ada?”",
+  "say": "Pak, pupuk urea ada?",
+  "voice": "jv-ID-DimasNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "l8",
+  "text": "“Siap! Tapi pertama, kita optimalkan dulu ekosistem pertanian Anda.”",
+  "say": "Sure! But first... let's optimize your agricultural ecosystem.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "l9",
+  "text": "“Pak… saya mau nanam padi, bukan bikin startup!”",
+  "say": "Pak... saya mau nanam padi, bukan bikin startap!",
+  "voice": "jv-ID-DimasNeural",
+  "rate": "+4%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "l10",
+  "text": "Tapi dipikir-pikir, dia ada benernya. Dia nggak cuma jualan chip.",
+  "say": "Tapi dipikir-pikir, dia ada benernya. Dia nggak cuma jualan cip."
+ },
+ {
+  "id": "l11",
+  "text": "Semua yang butuh chip, dia sambungin. Nah, koperasi juga bisa gitu.",
+  "say": "Semua yang butuh cip, dia sambungin. Nah, koperasi juga bisa gitu."
+ },
+ {
+  "id": "l12",
+  "text": "Harga pupuk dipajang, jadi nggak ada harga temen."
+ },
+ {
+  "id": "l13",
+  "text": "Panen dijual bareng, jadi tengkulak nggak bisa nawar seenaknya."
+ },
+ {
+  "id": "l14",
+  "text": "Stok dicatat digital. Beras ilang sekarung, langsung ketahuan."
+ },
+ {
+  "id": "l15",
+  "text": "Yang panik cuma satu orang: bendahara lama.",
+  "say": "Yang panik cuma satu orang. Bendahara lama."
+ },
+ {
+  "id": "l16",
+  "text": "Untungnya? Balik ke anggota."
+ },
+ {
+  "id": "l17",
+  "text": "Akhirnya si petani pulang bawa pupuk. Sama satu GPU.",
+  "say": "Akhirnya si petani pulang bawa pupuk. Sama, satu ji pi yu."
+ },
+ {
+  "id": "l18",
+  "text": "Di rumah dia bingung, ini buat apa. Eh, panas.",
+  "say": "Di rumah dia bingung, ini buat apa. Eh... panas."
+ },
+ {
+  "id": "l19",
+  "text": "Ya udah… dipakai ngeringin gabah.",
+  "say": "Ya udah... dipakai ngeringin gabah."
+ },
+ {
+  "id": "l20",
+  "text": "“Itu… malah efisien.”",
+  "say": "That's... actually, efficient.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "l21",
+  "text": "Jadi, kalau Jensen Huang jadi ketua koperasi desa, lu berani jadi anggota pertamanya nggak?",
+  "say": "Jadi, kalau Jensen Huwang jadi ketua koperasi desa... lu berani jadi anggota pertamanya, nggak?"
+ }
+]

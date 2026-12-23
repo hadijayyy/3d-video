@@ -1,0 +1,19 @@
+11 Pemain MU vs 1 Biji Sawit — Low-poly stadium, football-broadcast parody (9:16, 24 fps, 74.5 s) · sources and licences
+
+Content      An absurd-comedy parody. "Manchester United" / "MU" are named in the narration and on-screen text as a joke; the film
+             shows no club crest, kit design, sponsor, real player, coach or real stadium. Players, coach, referee and the red
+             stadium are generic low-poly figures. The match, its statistics and the result are fiction.
+Narration    Generated with the edge-tts client (https://github.com/rany2/edge-tts) using Microsoft Edge's online text-to-speech
+             service: voice id-ID-ArdiNeural (rate +8 %, per-line rate/pitch in ../_voice/lines.json) and, for the last line only,
+             en-US-ChristopherNeural. The held "GOOOOOOL!" is the same voice time-stretched in ../_voice/shout.py (librosa).
+             The voice audio is not licensed here: its reuse is governed by Microsoft's terms for that service. Checked back to
+             text with faster-whisper (MIT) and the Whisper "small" model (MIT).
+Music & SFX  Synthesized in code (../_shared/audio.py, mix.py, and the library's core/audio/sfx.py and pluck.py). No samples, no
+             recorded music, no recorded crowd.
+Fonts        Quicksand 600 and Josefin Sans 600 — Google Fonts, SIL Open Font License 1.1 (fonts/).
+3D           Stadium, crowd, goals and nets, players, the oil-palm fruit, trophy, crown and confetti built procedurally in code
+             (main.js). No external models or textures.
+Code         Built with the Lemo-Opuscar film library (MIT; https://github.com/lemomo-ai/lemo-opuscar): render tools
+             (core/render), core/lib.js; post.js adapted from styles/lowpoly-island/demo (MIT) for a perspective camera with
+             depth of field. three.js (MIT).
+Mastering    ../_shared/master.py (ffmpeg 6.1: loudness to −14 LUFS, true peak ≤ −1.5 dBTP, AAC 192 kb/s).

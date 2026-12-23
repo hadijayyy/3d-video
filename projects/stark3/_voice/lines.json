@@ -1,0 +1,83 @@
+[
+ {
+  "id": "l1",
+  "text": "Iron Man ditolak masuk markasnya sendiri.",
+  "say": "Iron Man, ditolak masuk markasnya sendiri."
+ },
+ {
+  "id": "l2",
+  "text": "Markas Avengers sekarang disewakan jadi kantor.",
+  "say": "Markas Avenjers, sekarang disewakan jadi kantor."
+ },
+ {
+  "id": "l3",
+  "text": "Paket paling murah: meja, wifi, sama kopi sachet.",
+  "say": "Paket paling murah: meja, wai-fai, sama kopi saset."
+ },
+ {
+  "id": "l4",
+  "text": "Mau parkir jet? Harus paket paling mahal.",
+  "say": "Mau parkir jet?... Harus paket paling mahal."
+ },
+ {
+  "id": "l5",
+  "text": "Ruang rapat buat nyusun strategi lawan alien… sekarang disewa per jam.",
+  "say": "Ruang rapat, buat nyusun strategi lawan alien... sekarang disewa per jam."
+ },
+ {
+  "id": "l6",
+  "text": "Lagi dipakai seminar cara cepat kaya.",
+  "say": "Lagi dipakai seminar... cara cepat kaya."
+ },
+ {
+  "id": "l7",
+  "text": "Lemari senjata sekarang buat nitip tas.",
+  "say": "Lemari senjata... sekarang buat nitip tas."
+ },
+ {
+  "id": "l8",
+  "text": "Palu Thor? Jadi ganjel pintu.",
+  "say": "Palu Tor?... Jadi ganjel pintu."
+ },
+ {
+  "id": "l9",
+  "text": "Alarm bahaya kota… dimatiin. Katanya berisik.",
+  "say": "Alarm bahaya kota... dimatiin. Katanya berisik."
+ },
+ {
+  "id": "l10",
+  "text": "Lalu robot raksasa nyerang kota."
+ },
+ {
+  "id": "l11",
+  "text": "Ruang komandonya… udah dipesan orang. Lagi arisan.",
+  "say": "Ruang komandonya... udah dipesan orang... Lagi arisan."
+ },
+ {
+  "id": "l12",
+  "text": "Mau naik paket biar bisa terbang? Bisa."
+ },
+ {
+  "id": "l13",
+  "text": "Prosesnya… tiga sampai lima hari kerja.",
+  "say": "Prosesnya... tiga sampai lima hari kerja.",
+  "rate": "-6%"
+ },
+ {
+  "id": "l14",
+  "text": "Untungnya, penjahatnya juga kerja di sini.",
+  "say": "Untungnya, penjahatnya juga kerja di sini."
+ },
+ {
+  "id": "l15",
+  "text": "Serangannya ketunda. Wifi-nya lemot.",
+  "say": "Serangannya ketunda... Wai-fai-nya lemot.",
+  "rate": "-4%"
+ },
+ {
+  "id": "l16",
+  "text": "Episode 4: jet tempurnya dijual online. Follow biar nggak ketinggalan.",
+  "say": "Episode empat: jet tempurnya dijual onlen. Folo, biar nggak ketinggalan.",
+  "asr": "Episode 4 jet tempurnya dijual online. Follow biar nggak ketinggalan."
+ }
+]

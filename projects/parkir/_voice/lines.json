@@ -1,0 +1,105 @@
+[
+ {
+  "id": "l1",
+  "text": "Parkiran ini kosong. Nggak ada siapa-siapa… sampai motor lo nyala.",
+  "say": "Parkiran ini kosong. Nggak ada siapa-siapa... sampai motor lo nyala."
+ },
+ {
+  "id": "l2",
+  "text": "Sains nyebut ini mustahil. Warga nyebutnya… dua ribu.",
+  "say": "Sains, nyebut ini mustahil. Warga nyebutnya... dua ribu."
+ },
+ {
+  "id": "l3",
+  "text": "Tiga peneliti dikirim buat nyari tau dia dateng dari mana."
+ },
+ {
+  "id": "l4",
+  "text": "Malam pertama, mereka pasang dua belas kamera. Hasilnya, kucing."
+ },
+ {
+  "id": "l5",
+  "text": "Malam kedua, ditambah sensor gerak. Hasilnya, kucing yang sama."
+ },
+ {
+  "id": "l6",
+  "text": "Malam ketiga, satu motor dinyalain. Kamera mati dua detik."
+ },
+ {
+  "id": "l7",
+  "text": "Pas nyala lagi… joknya udah ditutupin kardus.",
+  "say": "Pas nyala lagi... joknya udah ditutupin kardus."
+ },
+ {
+  "id": "l8",
+  "text": "Kardusnya dibawa ke lab. Umurnya lebih tua dari minimarketnya.",
+  "say": "Kardusnya dibawa ke lep. Umurnya, lebih tua dari minimarketnya."
+ },
+ {
+  "id": "l9",
+  "text": "Tiga puluh satu saksi diperiksa. Semuanya pernah bayar."
+ },
+ {
+  "id": "l10",
+  "text": "Nggak ada yang pernah lihat dia dateng."
+ },
+ {
+  "id": "l11",
+  "text": "Satu peneliti nyoba kabur. Motornya didorong, mesinnya nggak dinyalain."
+ },
+ {
+  "id": "l12",
+  "text": "Baru sepuluh meter… ada suara peluit.",
+  "say": "Baru sepuluh meter... ada suara peluit."
+ },
+ {
+  "id": "l13",
+  "text": "Mereka nanya kasir. “Mbak, tukang parkirnya di mana?”",
+  "say": "Mereka nanya kasir. Mbak, tukang parkirnya di mana?"
+ },
+ {
+  "id": "l14",
+  "text": "“Di sini parkir gratis, Kak.”",
+  "say": "Di sini parkir gratis, Kak.",
+  "who": "kasir",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-4%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "l15",
+  "text": "Malam terakhir, mereka nyerah. Alat diberesin."
+ },
+ {
+  "id": "l16",
+  "text": "Mobil dinyalain. Lampu mati satu-satu."
+ },
+ {
+  "id": "l17",
+  "text": "Dari belakang, ada yang bisik:",
+  "say": "Dari belakang, ada yang bisik."
+ },
+ {
+  "id": "l18",
+  "text": "“Terus, terus, kiri dikit, Bos.”",
+  "say": "Terus... terus... kiri, dikit, Bos.",
+  "who": "parkir",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "-12%",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "l19",
+  "text": "Penelitian ditutup. Bukan karena misterinya kepecahkan."
+ },
+ {
+  "id": "l20",
+  "text": "Tapi karena mereka… nggak punya uang kecil.",
+  "say": "Tapi karena mereka... nggak punya uang kecil."
+ },
+ {
+  "id": "l21",
+  "text": "Paginya, parkiran itu kosong lagi. Nggak ada siapa-siapa…",
+  "say": "Paginya, parkiran itu kosong lagi. Nggak ada siapa-siapa."
+ }
+]

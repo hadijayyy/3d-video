@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:02,540
+Jensen Huang jadi ketua koperasi desa?
+
+2
+00:00:02,540 --> 00:00:06,050
+Petani beli pupuk, pulangnya malah ditawarin GPU.
+
+3
+00:00:06,800 --> 00:00:10,860
+Biasanya koperasi cuma jual beras, minyak goreng, sama pupuk.
+
+4
+00:00:10,860 --> 00:00:14,480
+Begitu dia yang mimpin… mau beli beras, harus login dulu.
+
+5
+00:00:16,000 --> 00:00:21,200
+Mau beli pupuk? Sabar, sistemnya lagi training AI.
+
+6
+00:00:21,200 --> 00:00:23,900
+Suatu hari, seorang petani datang.
+
+7
+00:00:23,900 --> 00:00:26,000
+“Pak, pupuk urea ada?”
+
+8
+00:00:26,000 --> 00:00:31,350
+“Siap! Tapi pertama, kita optimalkan dulu ekosistem pertanian Anda.”
+
+9
+00:00:31,350 --> 00:00:34,930
+“Pak… saya mau nanam padi, bukan bikin startup!”
+
+10
+00:00:36,300 --> 00:00:41,130
+Tapi dipikir-pikir, dia ada benernya. Dia nggak cuma jualan chip.
+
+11
+00:00:41,130 --> 00:00:46,610
+Semua yang butuh chip, dia sambungin. Nah, koperasi juga bisa gitu.
+
+12
+00:00:47,400 --> 00:00:50,600
+Harga pupuk dipajang, jadi nggak ada harga temen.
+
+13
+00:00:50,600 --> 00:00:54,400
+Panen dijual bareng, jadi tengkulak nggak bisa nawar seenaknya.
+
+14
+00:00:54,400 --> 00:00:59,330
+Stok dicatat digital. Beras ilang sekarung, langsung ketahuan.
+
+15
+00:00:59,330 --> 00:01:03,220
+Yang panik cuma satu orang: bendahara lama.
+
+16
+00:01:03,700 --> 00:01:07,050
+Untungnya? Balik ke anggota.
+
+17
+00:01:07,100 --> 00:01:11,920
+Akhirnya si petani pulang bawa pupuk. Sama satu GPU.
+
+18
+00:01:11,920 --> 00:01:16,360
+Di rumah dia bingung, ini buat apa. Eh, panas.
+
+19
+00:01:16,400 --> 00:01:19,000
+Ya udah… dipakai ngeringin gabah.
+
+20
+00:01:19,200 --> 00:01:22,260
+“Itu… malah efisien.”
+
+21
+00:01:22,300 --> 00:01:28,120
+Jadi, kalau Jensen Huang jadi ketua koperasi desa, lu berani jadi anggota pertamanya nggak?
+

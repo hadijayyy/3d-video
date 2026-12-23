@@ -1,0 +1,16 @@
+Numpang Dikit — Low-poly comedy (9:16, 24 fps, 68.7 s) · sources and licences
+
+Content      Script by the user. Fiction: the alley, Pak Darto and everyone else are invented; no real person, brand or logo is shown.
+Narration    Generated with the edge-tts client (https://github.com/rany2/edge-tts) using Microsoft Edge's online text-to-speech
+             service: id-ID-ArdiNeural (narrator, +13 % rate, −3 Hz; also the neighbour, higher pitch), id-ID-GadisNeural (receptionist;
+             bride, higher pitch), jv-ID-DimasNeural (Pak Darto); per-line text in ../_voice/lines.json. The voice audio is not
+             licensed here: its reuse is governed by Microsoft's terms for that service. Checked back to text with faster-whisper (MIT)
+             and the Whisper "small" model (MIT).
+Music & SFX  Synthesized in code (../_shared/audio.py, mix.py, and the library's core/audio/sfx.py and pluck.py): the gamelan-like tune and
+             the party tune are original patterns. No samples, no recorded music.
+Fonts        Quicksand 600 and Josefin Sans 600 — Google Fonts, SIL Open Font License 1.1 (fonts/).
+3D           All characters, sets and props built procedurally in code (kit.js, main.js). No external models or textures.
+Code         Built with the Lemo-Opuscar film library (MIT; https://github.com/lemomo-ai/lemo-opuscar): render tools
+             (core/render), core/lib.js; post.js adapted from styles/lowpoly-island/demo (MIT) for a perspective camera with
+             depth of field. three.js (MIT), including RoundedBoxGeometry and BufferGeometryUtils.
+Mastering    ../_shared/master.py (ffmpeg 6.1: loudness to −14 LUFS, true peak ≤ −1.5 dBTP, AAC 192 kb/s).
