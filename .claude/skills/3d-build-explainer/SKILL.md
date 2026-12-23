@@ -24,7 +24,9 @@ Pipeline (semua lokal, deterministik):
 cd <skill-dir> && npm install                    # three
 # Playwright + Chromium: npm i -g playwright && npx playwright install chromium (skip kalau sudah ada)
 pip install openai-whisper numpy                 # alignment caption
-# TTS, pilih salah satu:
+# TTS default = "suara 1" (VoxCPM2, pilihan user untuk semua voice-over): lihat ../lowpoly-brick-explainer/SKILL.md bagian "Suara default".
+#   Buat lines.json dari beats (id + text), jalankan ../lowpoly-brick-explainer/voice/vox_tts.py lines.json projects/<slug>/voice,
+#   lalu "voice": {"engine": "files"} di story.json. Pilihan lain di bawah hanya cadangan:
 pip install piper-tts   # offline; voice: huggingface.co/rhasspy/piper-voices (id_ID-news_tts-medium, en_US-ryan-high)
 pip install edge-tts    # gratis, butuh internet; id-ID-ArdiNeural / id-ID-GadisNeural / en-US-AndrewNeural
 # atau ELEVENLABS_API_KEY untuk suara paling natural, atau rekam suara sendiri (engine "files")

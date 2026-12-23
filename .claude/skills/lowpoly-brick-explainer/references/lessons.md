@@ -11,6 +11,9 @@
 - Halaman film dilayani di `/@film/`; file library pakai URL absolut (`/core/lib.js`, `/node_modules/three/...`), jangan `../..`.
 
 ## Naskah & suara
+- **VoxCPM2**: PyTorch baru tidak punya `torch.jit.script` → `vox_tts.py` menggantinya dengan fungsi kosong. Deskripsi suara dengan kata
+  "loud/heboh/energetic" menghasilkan teriakan 300–390 Hz; "relaxed, natural podcast conversation" menghasilkan 105–150 Hz yang disukai user.
+  Tanpa rekaman acuan, warna suara berubah tiap kali → selalu pakai `suara-1.wav`.
 - Whisper membaca angka sebagai digit: beri field `asr` ("air naik 1 meter.") supaya cek lolos; `say` untuk ucapan ("satu meter").
 - Kata yang konsisten salah dengar → ganti katanya di naskah (l4 "lewat" → "mengalir").
 - Empat kalimat × (ucapan + 0,6 s) + jeda → 11 s; jangan paksakan 10 s kalau subtitle jadi tumpang tindih.

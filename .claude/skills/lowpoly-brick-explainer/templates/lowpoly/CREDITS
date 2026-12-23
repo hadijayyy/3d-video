@@ -1,6 +1,7 @@
 <FILM TITLE> — Low-poly Isometric Island (9:16, 24 fps) · sources and licences of third-party material
 
-Narration    Generated with the edge-tts client (https://github.com/rany2/edge-tts) using Microsoft Edge's online text-to-speech
+Narration    Default: VoxCPM2 (OpenBMB, https://github.com/OpenBMB/VoxCPM, Apache-2.0) with the synthetic reference voice "suara 1".
+             Keep only the line that applies. Fallback: generated with the edge-tts client (https://github.com/rany2/edge-tts) using Microsoft Edge's online text-to-speech
              service, voice id-ID-ArdiNeural (rate +4 %). The voice audio is not licensed here: its reuse is governed by
              Microsoft's terms for that service. Checked back to text with faster-whisper (MIT) and the Whisper "small" model (MIT).
 Music & SFX  Synthesized in code (../_shared/audio.py, mix.py, and the library's core/audio/sfx.py and pluck.py). No samples, no

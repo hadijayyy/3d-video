@@ -25,7 +25,7 @@ bash scripts/make.sh examples/bata-selang-seling     # -> examples/bata-selang-s
 
 [`.claude/skills/lowpoly-brick-explainer`](.claude/skills/lowpoly-brick-explainer/SKILL.md) (paket: `lowpoly-brick-explainer.skill`)
 — explainer 9:16 pendek (±11 s, narasi Indonesia) dalam dua gaya Lemo-Opuscar: **Low-poly Island** dan **Brick Toy**.
-Naskah 4 kalimat → edge-tts + cek Whisper → timeline bersama → scene Three.js → musik & foley sintetis → master −14 LUFS.
+Naskah 4 kalimat → VoxCPM2 "suara 1" (edge-tts cadangan) + cek Whisper → timeline bersama → scene Three.js → musik & foley sintetis → master −14 LUFS.
 Sumber empat film sample "Rumah Panggung" (Low-poly, Brick, Mechanism, Cutaway) ada di `lemo-samples/`.
 
 Pakai: minta misalnya "bikin video gaya low poly / brick toy: kenapa genteng dipasang miring".

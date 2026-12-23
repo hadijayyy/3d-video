@@ -6,7 +6,7 @@ set -e
 LIB=${LIB:-/home/user/lemomo-ai/lemo-opuscar}
 HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); PY="$LIB/.venv/bin/python"; NAME=$(basename "$HERE")
 export LIB
-[ -f "$ROOT/_voice/wav/l4.wav" ] || (cd "$ROOT/_voice" && "$PY" tts_id.py lines.json wav --voice id-ID-ArdiNeural --rate +4%)
+[ -f "$ROOT/_voice/wav/l4.wav" ] || (cd "$ROOT/_voice" && "${VOX:-$HOME/voxcpm2}/venv/bin/python" vox_tts.py lines.json wav)   # house voice; install: voice/vox_setup.sh
 cp "$ROOT/_shared/timeline.js" "$HERE/timeline.js"
 cd "$LIB"
 node core/render/events.mjs "$HERE" --size 1080x1920

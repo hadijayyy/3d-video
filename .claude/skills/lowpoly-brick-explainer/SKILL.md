@@ -1,6 +1,6 @@
 ---
 name: lowpoly-brick-explainer
-description: Bikin video explainer 3D pendek 9:16 (Reels/TikTok/Shorts, ±10–15 detik) dengan narasi Indonesia dalam dua gaya favorit — Low-poly Isometric Island (pulau hex pastel, kamera orthographic, bounce) dan Brick Toy (rumah bata mainan di meja kayu, makro + DOF, bata 12 fps). Satu naskah 4 kalimat → suara edge-tts + cek Whisper → timeline bersama → scene Three.js render(t) → musik & foley sintetis → master −14 LUFS → MP4. Pakai saat user minta video "gaya low poly" atau "gaya brick/lego/bata mainan", sample explainer sebelum/sesudah, atau mau mengulang format sample "Rumah Panggung".
+description: Bikin video explainer 3D pendek 9:16 (Reels/TikTok/Shorts, ±10–15 detik) dengan narasi Indonesia dalam dua gaya favorit — Low-poly Isometric Island (pulau hex pastel, kamera orthographic, bounce) dan Brick Toy (rumah bata mainan di meja kayu, makro + DOF, bata 12 fps). Satu naskah 4 kalimat → suara VoxCPM2 "suara 1" (pilihan user) + cek Whisper → timeline bersama → scene Three.js render(t) → musik & foley sintetis → master −14 LUFS → MP4. Pakai saat user minta video "gaya low poly" atau "gaya brick/lego/bata mainan", sample explainer sebelum/sesudah, atau mau mengulang format sample "Rumah Panggung".
 ---
 
 # Low-poly / Brick Toy Explainer (9:16, narasi Indonesia)
@@ -24,6 +24,19 @@ Format satu film: 1080×1920, 24 fps, 10–12 s, 4 kalimat narasi, subtitle di-b
 Naskah: 4 kalimat pendek (≤ 8 kata), angka ditulis digit di subtitle tapi diucapkan sebagai kata
 (field `say` di `lines.json`). Tunjukkan naskah + gaya ke user dulu sebelum bikin scene.
 
+## Suara default: "suara 1" (VoxCPM2)
+User memilih suara ini (Des 2026) sebagai acuan **semua voice-over berikutnya**: cowok muda Jakarta, ngobrol santai, nada sedang.
+Pakai ini kecuali user minta suara lain. Tokoh lain dalam cerita boleh punya acuan sendiri (field `voice`).
+- `voice/suara-1.wav` = rekaman acuan (sintetis, dibuat VoxCPM2 dari deskripsi, bukan suara orang sungguhan); `voice/suara-1.txt` = transkripnya.
+- Pasang sekali per mesin (±6,5 GB, CPU cukup, ±4–5 detik proses per detik suara): `sh voice/vox_setup.sh ~/voxcpm2; export VOX=~/voxcpm2`
+- Buat: `$VOX/venv/bin/python vox_tts.py lines.json wav --takes 3` → beberapa percobaan per kalimat, yang paling jelas dipilih dengan Whisper;
+  semua percobaan ada di `wav/takes/`, skornya di `wav/takes.json`. Ganti pilihan: isi `"pick": n`, lalu jalankan lagi dengan `--pick-only`.
+- `style` ditulis pendek dalam bahasa Inggris ("casual, amused"). **Jangan minta teriak terus-menerus**: user menolak contoh yang terlalu teriak,
+  kaku, dan logatnya aneh. Simpan teriakan untuk punchline dan beri 6–9 percobaan.
+- Hindari tanda seru beruntun; tulis `say` seperti orang bicara ("Fiks", "Nggak"). Kirim contoh ke user kalau ada kata aneh atau teriakan.
+- Jangan jalankan dua proses VoxCPM sekaligus di mesin 16 GB (±7 GB per proses, bisa mati kehabisan memori).
+- Cadangan kalau VoxCPM2 tidak bisa dipasang: edge-tts (`tts_id.py`, Ardi/Gadis). Bilang ke user kalau suaranya diganti.
+
 ## Setup (sekali per mesin)
 ```bash
 git clone https://github.com/lemomo-ai/lemo-opuscar ~/lemo-opuscar && cd ~/lemo-opuscar
@@ -45,7 +58,7 @@ SK = folder skill ini, WS = folder kerja (mis. `projects/<topik>`).
 2. **Naskah → suara** (sekali, dipakai semua gaya):
    ```bash
    cd $WS/_voice   # edit lines.json: id, text (subtitle), say (ucapan, opsional), asr (yang diharapkan Whisper, opsional)
-   $LIB/.venv/bin/python tts_id.py lines.json wav --voice id-ID-ArdiNeural --rate +4%
+   $VOX/venv/bin/python vox_tts.py lines.json wav --takes 3        # suara 1; cadangan: tts_id.py --voice id-ID-ArdiNeural --rate +4%
    REQUESTS_CA_BUNDLE=/root/.ccr/ca-bundle.crt $LIB/.venv/bin/python $LIB/core/tts/asr_check.py lines.json wav --lang id --model small
    ```
    Kalau Whisper salah dengar satu kata, ganti kata di naskah (mis. "lewat" → "mengalir"), jangan dipaksa.
@@ -98,6 +111,7 @@ Untuk topik lain: ubah `score()` (akor/waktu) dan foley di `mix.py` tiap film da
 - Teks di layar tahan ≥ huruf/15 + 1,5 s; subtitle ≥ max(1,8 s; ucapan + 0,6 s); tidak ada kartu judul di film 10 s.
 - −14 LUFS, true peak ≤ −1 dBTP, tanpa frame hitam; tanpa tanda tangan "LemoLab" di film.
 - Deliverable per film: `<film>.mp4`, `poster.jpg`, `subtitles_id.srt`, `TREATMENT.md`, `CREDITS`, `build.sh`.
+- Suara VoxCPM2: tulis di CREDITS "VoxCPM2, OpenBMB, Apache-2.0, suara sintetis"; penandaan konten AI mengikuti aturan platform.
 - Suara edge-tts = layanan online Microsoft: tulis di CREDITS bahwa pemakaian ulangnya mengikuti ketentuan Microsoft.
 
 Pelajaran teknis & jebakan yang sudah ketemu: `references/lessons.md`.
