@@ -4,7 +4,7 @@ Reel 9:16 gaya vinyl toy: kenapa orang Jepang makan ayam goreng tiap Natal. Suar
 
 ```bash
 python vox.py --seed 2 --pitch 105,145   # venv terpisah: voxcpm + torch 2.8 -> voice/*.wav
-python3 voice.py && python3 ../../.claude/skills/3d-build-explainer/scripts/align.py . && python3 audio.py --mouth
+python3 voice.py && python3 ../../.claude/skills/3d-build-explainer/scripts/align.py . && python3 tighten.py && python3 audio.py --mouth
 node render.mjs stills             # build/sheet.jpg
 node render.mjs render             # build/video.mp4 (--resume melanjutkan)
 python3 audio.py                   # out/final.mp4

@@ -15,7 +15,7 @@ BE = {b["id"]: b for b in tim["beats"]}; IDX = {b["id"]: i for i, b in enumerate
 def rd(p):
     with wave.open(str(p)) as w: return np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768, w.getframerate()
 if "--mouth" in sys.argv:
-    x, sr = rd(P / "build/voice.wav"); n = int(len(x) / sr * 30) + 2; h = sr // 30
+    x, sr = rd(P / "build/voice.wav"); n = int(len(x) / sr * 30) + 2; h = sr // 30; x = np.append(x, np.zeros(3 * h))
     e = np.array([np.sqrt(np.mean(x[max(0, i*h-h//2):i*h+h] ** 2) + 1e-12) for i in range(n)]); e = np.clip((e / np.percentile(e, 92) - .12) / .8, 0, 1) ** .7
     e = np.convolve(e, [.2, .6, .2], "same"); (P / "build/mouth.json").write_text(json.dumps([round(float(v), 3) for v in e])); print("mouth.json", n); sys.exit()
 
