@@ -182,7 +182,7 @@ function captions(t, y) {
 
 async function init() {
   await Promise.all([...CHARS.map(async n => { const [J, B] = await Promise.all([fetch(n + '.json').then(r => r.json()), fetch(n + '.bin').then(r => r.arrayBuffer())]); DATA[n] = { J, B } }),
-    ...['200px "Archivo Black"', '600 40px Inter', '800 80px Kanit'].map(f => document.fonts.load(f)), document.fonts.load('800 80px Kanit', 'ร้านอาหารไทย')]);
+    ...['200px "Archivo Black"', '600 40px Inter', '800 80px Kanit'].map(f => document.fonts.load(f)), document.fonts.load('800 80px Kanit', 'ร้านอาหารไทย'), ...(project.fonts || []).map(f => document.fonts.load(...f))]);
   let backZ = null; const env0 = S.environmentIntensity, k0 = key.intensity, r0 = [rim.intensity, rim2.intensity], kp = key.position.clone();
   const api = { THREE, S, cam, type, WORDS,
     talk: t => { const f = t * 30, i = Math.floor(f); return mix(MOUTH[i] || 0, MOUTH[i + 1] || 0, f - i) },

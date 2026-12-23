@@ -1,0 +1,36 @@
+{
+ "detail": 2.1,
+ "skin": "#f0cbaa",
+ "build": 0.95,
+ "face": {
+  "jaw": 0.95,
+  "chin": 0.8,
+  "nose": 0.7,
+  "smileLines": 0,
+  "blush": 1.8,
+  "mouth": "open",
+  "smile": 1.0,
+  "brows": 1.0,
+  "browColor": "#241812",
+  "lip": "#7a2b2b"
+ },
+ "hair": {
+  "style": "fringe",
+  "root": "#1b1310",
+  "tip": "#4a3226"
+ },
+ "glasses": {
+  "type": "none"
+ },
+ "top": {
+  "type": "hoodie",
+  "color": "#ffc52e",
+  "roughness": 0.85,
+  "sleeve": "long",
+  "cord": "#fff",
+  "inner": "#f4f1ea"
+ },
+ "pants": "#3d6fd0",
+ "shoes": "#e8463a",
+ "soles": "#ffffff"
+}

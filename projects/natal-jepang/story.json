@@ -1,0 +1,30 @@
+{
+  "title": "Kenapa orang Jepang makan ayam goreng tiap Natal",
+  "handle": "",
+  "lang": "id",
+  "voice": { "engine": "files", "tempo": 0.85, "trimDb": -42, "filter": "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11" },
+  "whisperModel": "large-v3-turbo",
+  "gap": 0.22, "leadIn": 0.12, "tail": 1.7,
+  "beats": [
+    { "id": "hook", "text": "Tiap *Natal*, orang Jepang rela *antre* berjam-jam demi... *ayam goreng*!",
+      "say": "Tiap Natal, orang Jepang rela antre berjam-jam demi ayam goreng!" },
+    { "id": "bukan", "text": "Ini bukan tradisi kuno. Ini hasil *marketing*." },
+    { "id": "masuk", "text": "Tahun *1970*, KFC masuk Jepang. Waktu itu, banyak keluarga *belum punya* tradisi makan malam Natal.",
+      "say": "Tahun sembilan belas tujuh puluh, KFC masuk Jepang. Waktu itu, banyak keluarga belum punya tradisi makan malam Natal." },
+    { "id": "kalkun", "text": "Konon, ada orang asing di Tokyo mencari *kalkun*. Nggak ketemu, dia beli *ayam goreng*.",
+      "say": "Konon, ada orang asing di Tokyo mencari kalkun. Nggak ketemu, dia beli ayam goreng." },
+    { "id": "kampanye", "text": "Lalu tahun *1974*, lahirlah kampanye: *Kentucky* untuk *Natal*!",
+      "say": "Lalu tahun sembilan belas tujuh puluh empat, lahirlah kampanye, Kentucky untuk Natal!" },
+    { "id": "bohong", "text": "Lucunya, mantan bosnya mengaku pernah *bohong* di TV. Dia bilang, ayam goreng itu tradisi Natal orang *Barat*.",
+      "say": "Lucunya, mantan bosnya mengaku pernah bohong di tivi. Dia bilang, ayam goreng itu tradisi Natal orang Barat." },
+    { "id": "hasil", "text": "Hasilnya? Tahun 2023, penjualannya tembus *7 miliar yen*, cuma dalam *tiga hari*!",
+      "say": "Hasilnya? Tahun dua ribu dua puluh tiga, penjualannya tembus tujuh miliar yen, cuma dalam tiga hari!" },
+    { "id": "pelajaran", "text": "Nah, pelajarannya *bukan* soal ayam." },
+    { "id": "jawab", "text": "Mereka menjual *jawaban* dari satu pertanyaan: Natal, *makan apa*?",
+      "say": "Mereka menjual jawaban dari satu pertanyaan. Natal, makan apa?" },
+    { "id": "momen", "text": "Produk gampang *ditiru*. Tapi *momen* yang sudah jadi kebiasaan, susah *direbut*." },
+    { "id": "tiru", "text": "Jangan tiru *bohongnya*. Tiru cara mereka memilih *momen*." },
+    { "id": "tanya", "text": "Pertanyaannya... bisnismu mau diingat orang di momen *apa*?",
+      "say": "Pertanyaannya, bisnismu mau diingat orang di momen apa?" }
+  ]
+}
