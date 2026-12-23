@@ -1,0 +1,16 @@
+[
+ {"id": "d1a", "text": "FIX! Besok gue diet!", "say": "Fiks! Besok gue diet!", "style": "determined, serious, firm"},
+ {"id": "d1b", "text": "Gak ada lagi khilaf!", "style": "determined, serious, firm"},
+ {"id": "d2a", "text": "Mulai besok hidup gue berubah.", "style": "confident, natural"},
+ {"id": "d2b", "text": "Makan teratur, hidup sehat, pokoknya disiplin!", "style": "confident, natural"},
+ {"id": "d3", "text": "Pagi ini adalah awal dari kehidupan baru!", "style": "cheerful, full of energy"},
+ {"id": "d4a", "text": "Eh… ini siapa yang beli?", "say": "Eh, ini siapa yang beli?", "style": "surprised, curious"},
+ {"id": "d4b", "text": "Sayang dong kalau gak dimakan.", "style": "casual, tempted"},
+ {"id": "d4c", "text": "Kita hargai rezeki.", "style": "calm, wise, mock-solemn"},
+ {"id": "d5a", "text": "Cuma satu kok…", "say": "Cuma satu kok.", "style": "casual, innocent"},
+ {"id": "d5b", "text": "Eh, tambah satu lagi…", "say": "Eh, tambah satu lagi.", "style": "casual, happy"},
+ {"id": "d5c", "text": "Ya udah, sekalian!", "style": "happy, giving in, laughing"},
+ {"id": "d6", "text": "Dietnya bukan batal… cuma diundur!", "say": "Dietnya bukan batal, cuma diundur!", "style": "proud, amused", "takes": 4},
+ {"id": "d7a", "text": "PRANKKK!", "say": ["Prank!", "Preeenk!", "Prank! Haha!"], "asr": "prank", "style": "excited playful shout", "takes": 6},
+ {"id": "d7b", "text": "AWUR-AWUR EMPLOKK!", "say": ["Awur awur, emplok!", "Awur-awur emplok!", "Ayo, awur-awur, emplok!"], "asr": "awur awur emplok", "style": "excited playful shout", "takes": 9}
+]

@@ -13,7 +13,7 @@ mkdir -p "$WS/_shared" "$WS/_voice" "$WS/$NAME"
 cpn() { [ -e "$2" ] || cp -r "$1" "$2"; }
 for f in audio.py master.py timeline.js; do cpn "$SK/shared/$f" "$WS/_shared/$f"; done
 cpn "$SK/scripts/make_srt.py" "$WS/_shared/make_srt.py"
-for f in vox_tts.py suara-1.wav tts_id.py; do cpn "$SK/voice/$f" "$WS/_voice/$f"; done   # house voice (VoxCPM2) + edge-tts fallback
+for f in vox_tts.py vox_split.py suara-1.wav tts_id.py; do cpn "$SK/voice/$f" "$WS/_voice/$f"; done   # house voice (VoxCPM2) + edge-tts fallback
 cpn "$SK/examples/rumah-panggung/lines.json" "$WS/_voice/lines.json"
 for f in "$SK/templates/$STYLE"/*; do cpn "$f" "$WS/$NAME/$(basename "$f")"; done
 cpn "$WS/_shared/timeline.js" "$WS/$NAME/timeline.js"

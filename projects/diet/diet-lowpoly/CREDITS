@@ -1,0 +1,9 @@
+Fix Diet Mulai Besok — credits and licences
+
+Script       By the user of this repository.
+Narration    VoxCPM2 (OpenBMB, https://github.com/OpenBMB/VoxCPM, Apache-2.0) with the synthetic reference voice "suara 1" of this repo;
+             no real person's voice was cloned. Checked back to text with faster-whisper (MIT) and the Whisper "small" model (MIT).
+Picture      Three.js (MIT). All models are built in code for this film; every sign and label is invented.
+Music, foley Synthesized in mix.py (numpy); no samples.
+Library      Lemo-Opuscar (MIT), https://github.com/lemomo-ai/lemo-opuscar
+Fonts        Josefin Sans, Quicksand (SIL Open Font License 1.1)

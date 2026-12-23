@@ -1,0 +1,8 @@
+[
+ {"id": "p1", "takes": 4, "style": "a relaxed young Jakarta man chatting with a friend, amused, natural podcast conversation",
+  "say": "Pagi ini adalah awal dari kehidupan baru. Cuma satu kok. Eh, tambah satu lagi. Ya udah, sekalian. Dietnya bukan batal, cuma diundur.",
+  "text": "Pagi ini adalah awal dari kehidupan baru. Cuma satu kok. Eh, tambah satu lagi. Ya udah, sekalian. Dietnya bukan batal, cuma diundur."},
+ {"id": "p2", "takes": 6, "style": "a playful young Jakarta man telling a joke to a friend, then cheering loudly and laughing at the end",
+  "say": ["Dietnya bukan batal, cuma diundur. Prenk! Awur-awur, emplok!", "Dietnya bukan batal, cuma diundur. Pranggg! Awur awur, emplokk!", "Dietnya bukan batal, cuma diundur. Kena prank! Awur-awur emplok!"],
+  "text": "Dietnya bukan batal, cuma diundur. Prank! Awur-awur emplok!"}
+]

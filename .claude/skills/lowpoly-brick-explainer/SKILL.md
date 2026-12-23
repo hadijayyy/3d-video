@@ -31,6 +31,9 @@ Pakai ini kecuali user minta suara lain. Tokoh lain dalam cerita boleh punya acu
 - Pasang sekali per mesin (±6,5 GB, CPU cukup, ±4–5 detik proses per detik suara): `sh voice/vox_setup.sh ~/voxcpm2; export VOX=~/voxcpm2`
 - Buat: `$VOX/venv/bin/python vox_tts.py lines.json wav --takes 3` → beberapa percobaan per kalimat, yang paling jelas dipilih dengan Whisper;
   semua percobaan ada di `wav/takes/`, skornya di `wav/takes.json`. Ganti pilihan: isi `"pick": n`, lalu jalankan lagi dengan `--pick-only`.
+- **Paling bagus: tulis beberapa kalimat sebagai satu paragraf** (satu id di `passages.json`, 4 percobaan), lalu potong per kalimat dengan
+  `python vox_split.py pass/takes/p1_2.wav lines.json wav --ids a,b,c`. Kalimat pendek yang dibuat satu-satu nadanya loncat (105–390 Hz);
+  satu paragraf tetap di sekitar 126 Hz seperti suara 1. Pilih percobaan yang `match` tinggi **dan** `pitch` tengahnya 110–170 Hz.
 - `style` ditulis pendek dalam bahasa Inggris ("casual, amused"). **Jangan minta teriak terus-menerus**: user menolak contoh yang terlalu teriak,
   kaku, dan logatnya aneh. Simpan teriakan untuk punchline dan beri 6–9 percobaan.
 - Hindari tanda seru beruntun; tulis `say` seperti orang bicara ("Fiks", "Nggak"). Kirim contoh ke user kalau ada kata aneh atau teriakan.
