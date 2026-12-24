@@ -1,0 +1,62 @@
+[
+ {
+  "id": "n1",
+  "text": "Klien antre, nggak ada yang nawar. Padahal skill lu masih sama kayak dulu. Dulu, chat yang masuk cuma satu. Isinya: Kak, bisa kurang nggak? Harga temen lah.",
+  "say": [
+   "Klien antre, nggak ada yang nawar. Padahal skil lu masih sama kayak dulu. Dulu, chat yang masuk cuma satu. Isinya, Kak, bisa kurang nggak? Harga temen lah.",
+   "Klien antri, nggak ada yang nawar. Padahal skil lu masih sama kayak dulu. Dulu, cet yang masuk cuma satu. Isinya, Kak, bisa kurang nggak? Harga temen lah."
+  ],
+  "style": "a relaxed young Jakarta man chatting with a friend, amused, natural podcast conversation",
+  "takes": 3
+ },
+ {
+  "id": "n2",
+  "text": "Kerjaan lu bagus. Masalahnya, lu nggak kelihatan. Ditanya bisa apa, jawabnya: bisa semua, Kak! Ujungnya, nggak ada yang inget.",
+  "say": "Kerjaan lu bagus. Masalahnya, lu nggak kelihatan. Ditanya bisa apa, jawabnya, bisa semua, Kak. Ujungnya, nggak ada yang inget.",
+  "style": "a relaxed young Jakarta man chatting with a friend, amused, natural podcast conversation",
+  "takes": 3
+ },
+ {
+  "id": "n3",
+  "text": "Personal branding itu bukan biar lu terkenal. Tapi biar pas orang butuh, yang keinget nama lu. Caranya cuma tiga.",
+  "say": [
+   "Personal branding itu bukan biar lu terkenal. Tapi biar pas orang butuh, yang keinget nama lu. Caranya cuma tiga.",
+   "Personal brending itu bukan biar lu terkenal. Tapi biar pas orang butuh, yang keinget nama lu. Caranya cuma tiga."
+  ],
+  "style": "a relaxed young Jakarta man chatting with a friend, amused, natural podcast conversation",
+  "takes": 3
+ },
+ {
+  "id": "n4",
+  "text": "Satu. Jelasin kerjaan lu dalam satu kalimat. Jangan: desainer, bisa semua. Ganti jadi: gua bikin daftar menu buat warung makan.",
+  "say": "Satu. Jelasin kerjaan lu dalam satu kalimat. Jangan, desainer, bisa semua. Ganti jadi, gua bikin daftar menu buat warung makan.",
+  "style": "a relaxed young Jakarta man chatting with a friend, amused, natural podcast conversation",
+  "takes": 3
+ },
+ {
+  "id": "n5",
+  "text": "Jualan juga sama. Jangan cuma: jual kue. Tapi: kue ulang tahun, pesan pagi, sore jadi.",
+  "say": "Jualan juga sama. Jangan cuma, jual kue. Tapi, kue ulang tahun, pesan pagi, sore jadi.",
+  "style": "a relaxed young Jakarta man chatting with a friend, amused, natural podcast conversation",
+  "takes": 3
+ },
+ {
+  "id": "n6",
+  "text": "Dua. Jangan cuma ngaku jago, tunjukin. Posting tiga hal: masalah kliennya apa, cara lu beresin, dan hasilnya gimana.",
+  "say": "Dua. Jangan cuma ngaku jago, tunjukin. Posting tiga hal. Masalah kliennya apa, cara lu beresin, dan hasilnya gimana.",
+  "style": "a relaxed young Jakarta man chatting with a friend, amused, natural podcast conversation",
+  "takes": 3
+ },
+ {
+  "id": "n7",
+  "text": "Tiga. Ulang terus topik yang sama. Seminggu sekali juga boleh, asal jangan hilang. Pas lu udah bosen ngomonginnya, orang lain baru mulai inget.",
+  "style": "a relaxed young Jakarta man chatting with a friend, amused, natural podcast conversation",
+  "takes": 3
+ },
+ {
+  "id": "n8",
+  "text": "Simpan video ini, terus isi titik-titiknya. Gua bantu siapa, biar dapet apa.",
+  "style": "a relaxed young Jakarta man chatting with a friend, amused, natural podcast conversation",
+  "takes": 3
+ }
+]

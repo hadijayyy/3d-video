@@ -1,0 +1,14 @@
+[
+ {
+  "id": "beo",
+  "text": "Menu warung!",
+  "say": [
+   "Menu warung!",
+   "Menuuu warung!",
+   "Menu, warung!"
+  ],
+  "style": "a cheeky squawking cartoon parrot, high pitched raspy voice, short and funny",
+  "voice": null,
+  "takes": 6
+ }
+]
